@@ -6,6 +6,7 @@
 <title>Čitač francuskog — Le Français Quotidien</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<link rel="stylesheet" href="css/klik-prevod.css">
 <style>
   :root {
     --navy: #0d1b2a;
@@ -85,62 +86,8 @@
     font-size: 1.15rem; line-height: 1.9;
     white-space: pre-wrap; color: var(--cream);
   }
-  .w { cursor: pointer; border-radius: 3px; }
-  .w:hover { background: rgba(201,168,76,0.18); }
-  .w.sel { background: rgba(201,168,76,0.35); color: #fff; }
-  .s.sel { background: rgba(74,127,181,0.18); border-radius: 3px; }
   .size { font-family: 'DM Mono', monospace; font-size: 0.8rem; color: rgba(245,238,220,0.6); }
-
-  /* ── POPUP PREVODA ── */
-  #pop {
-    position: fixed; z-index: 600;
-    width: min(340px, calc(100vw - 1.5rem));
-    background: var(--midnight);
-    border: 1px solid rgba(201,168,76,0.45);
-    border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.45);
-    padding: 1rem 1.1rem;
-    display: none;
-  }
-  #pop.open { display: block; }
-  .pop-head { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
-  #pop-word {
-    font-family: 'Playfair Display', serif; font-style: italic;
-    font-size: 1.25rem; color: var(--gold-light);
-    overflow-wrap: anywhere;
-  }
-  .pop-btns { display: flex; gap: 0.35rem; flex-shrink: 0; }
-  .ibtn {
-    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15);
-    color: var(--cream); border-radius: 50%; width: 30px; height: 30px;
-    cursor: pointer; font-size: 0.85rem;
-    display: flex; align-items: center; justify-content: center;
-  }
-  #pop-tr { margin-top: 0.4rem; font-size: 1rem; color: var(--cream); }
-  #pop-tr.muted { color: rgba(245,238,220,0.5); font-style: italic; font-size: 0.88rem; }
-  #pop-sent-btn { margin-top: 0.8rem; width: 100%; font-size: 0.82rem; padding: 0.45rem 0.8rem; }
-  #pop-sent {
-    margin-top: 0.7rem; padding: 0.55rem 0.8rem;
-    background: rgba(201,168,76,0.07);
-    border-left: 3px solid var(--gold);
-    border-radius: 0 6px 6px 0;
-    font-size: 0.85rem; line-height: 1.55; color: rgba(245,238,220,0.85);
-    display: none;
-  }
-  #pop-sent.show { display: block; }
-
-  /* ── IZVOR PREVODA ── */
-  .src {
-    display: inline-block; margin-bottom: 0.35rem;
-    font-family: 'DM Mono', monospace; font-size: 0.7rem;
-    padding: 0.12rem 0.5rem; border-radius: 4px;
-  }
-  .src-rec { color: #6db88a; background: rgba(74,140,106,0.15); border: 1px solid rgba(74,140,106,0.35); }
-  .src-auto { color: #e87a6a; background: rgba(212,101,74,0.12); border: 1px solid rgba(212,101,74,0.35); }
-  .hit + .hit { margin-top: 0.5rem; padding-top: 0.5rem; border-top: 1px solid rgba(255,255,255,0.08); }
-  .hit-meta { font-size: 0.75rem; color: rgba(245,238,220,0.5); margin-top: 0.15rem; }
-  .hit-meta i { color: rgba(245,238,220,0.7); }
-  .hit-note { font-size: 0.78rem; color: rgba(245,238,220,0.65); margin-top: 0.25rem; }
+  /* reči, rečenice i prozorčić prevoda: css/klik-prevod.css */
 
   footer {
     max-width: 900px; margin: 0 auto; padding: 0 1.5rem 2rem;
@@ -185,33 +132,18 @@
   </div>
 </main>
 
-<div id="pop" role="dialog" aria-label="Prevod">
-  <div class="pop-head">
-    <div id="pop-word" lang="fr"></div>
-    <div class="pop-btns">
-      <button class="ibtn" type="button" id="pop-say" title="Izgovor" aria-label="Izgovor">🔊</button>
-      <button class="ibtn" type="button" id="pop-close" title="Zatvori" aria-label="Zatvori">✕</button>
-    </div>
-  </div>
-  <div id="pop-tr"></div>
-  <button class="btn" type="button" id="pop-sent-btn">Prevedi celu rečenicu</button>
-  <div id="pop-sent"></div>
-</div>
-
 <footer>
   Oblici reči u rečniku: <a href="http://www.lexique.org/" target="_blank" rel="noopener">Lexique 3.83</a> (B. New, C. Pallier i saradnici), licenca <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Iz nje su izvedeni oblici reči u data/oblici.json, koji se dele pod istom licencom.
 </footer>
 
 <script src="data/podaci.js"></script>
 <script src="js/recnik.js"></script>
+<script src="js/klik-prevod.js"></script>
 <script>
 // ── ELEMENTI ────────────────────────────────────────────
 const $ = id => document.getElementById(id);
 const viewer = $('viewer'), textEl = $('text'), statusEl = $('status');
-const pop = $('pop'), popWord = $('pop-word'), popTr = $('pop-tr');
-const popSentBtn = $('pop-sent-btn'), popSent = $('pop-sent');
 let scale = 100;
-let current = null; // { word, sentence, wEl, sEl }
 
 if (window.pdfjsLib) {
   pdfjsLib.GlobalWorkerOptions.workerSrc =
@@ -223,46 +155,9 @@ function setStatus(msg, err) {
   statusEl.className = err ? 'err' : '';
 }
 
-// ── PRIKAZ TEKSTA: svaka reč postaje klikabilna ─────────
-const L = "A-Za-zÀ-ÖØ-öø-ÿŒœÆæ";
-const WORD_RE = new RegExp(`[${L}]+(?:['’][${L}]+)*(?:-[${L}]+)*`, 'g');
-const ELISION_RE = /^(l|d|j|n|s|c|m|t|qu|jusqu|lorsqu|puisqu)(['’])(.+)$/i;
-const SENT_RE = /[^.!?…]*[.!?…]+["»”)]*\s*|[^.!?…]+$/g;
-
-function addWords(parent, str) {
-  let last = 0;
-  for (const m of str.matchAll(WORD_RE)) {
-    if (m.index > last) parent.appendChild(document.createTextNode(str.slice(last, m.index)));
-    const el = ELISION_RE.exec(m[0]);
-    // „l'homme“ → „l'“ + „homme“, ali „aujourd'hui“ ostaje cela reč
-    if (el && !/^aujourd/i.test(m[0])) {
-      parent.appendChild(span('w', el[1] + el[2]));
-      parent.appendChild(span('w', el[3]));
-    } else {
-      parent.appendChild(span('w', m[0]));
-    }
-    last = m.index + m[0].length;
-  }
-  if (last < str.length) parent.appendChild(document.createTextNode(str.slice(last)));
-}
-
-function span(cls, txt) {
-  const s = document.createElement('span');
-  s.className = cls;
-  s.textContent = txt;
-  return s;
-}
-
+// ── PRIKAZ TEKSTA: svaka reč postaje klikabilna (js/klik-prevod.js) ──
 function render(title, content) {
-  closePop();
-  const frag = document.createDocumentFragment();
-  for (const m of content.matchAll(SENT_RE)) {
-    if (!m[0]) continue;
-    const s = span('s', '');
-    addWords(s, m[0]);
-    frag.appendChild(s);
-  }
-  textEl.replaceChildren(frag);
+  KlikPrevod.prikazi(textEl, content);
   $('vtitle').textContent = title;
   viewer.classList.add('show');
   viewer.scrollIntoView({ behavior: 'smooth' });
@@ -311,161 +206,13 @@ $('showPaste').addEventListener('click', () => {
   if (t) { setStatus(''); render('Nalepljeni tekst', t); }
 });
 
-// ── PREVOD ──────────────────────────────────────────────
-const CYR = {'а':'a','б':'b','в':'v','г':'g','д':'d','ђ':'đ','е':'e','ж':'ž','з':'z','и':'i','ј':'j','к':'k','л':'l','љ':'lj','м':'m','н':'n','њ':'nj','о':'o','п':'p','р':'r','с':'s','т':'t','ћ':'ć','у':'u','ф':'f','х':'h','ц':'c','ч':'č','џ':'dž','ш':'š'};
-function toLatin(s) {
-  return s.replace(/[Ѐ-ӿ]/g, ch => {
-    const lo = ch.toLowerCase(), lat = CYR[lo];
-    if (lat === undefined) return ch;
-    return ch === lo ? lat : lat.charAt(0).toUpperCase() + lat.slice(1);
-  });
-}
-
-// v2: stari keš („citac-prevodi“) je mogao da sačuva pogrešne prevode reči sa velikim slovom
-// (npr. „Quotidien“ → „Daili“), pa se više ne koristi.
-const CACHE_KEY = 'citac-prevodi-v2';
-let cache = {};
-try { localStorage.removeItem('citac-prevodi'); } catch (e) { /* blokiran */ }
-try { cache = JSON.parse(localStorage.getItem(CACHE_KEY)) || {}; } catch (e) { cache = {}; }
-function saveCache() {
-  try { localStorage.setItem(CACHE_KEY, JSON.stringify(cache)); } catch (e) { /* pun ili blokiran */ }
-}
-
-// Rečnik portala (data/podaci.js + js/recnik.js); ako se nije učitao, ostaje samo spoljni prevod.
-const INDEKS = (window.PODACI && window.Recnik)
-  ? Recnik.napraviIndeks(PODACI.teme, PODACI.oblici) : null;
-
-function esc(s) {
-  return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-}
-const AUTO = '<span class="src src-auto">⚠ automatski prevod, proveri</span>';
-
-async function translate(q) {
-  const key = q.toLowerCase();
-  if (cache[key]) return cache[key];
-  const url = 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=fr&tl=sr&dt=t&q=' + encodeURIComponent(q);
-  const res = await fetch(url);
-  if (!res.ok) throw new Error('HTTP ' + res.status);
-  const data = await res.json();
-  const out = toLatin((data[0] || []).map(p => p[0]).join('').trim());
-  if (!out) throw new Error('prazan odgovor');
-  cache[key] = out;
-  saveCache();
-  return out;
-}
-
-// ── POPUP ───────────────────────────────────────────────
-function placePop(target) {
-  const r = target.getBoundingClientRect();
-  const pw = pop.offsetWidth, ph = pop.offsetHeight, m = 8;
-  let left = Math.min(Math.max(m, r.left), window.innerWidth - pw - m);
-  let top = r.bottom + m;
-  if (top + ph > window.innerHeight - m) top = Math.max(m, r.top - ph - m);
-  pop.style.left = left + 'px';
-  pop.style.top = top + 'px';
-}
-
-function clearSel() {
-  if (!current) return;
-  current.wEl.classList.remove('sel');
-  current.sEl.classList.remove('sel');
-}
-
-function closePop() {
-  clearSel();
-  current = null;
-  pop.classList.remove('open');
-}
-
-async function openPop(wEl) {
-  clearSel();
-  const sEl = wEl.closest('.s');
-  const word = wEl.textContent.replace(/['’]$/, '');
-  current = { word, sentence: sEl.textContent.trim().replace(/\s+/g, ' '), wEl, sEl };
-  wEl.classList.add('sel');
-
-  popWord.textContent = wEl.textContent;
-  popTr.textContent = 'Prevodim…';
-  popTr.className = 'muted';
-  popSent.className = '';
-  popSent.textContent = '';
-  popSentBtn.disabled = false;
-  pop.classList.add('open');
-  placePop(wEl);
-
-  // 1) rečnik portala (tačan oblik, pa osnovni oblik iz tabele oblika)
-  const hits = INDEKS ? INDEKS.nadji(word) : [];
-  if (hits.length) {
-    popTr.className = '';
-    popTr.innerHTML = '<span class="src src-rec">📘 Rečnik portala</span>' + hits.slice(0, 3).map(h =>
-      `<div class="hit"><div>${esc(h.stavka.sr)}</div>` +
-      `<div class="hit-meta"><i>${esc(h.stavka.fr)}</i> · ${esc(h.tema.naslov)} · ${esc(h.stavka.nivo)}</div>` +
-      (h.stavka.napomena ? `<div class="hit-note">${esc(h.stavka.napomena)}</div>` : '') + '</div>').join('');
-    placePop(wEl);
-    return;
-  }
-
-  // 2) spoljni prevod; reč se šalje malim slovima, jer Google samostalnu reč
-  //    sa velikim slovom tumači kao ime („Quotidien“ → „Daili“)
-  const mine = current;
-  try {
-    const tr = await translate(word.toLowerCase());
-    if (current !== mine) return;
-    popTr.innerHTML = AUTO + `<div>${esc(tr)}</div>`;
-    popTr.className = '';
-  } catch (err) {
-    if (current !== mine) return;
-    popTr.textContent = 'Prevod trenutno nije dostupan (proveri internet vezu).';
-  }
-  placePop(wEl);
-}
-
-textEl.addEventListener('click', e => {
-  const w = e.target.closest('.w');
-  if (w) { e.stopPropagation(); openPop(w); }
-});
-
-popSentBtn.addEventListener('click', async () => {
-  if (!current) return;
-  const mine = current;
-  current.sEl.classList.add('sel');
-  popSentBtn.disabled = true;
-  popSent.textContent = 'Prevodim rečenicu…';
-  popSent.className = 'show';
-  placePop(current.wEl);
-  try {
-    const tr = await translate(current.sentence);
-    if (current !== mine) return;
-    popSent.innerHTML = AUTO + `<div>${esc(tr)}</div>`;
-  } catch (err) {
-    if (current !== mine) return;
-    popSent.textContent = 'Prevod rečenice trenutno nije dostupan.';
-    popSentBtn.disabled = false;
-  }
-  placePop(current.wEl);
-});
-
-$('pop-say').addEventListener('click', () => {
-  if (!current || !('speechSynthesis' in window)) return;
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(current.word);
-  u.lang = 'fr-FR';
-  speechSynthesis.speak(u);
-});
-
-$('pop-close').addEventListener('click', closePop);
-pop.addEventListener('click', e => e.stopPropagation());
-document.addEventListener('click', closePop);
-document.addEventListener('keydown', e => { if (e.key === 'Escape') closePop(); });
-window.addEventListener('resize', () => { if (current) placePop(current.wEl); });
-window.addEventListener('scroll', () => { if (current) placePop(current.wEl); }, { passive: true });
 
 // ── VELIČINA SLOVA ──────────────────────────────────────
 function setScale(d) {
   scale = Math.min(200, Math.max(70, scale + d));
   textEl.style.fontSize = (1.15 * scale / 100) + 'rem';
   $('sizeLbl').textContent = scale + '%';
-  if (current) placePop(current.wEl);
+  KlikPrevod.pozicioniraj();
 }
 $('smaller').addEventListener('click', () => setScale(-10));
 $('bigger').addEventListener('click', () => setScale(10));

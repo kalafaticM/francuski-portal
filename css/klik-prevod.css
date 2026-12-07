@@ -1,0 +1,71 @@
+/* Klik-prevod (js/klik-prevod.js): klikabilne reči i prozorčić sa prevodom.
+   Koriste ga citac.html i biblioteka.html. Boje čitaju CSS promenljive stranice,
+   a ako ih nema, koriste iste vrednosti kao portal. */
+
+/* ── REČI I REČENICE ── */
+.w { cursor: pointer; border-radius: 3px; }
+.w:hover { background: rgba(201,168,76,0.18); }
+.w.sel { background: rgba(201,168,76,0.35); color: #fff; }
+.s.sel { background: rgba(74,127,181,0.18); border-radius: 3px; }
+
+/* ── POPUP PREVODA ── */
+#pop {
+  position: fixed; z-index: 600;
+  width: min(340px, calc(100vw - 1.5rem));
+  background: var(--midnight, #162032);
+  border: 1px solid rgba(201,168,76,0.45);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+  padding: 1rem 1.1rem;
+  display: none;
+  font-family: 'Lora', Georgia, serif;
+}
+#pop.open { display: block; }
+.pop-head { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+#pop-word {
+  font-family: 'Playfair Display', serif; font-style: italic;
+  font-size: 1.25rem; color: var(--gold-light, #e8c96a);
+  overflow-wrap: anywhere;
+}
+.pop-btns { display: flex; gap: 0.35rem; flex-shrink: 0; }
+.ibtn {
+  background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15);
+  color: var(--cream, #f5eedc); border-radius: 50%; width: 30px; height: 30px;
+  cursor: pointer; font-size: 0.85rem;
+  display: flex; align-items: center; justify-content: center;
+}
+#pop-tr { margin-top: 0.4rem; font-size: 1rem; color: var(--cream, #f5eedc); }
+#pop-tr.muted { color: rgba(245,238,220,0.5); font-style: italic; font-size: 0.88rem; }
+#pop .btn {
+  background: rgba(201,168,76,0.15);
+  border: 1px solid rgba(201,168,76,0.4);
+  border-radius: 8px;
+  color: var(--gold-light, #e8c96a);
+  font-family: 'Lora', serif;
+  cursor: pointer;
+}
+#pop .btn:hover { background: rgba(201,168,76,0.25); }
+#pop .btn:disabled { opacity: 0.5; cursor: default; }
+#pop-sent-btn { margin-top: 0.8rem; width: 100%; font-size: 0.82rem; padding: 0.45rem 0.8rem; }
+#pop-sent {
+  margin-top: 0.7rem; padding: 0.55rem 0.8rem;
+  background: rgba(201,168,76,0.07);
+  border-left: 3px solid var(--gold, #c9a84c);
+  border-radius: 0 6px 6px 0;
+  font-size: 0.85rem; line-height: 1.55; color: rgba(245,238,220,0.85);
+  display: none;
+}
+#pop-sent.show { display: block; }
+
+/* ── IZVOR PREVODA ── */
+.src {
+  display: inline-block; margin-bottom: 0.35rem;
+  font-family: 'DM Mono', monospace; font-size: 0.7rem;
+  padding: 0.12rem 0.5rem; border-radius: 4px;
+}
+.src-rec { color: #6db88a; background: rgba(74,140,106,0.15); border: 1px solid rgba(74,140,106,0.35); }
+.src-auto { color: #e87a6a; background: rgba(212,101,74,0.12); border: 1px solid rgba(212,101,74,0.35); }
+.hit + .hit { margin-top: 0.5rem; padding-top: 0.5rem; border-top: 1px solid rgba(255,255,255,0.08); }
+.hit-meta { font-size: 0.75rem; color: rgba(245,238,220,0.5); margin-top: 0.15rem; }
+.hit-meta i { color: rgba(245,238,220,0.7); }
+.hit-note { font-size: 0.78rem; color: rgba(245,238,220,0.65); margin-top: 0.25rem; }
