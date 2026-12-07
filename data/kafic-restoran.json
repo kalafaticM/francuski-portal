@@ -1,0 +1,1875 @@
+{
+  "id": "kafic-restoran",
+  "naslov": "Kafić i restoran",
+  "ikona": "☕",
+  "opis": "café, addition, plat du jour…",
+  "stavke": [
+    {
+      "fr": "Bonjour ! Qu'est-ce que je vous sers ?",
+      "sr": "Dobar dan! Šta vam poslužujem?",
+      "tip": "dijalog",
+      "nivo": "B2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k1",
+      "govornik": "KON",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Bonjour ! Je voudrais un café crème, s'il vous plaît.",
+      "sr": "Dobar dan! Hteo/htela bih kafé krem, molim vas.",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Très bien. Et avec ça ?",
+      "sr": "Odlično. I uz to?",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k1",
+      "govornik": "KON",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Un verre d'eau, s'il vous plaît. C'est combien ?",
+      "sr": "Čašu vode, molim. Koliko košta?",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Deux euros cinquante. Vous payez comment ?",
+      "sr": "Dva evra pedeset. Kako plaćate?",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k1",
+      "govornik": "KON",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Par carte, s'il vous plaît. Gardez la monnaie.",
+      "sr": "Karticom, molim. Zadržite kusur.",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Merci beaucoup ! Bonne journée !",
+      "sr": "Hvala puno! Lep dan!",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k1",
+      "govornik": "KON",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je voudrais…",
+      "sr": "Hteo/la bih…",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Un café serré / allongé",
+      "sr": "Espreso / duža kafa",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Un café au lait",
+      "sr": "Bela kafa",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "L'addition, s'il vous plaît",
+      "sr": "Račun, molim",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "C'est inclus, le service ?",
+      "sr": "Da li je servis uračunat?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Une table pour deux",
+      "sr": "Sto za dvoje",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Avez-vous du wifi ?",
+      "sr": "Imate li wifi?",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "La carte, s'il vous plaît.",
+      "sr": "Jelovnik (kartu pića), molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Est-ce que cette table est libre ?",
+      "sr": "Da li je ovaj sto slobodan?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On peut s'asseoir en terrasse ?",
+      "sr": "Možemo li da sednemo napolju, na terasi?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous avez du lait d'avoine ?",
+      "sr": "Imate li ovseno mleko?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Un décaféiné, s'il vous plaît.",
+      "sr": "Kafu bez kofeina, molim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "U govoru se često kaže kraće: „un déca“.",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais un chocolat chaud.",
+      "sr": "Hteo/htela bih toplu čokoladu.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Une carafe d'eau, s'il vous plaît.",
+      "sr": "Bokal obične vode, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Voda iz česme u bokalu je u Francuskoj besplatna; flaširana se plaća.",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Un jus d'orange pressé, s'il vous plaît.",
+      "sr": "Ceđeni sok od pomorandže, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est possible d'avoir du sucre ?",
+      "sr": "Može li malo šećera?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Qu'est-ce que vous avez comme pâtisseries ?",
+      "sr": "Koje kolače imate?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux payer par carte ?",
+      "sr": "Mogu li da platim karticom?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Où sont les toilettes, s'il vous plaît ?",
+      "sr": "Gde je toalet, molim vas?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "„Toilettes“ je uvek u množini: „les toilettes sont…“.",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous servez encore le petit-déjeuner ?",
+      "sr": "Da li još služite doručak?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Sur place ou à emporter ?",
+      "sr": "Ovde ili za poneti?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Pitanje prodavca; „sur place“ = pijete/jedete ovde.",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "À emporter, s'il vous plaît.",
+      "sr": "Za poneti, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez m'apporter une cuillère ?",
+      "sr": "Možete li mi doneti kašičicu?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le code du wifi, c'est quoi ?",
+      "sr": "Koja je šifra za wifi?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On peut payer séparément ?",
+      "sr": "Možemo li da platimo odvojeno?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Encore un café, s'il vous plaît.",
+      "sr": "Još jednu kafu, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Monsieur ! / Madame ! S'il vous plaît !",
+      "sr": "Izvinite! (kad dozivaš konobara)",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Konobara ne dozivaj sa „Garçon !“: danas to zvuči nepristojno.",
+      "situacija": "kafic",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ce n'est pas ce que j'ai commandé.",
+      "sr": "To nije ono što sam naručio/naručila.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le café est froid.",
+      "sr": "Kafa je hladna.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a une erreur dans l'addition.",
+      "sr": "U računu ima greška.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Excusez-moi, on attend depuis vingt minutes.",
+      "sr": "Izvinite, čekamo već dvadeset minuta.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„Depuis“ + sadašnje vreme: čekanje još traje.",
+      "situacija": "kafic",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Non merci, ça ira.",
+      "sr": "Ne, hvala, to je dovoljno.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Odgovor na „Et avec ça ?“ ili „Autre chose ?“.",
+      "situacija": "kafic",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ce sera tout, merci.",
+      "sr": "To je sve, hvala.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est pour moi.",
+      "sr": "Ja plaćam. / To je za mene.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Značenje zavisi od trenutka: kod plaćanja „ja plaćam“, kad konobar donese piće „to je moje“.",
+      "situacija": "kafic",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vous invite.",
+      "sr": "Ja častim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Doslovno „pozivam vas“; tako se kaže kad plaćaš za drugoga.",
+      "situacija": "kafic",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'était très bon, merci.",
+      "sr": "Bilo je jako dobro, hvala.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je n'ai pas de monnaie.",
+      "sr": "Nemam sitno.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pas de problème.",
+      "sr": "Nema problema.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Bonne fin de journée !",
+      "sr": "Prijatan ostatak dana!",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Kaže se posle podne; uveče je „Bonne soirée !“.",
+      "situacija": "kafic",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je suis pressé(e).",
+      "sr": "Žurim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Bonsoir ! J'ai une réservation au nom de Dupont.",
+      "sr": "Dobro veče! Imam rezervaciju na ime Dupont.",
+      "tip": "dijalog",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Oui, par ici, s'il vous plaît. Voici la carte.",
+      "sr": "Da, izvolite ovuda. Evo menija.",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k1",
+      "govornik": "KON",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Qu'est-ce que vous recommandez comme plat du jour ?",
+      "sr": "Šta preporučujete kao jelo dana?",
+      "tip": "dijalog",
+      "nivo": "B2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Le saumon grillé avec légumes de saison — c'est excellent !",
+      "sr": "Grilovani losos s povrćem sezone — odlično je!",
+      "tip": "dijalog",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k1",
+      "govornik": "KON",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je suis allergique aux noix. C'est sans noix ?",
+      "sr": "Alergičan/na sam na orašaste plodove. Da li je bez njih?",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Oui, tout à fait. Vous prenez du vin ?",
+      "sr": "Da, potpuno. Uzimate li vino?",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k1",
+      "govornik": "KON",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Un verre de blanc, s'il vous plaît. Et l'addition à la fin.",
+      "sr": "Čašu belog, molim. I račun na kraju.",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je voudrais réserver une table",
+      "sr": "Hteo/la bih da rezervišem sto",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Pour ce soir / pour demain",
+      "sr": "Za večeras / za sutra",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "C'est quoi, le plat du jour ?",
+      "sr": "Šta je jelo dana?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je suis végétarien(ne)",
+      "sr": "Ja sam vegetarijanac/ka",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "C'est délicieux !",
+      "sr": "Odlično je! / Ukusno!",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "On peut partager l'addition ?",
+      "sr": "Možemo li podeliti račun?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Saignant / à point / bien cuit",
+      "sr": "Krvavo / srednje / dobro pečeno",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Vous avez une table de libre ?",
+      "sr": "Imate li slobodan sto?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Nous n'avons pas réservé.",
+      "sr": "Nismo rezervisali.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On peut avoir une table près de la fenêtre ?",
+      "sr": "Možemo li da dobijemo sto pored prozora?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quelle est la spécialité de la maison ?",
+      "sr": "Koji je specijalitet kuće?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vais prendre le menu à vingt euros.",
+      "sr": "Uzeću meni od dvadeset evra.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„Le menu“ je fiksni meni sa više jela po jednoj ceni, a ne jelovnik („la carte“).",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "En entrée, je prends la soupe.",
+      "sr": "Za predjelo uzimam supu.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "„Entrée“ znači predjelo, ne glavno jelo.",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Et comme plat, le poulet rôti.",
+      "sr": "A za glavno jelo pečenu piletinu.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Qu'est-ce qu'il y a dans ce plat ?",
+      "sr": "Šta ima u ovom jelu?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est épicé ?",
+      "sr": "Da li je ljuto?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Est-ce qu'il y a des plats sans gluten ?",
+      "sr": "Ima li jela bez glutena?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous avez un menu enfant ?",
+      "sr": "Imate li dečji meni?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux avoir la sauce à part ?",
+      "sr": "Mogu li da dobijem sos posebno?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Une bouteille d'eau gazeuse, s'il vous plaît.",
+      "sr": "Flašu gazirane vode, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Negazirana voda je „eau plate“.",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quel vin vous conseillez avec le poisson ?",
+      "sr": "Koje vino preporučujete uz ribu?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux voir la carte des desserts ?",
+      "sr": "Mogu li da vidim listu dezerta?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous acceptez les tickets-restaurant ?",
+      "sr": "Primate li bonove za obrok?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„Tickets-restaurant“ su bonovi za ručak koje zaposleni dobijaju od poslodavca.",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il faut attendre combien de temps ?",
+      "sr": "Koliko treba da čekamo?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je n'ai pas encore choisi.",
+      "sr": "Još nisam izabrao/izabrala.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous avez choisi ?",
+      "sr": "Jeste li izabrali?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Pitanje konobara.",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pas pour moi, merci.",
+      "sr": "Ne za mene, hvala.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Bon appétit !",
+      "sr": "Prijatno! (pre jela)",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Odgovor: „Merci, vous aussi !“",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Tout se passe bien ?",
+      "sr": "Da li je sve u redu?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Konobar pita tokom obroka.",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Oui, c'est parfait, merci.",
+      "sr": "Da, savršeno je, hvala.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "La viande est trop cuite.",
+      "sr": "Meso je prepečeno.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Mon plat est froid.",
+      "sr": "Moje jelo je hladno.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il manque une fourchette.",
+      "sr": "Nedostaje viljuška.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On attend encore nos boissons.",
+      "sr": "Još čekamo pića.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je suis désolé(e), je ne peux pas manger ça.",
+      "sr": "Žao mi je, ne mogu to da jedem.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je n'ai plus faim, merci.",
+      "sr": "Nisam više gladan/gladna, hvala.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez me mettre le reste dans une boîte ?",
+      "sr": "Možete li mi spakovati ostatak za poneti?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "U Francuskoj to nije uobičajeno kao u Americi, ali se sve češće traži.",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Mes compliments au chef !",
+      "sr": "Pohvale kuvaru!",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais annuler ma réservation.",
+      "sr": "Hteo/htela bih da otkažem rezervaciju.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Nous sommes complets ce soir.",
+      "sr": "Večeras nemamo slobodnih mesta.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Odgovor osoblja; „complet“ = popunjeno.",
+      "situacija": "restoran",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le café",
+      "sr": "kafa",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je prends un café tous les matins."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "un café serré",
+      "sr": "espreso",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Un café serré, s'il vous plaît."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "un café crème",
+      "sr": "bela kafa",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Un café crème et un croissant, merci."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "un café allongé",
+      "sr": "duža kafa",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je préfère un café allongé."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "un thé",
+      "sr": "čaj",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je voudrais un thé au citron."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'addition",
+      "sr": "račun (restoran)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "L'addition, s'il vous plaît!"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le pourboire",
+      "sr": "napojnica",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "On laisse un pourboire?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la terrasse",
+      "sr": "terasa",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "On s'installe en terrasse?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le serveur",
+      "sr": "konobar",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le serveur est très attentionné."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la carte",
+      "sr": "jelovnik (slobodan izbor)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je vais commander à la carte."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le menu",
+      "sr": "fiksni meni",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le menu à 15€ comprend trois plats."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'entrée",
+      "sr": "predjelo",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Comme entrée, je prends la soupe."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le plat principal",
+      "sr": "glavno jelo",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le plat principal est le bœuf bourguignon."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le dessert",
+      "sr": "desert",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je voudrais une crème brûlée."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le plat du jour",
+      "sr": "jelo dana",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Quel est le plat du jour?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la spécialité",
+      "sr": "specijalitet",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La bouillabaisse est une spécialité."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le fromage",
+      "sr": "sir",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La France a plus de 300 fromages."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la baguette",
+      "sr": "baget",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'achète une baguette tous les matins."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'apéritif",
+      "sr": "aperitiv",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "L'apéritif est servi à 18h."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "végétarien(ne)",
+      "sr": "vegetarijanac",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Avez-vous des options végétariennes?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "sans gluten",
+      "sr": "bez glutena",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je cherche des plats sans gluten."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la recette",
+      "sr": "kuhinjski recept",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "C'est une vieille recette de famille."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les ingrédients",
+      "sr": "sastojci",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Quels sont les ingrédients?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le chef cuisinier",
+      "sr": "glavni kuvar",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le chef a deux étoiles Michelin."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la réservation",
+      "sr": "rezervacija",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai une réservation au nom de Dupont."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "commander",
+      "sr": "naručiti",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je suis prêt à commander."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le vin",
+      "sr": "vino",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Un verre de vin rouge, s'il vous plaît."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la boulangerie",
+      "sr": "pekara",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "La boulangerie ouvre à 7h."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la pâtisserie",
+      "sr": "poslastičarnica",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Cette pâtisserie est excellente."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "garder la monnaie",
+      "sr": "zadržati kusur",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Gardez la monnaie, s'il vous plaît."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les fruits et légumes",
+      "sr": "voće i povrće",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'achète mes légumes au marché."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la tomate",
+      "sr": "paradajz",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Ces tomates sont excellentes."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la courgette",
+      "sr": "tikvica",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je voudrais quelques courgettes."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le basilic",
+      "sr": "bosiljak",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Du basilic frais, s'il vous plaît."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le persil",
+      "sr": "peršun",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je vous offre le persil."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les herbes aromatiques",
+      "sr": "aromatično bilje",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Vous avez des herbes aromatiques?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les produits laitiers",
+      "sr": "mlečni proizvodi",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le rayon produits laitiers est au fond."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le poisson",
+      "sr": "riba",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je voudrais 500g de saumon frais."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la viande",
+      "sr": "meso",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je cherche de la viande de qualité."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le poulet",
+      "sr": "piletina",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Un poulet entier, s'il vous plaît."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les épices",
+      "sr": "začini",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Cette recette utilise des épices orientales."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'huile d'olive",
+      "sr": "maslinovo ulje",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "L'huile d'olive extra vierge est la meilleure."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le miel",
+      "sr": "med",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Ce miel vient d'un apiculteur local."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la confiture",
+      "sr": "džem",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "La confiture de framboises est délicieuse."
+      },
+      "izvor": [
+        "portal"
+      ]
+    }
+  ],
+  "situacije": {
+    "kafic": {
+      "naslov": "Au Café — U Kafiću",
+      "ikona": "☕",
+      "opis": "Naručivanje pića, plaćanje, small talk sa konobarom. Kafić je srce francuske kulture — <em>le café</em> je ritual, ne samo piće.",
+      "raspored": [
+        {
+          "vrsta": "dijalog",
+          "naslov": "🎭 Kompletan dijalog",
+          "odeljak": "k1"
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "📋 Korisne fraze",
+              "odeljak": "k2"
+            },
+            {
+              "vrsta": "zasto",
+              "naslov": "💡 Zašto se tako kaže",
+              "odeljak": "k3"
+            }
+          ]
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "💬 Molbe i pitanja",
+              "odeljak": "k5"
+            },
+            {
+              "vrsta": "fraze",
+              "naslov": "🗣️ Odgovori, reakcije i problemi",
+              "odeljak": "k6"
+            }
+          ]
+        },
+        {
+          "vrsta": "greske",
+          "naslov": "⚠️ Tipične greške",
+          "odeljak": "k4"
+        }
+      ],
+      "zasto": {
+        "k3": [
+          "<strong>„Je voudrais\"</strong> (kondicional) je mnogo uljudnije od <strong>„Je veux\"</strong> (sadašnje) — kao razlika između „hteo bih\" i „hoću\".",
+          "<strong>„S'il vous plaît\"</strong> — uvek dodaj! Francuzi cene formalnost čak i u kafiću.",
+          "<strong>„Un café\"</strong> u Francuskoj podrazumeva espreso — ako hoćeš nešto drugo, precizno reci.",
+          "<strong>„Bonjour\"</strong> pri ulasku je obavezno — ignorisati pozdrav smatra se nepristojnim."
+        ]
+      },
+      "greske": {
+        "k4": [
+          {
+            "pogresno": "Je veux un café.",
+            "ispravno": "Je voudrais un café.",
+            "objasnjenje": "„Vouloir\" u sadašnjem vremenu zvuči grubo — kondicional je standard za narudžbine."
+          },
+          {
+            "pogresno": "Un café avec lait.",
+            "ispravno": "Un café au lait / Un café crème.",
+            "objasnjenje": "Upotreba predloga: „au lait\" (s mlekom), ne „avec lait\" bez člana."
+          },
+          {
+            "pogresno": "Donnez-moi l'addition.",
+            "ispravno": "L'addition, s'il vous plaît.",
+            "objasnjenje": "Imperativ bez „s'il vous plaît\" može zvučati naredbenički. Kratka forma s molbom je prirodnija."
+          }
+        ]
+      }
+    },
+    "restoran": {
+      "naslov": "Au Restaurant — U Restoranu",
+      "ikona": "🍽️",
+      "opis": "Rezervacija, narudžbina, alergije, plaćanje. Francuzi jedu sporo i s uživanjem — nemoj žuriti!",
+      "raspored": [
+        {
+          "vrsta": "dijalog",
+          "naslov": "🎭 Kompletan dijalog",
+          "odeljak": "k1"
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "📋 Korisne fraze",
+              "odeljak": "k2"
+            },
+            {
+              "vrsta": "zasto",
+              "naslov": "💡 Zašto se tako kaže",
+              "odeljak": "k3"
+            }
+          ]
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "💬 Molbe i pitanja",
+              "odeljak": "k5"
+            },
+            {
+              "vrsta": "fraze",
+              "naslov": "🗣️ Odgovori, reakcije i problemi",
+              "odeljak": "k6"
+            }
+          ]
+        },
+        {
+          "vrsta": "greske",
+          "naslov": "⚠️ Tipične greške",
+          "odeljak": "k4"
+        }
+      ],
+      "zasto": {
+        "k3": [
+          "<strong>„Entrée\"</strong> u francuskom znači <strong>predjelo</strong> (ne glavno jelo) — česta konfuzija s engleskim!",
+          "<strong>„La carte\"</strong> = meni koji biraš slobodno; <strong>„le menu\"</strong> = fiksni meni s više kurseva po ceni.",
+          "<strong>„Bon appétit\"</strong> kaže konobar ili domaćin — gosti ga ne govore prvi jedni drugima.",
+          "Tipping nije obavezan (servis je uračunat), ali je cenjen: ostavljaš sitniš na stolu."
+        ]
+      },
+      "greske": {
+        "k4": [
+          {
+            "pogresno": "Je veux le menu, s'il vous plaît. (misleći na kartu)",
+            "ispravno": "Je voudrais la carte, s'il vous plaît.",
+            "objasnjenje": "„Menu\" u FR = fiksni trokursni obrok; „carte\" = à la carte meni s izborom."
+          },
+          {
+            "pogresno": "L'entrée principale, s'il vous plaît.",
+            "ispravno": "Le plat principal, s'il vous plaît.",
+            "objasnjenje": "„Entrée\" = predjelo (starter). Glavno jelo = „le plat\" ili „le plat principal\"."
+          },
+          {
+            "pogresno": "Je suis allergie aux noix.",
+            "ispravno": "Je suis allergique aux noix.",
+            "objasnjenje": "Pridev „allergique\" (ne imenica „allergie\") uz „être\"."
+          }
+        ]
+      }
+    }
+  }
+}

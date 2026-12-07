@@ -1,0 +1,1826 @@
+{
+  "id": "put-prevoz",
+  "naslov": "Put, orijentacija, prevoz",
+  "ikona": "🚆",
+  "opis": "TGV, quai, tout droit…",
+  "stavke": [
+    {
+      "fr": "Excusez-moi, monsieur. Je cherche la rue de Rivoli.",
+      "sr": "Izvinite, gospodine. Tražim ulicu de Rivoli.",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Alors… vous allez tout droit jusqu'au carrefour.",
+      "sr": "Dakle… idete pravo do raskrsnice.",
+      "tip": "dijalog",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k1",
+      "govornik": "GRĐ",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Jusqu'au carrefour, d'accord.",
+      "sr": "Do raskrsnice, razumem.",
+      "tip": "dijalog",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Ensuite vous tournez à gauche. C'est la deuxième rue à droite.",
+      "sr": "Zatim skrenete levo. To je druga ulica desno.",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k1",
+      "govornik": "GRĐ",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "C'est loin d'ici ? Combien de temps à pied ?",
+      "sr": "Da li je daleko odavde? Koliko pešice?",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Non, c'est à cinq minutes environ.",
+      "sr": "Ne, otprilike je 5 minuta.",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k1",
+      "govornik": "GRĐ",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Merci beaucoup, c'est très aimable !",
+      "sr": "Hvala puno, veoma ste ljubazni!",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Tout droit",
+      "sr": "Pravo",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "À gauche / à droite",
+      "sr": "Levo / desno",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Tournez à gauche",
+      "sr": "Skrenite levo",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Au carrefour / au rond-point",
+      "sr": "Na raskrsnici / kružnom toku",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "C'est à 200 mètres",
+      "sr": "Na 200 metara je",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "En face de / à côté de",
+      "sr": "Nasuprot / pored",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Vous pouvez répéter ?",
+      "sr": "Možete li ponoviti?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Pardon, vous êtes d'ici ?",
+      "sr": "Izvinite, da li ste odavde?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je suis perdu(e).",
+      "sr": "Izgubio/izgubila sam se.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Excusez-moi, où se trouve la gare ?",
+      "sr": "Izvinite, gde se nalazi železnička stanica?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Pitanje uvek počni sa „Excusez-moi“ ili „Pardon“.",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a une pharmacie près d'ici ?",
+      "sr": "Ima li apoteka ovde u blizini?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Comment on va au musée ?",
+      "sr": "Kako se ide do muzeja?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est par où, le centre-ville ?",
+      "sr": "Kuda se ide do centra?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est la bonne direction pour la plage ?",
+      "sr": "Da li je ovo pravi smer za plažu?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On peut y aller à pied ?",
+      "sr": "Može li se stići peške?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez me montrer sur la carte ?",
+      "sr": "Možete li mi pokazati na mapi?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est quelle rue, ici ?",
+      "sr": "Koja je ovo ulica?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a un distributeur dans le coin ?",
+      "sr": "Ima li bankomat u blizini?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„Dans le coin“ = u blizini, u ovom kraju.",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez parler plus lentement ?",
+      "sr": "Možete li da govorite sporije?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Où est l'entrée ?",
+      "sr": "Gde je ulaz?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est ouvert au public ?",
+      "sr": "Da li je otvoreno za posetioce?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je cherche l'arrêt du bus 38.",
+      "sr": "Tražim stanicu autobusa 38.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est après le pont ?",
+      "sr": "Da li je posle mosta?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Continuez jusqu'aux feux.",
+      "sr": "Nastavite do semafora.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "„Les feux“ (množina) = semafor.",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Prenez la première rue à gauche.",
+      "sr": "Skrenite u prvu ulicu levo.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Traversez la place.",
+      "sr": "Pređite preko trga.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Passez le pont.",
+      "sr": "Pređite most.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est au bout de la rue.",
+      "sr": "Na kraju je ulice.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est au coin de la rue.",
+      "sr": "Na uglu je ulice.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est juste derrière l'église.",
+      "sr": "Odmah je iza crkve.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est entre la poste et la banque.",
+      "sr": "Između pošte i banke je.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous ne pouvez pas le rater.",
+      "sr": "Ne možete da promašite.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est tout près.",
+      "sr": "Sasvim je blizu.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est assez loin, prenez le métro.",
+      "sr": "Prilično je daleko, uzmite metro.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous êtes dans la mauvaise direction.",
+      "sr": "Idete u pogrešnom smeru.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il faut faire demi-tour.",
+      "sr": "Treba da se vratite nazad.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je ne sais pas, je ne suis pas d'ici.",
+      "sr": "Ne znam, nisam odavde.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Désolé(e), je ne connais pas.",
+      "sr": "Izvinite, ne znam gde je to.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Montez la rue jusqu'en haut.",
+      "sr": "Idite uz ulicu do vrha.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "proveri": true,
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "D'accord, merci, j'ai compris.",
+      "sr": "Važi, hvala, razumeo/razumela sam.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "put",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Bonjour ! Un aller-retour pour Lyon, s'il vous plaît.",
+      "sr": "Dobar dan! Povratnu kartu za Lyon, molim.",
+      "tip": "dijalog",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Pour quel jour et à quelle heure ?",
+      "sr": "Za koji dan i u koje vreme?",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k1",
+      "govornik": "BLA",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Demain matin, le plus tôt possible. Et retour vendredi soir.",
+      "sr": "Sutra ujutro, što ranije. I povratak u petak uveče.",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "J'ai un TGV à 7h15. Première ou seconde classe ?",
+      "sr": "Imam TGV u 7h15. Prva ili druga klasa?",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k1",
+      "govornik": "BLA",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Seconde, s'il vous plaît. C'est obligatoire de réserver ?",
+      "sr": "Druga, molim. Da li je obavezna rezervacija?",
+      "tip": "dijalog",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Oui, sur le TGV c'est toujours obligatoire.",
+      "sr": "Da, na TGV-u je uvek obavezna.",
+      "tip": "dijalog",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k1",
+      "govornik": "BLA",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Un carnet de tickets, s'il vous plaît",
+      "sr": "Knjižicu karata (10 kom), molim",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "C'est quelle ligne pour Opéra ?",
+      "sr": "Koja linija za Operu?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Il faut changer à Châtelet ?",
+      "sr": "Treba li presesti u Châteletu?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "C'est le bon quai ?",
+      "sr": "Da li je ovo pravi peron?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Le prochain bus, c'est à quelle heure ?",
+      "sr": "Sledeći autobus, u koje vreme?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Taxi ! Vous êtes libre ?",
+      "sr": "Taksi! Da li ste slobodni?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "un aller simple",
+      "sr": "karta u jednom smeru",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "un aller-retour",
+      "sr": "povratna karta",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le quai",
+      "sr": "peron",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la correspondance",
+      "sr": "presedanje",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "composter",
+      "sr": "poništiti kartu",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "en retard",
+      "sr": "kasni",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "à l'heure",
+      "sr": "na vreme",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le terminus",
+      "sr": "krajnja stanica",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Il y a un train direct pour Bordeaux ?",
+      "sr": "Ima li direktan voz za Bordo?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le train part de quel quai ?",
+      "sr": "Sa kog perona polazi voz?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le train a combien de retard ?",
+      "sr": "Koliko kasni voz?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Où est-ce que j'achète un ticket ?",
+      "sr": "Gde mogu da kupim kartu?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "„Ticket“ se kaže za metro i autobus, a „billet“ za voz.",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a une réduction pour les jeunes ?",
+      "sr": "Ima li popust za mlade?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux changer mon billet ?",
+      "sr": "Mogu li da promenim kartu?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Cette place est libre ?",
+      "sr": "Da li je ovo mesto slobodno?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ce bus va à l'aéroport ?",
+      "sr": "Da li ovaj autobus ide do aerodroma?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez me dire quand descendre ?",
+      "sr": "Možete li da mi kažete kada da siđem?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quel est le prochain arrêt ?",
+      "sr": "Koja je sledeća stanica?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Où est la sortie ?",
+      "sr": "Gde je izlaz?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous m'emmenez à cette adresse, s'il vous plaît ?",
+      "sr": "Možete li da me odvezete na ovu adresu?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Taksi.",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est combien pour aller à la gare ?",
+      "sr": "Koliko košta vožnja do stanice?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Taksi.",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez vous arrêter ici ?",
+      "sr": "Možete li da stanete ovde?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux mettre ma valise ici ?",
+      "sr": "Mogu li da stavim kofer ovde?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "À quelle heure arrive le train à Paris ?",
+      "sr": "U koliko sati voz stiže u Pariz?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Où est la consigne à bagages ?",
+      "sr": "Gde je garderoba za prtljag?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le train est annulé.",
+      "sr": "Voz je otkazan.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a une grève aujourd'hui.",
+      "sr": "Danas je štrajk.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Štrajkovi u prevozu nisu retki; proveri na sajtu SNCF ili RATP.",
+      "situacija": "prevoz",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "J'ai raté mon train.",
+      "sr": "Propustio/propustila sam voz.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "J'ai perdu mon billet.",
+      "sr": "Izgubio/izgubila sam kartu.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Mon ticket ne passe pas.",
+      "sr": "Karta mi ne prolazi na ulazu.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le distributeur ne marche pas.",
+      "sr": "Automat za karte ne radi.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a des travaux sur la ligne.",
+      "sr": "Na liniji se izvode radovi.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je descends au prochain arrêt.",
+      "sr": "Silazim na sledećoj stanici.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pardon, je descends !",
+      "sr": "Izvinite, silazim!",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Kaže se u punom vozilu kad treba da prođeš do vrata.",
+      "situacija": "prevoz",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vais être en retard.",
+      "sr": "Zakasniću.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Votre titre de transport, s'il vous plaît.",
+      "sr": "Vašu kartu, molim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Reč kontrolora; „titre de transport“ je zvaničan naziv za kartu.",
+      "situacija": "prevoz",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je n'ai pas eu le temps de composter.",
+      "sr": "Nisam stigao/stigla da poništim kartu.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est complet.",
+      "sr": "Sve je popunjeno.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Attention à la marche en descendant du train.",
+      "sr": "Pazite na stepenik pri izlasku iz voza.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Česta najava u vozovima i metrou.",
+      "situacija": "prevoz",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Bon voyage !",
+      "sr": "Srećan put!",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "prevoz",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'aéroport",
+      "sr": "aerodrom",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je suis à l'aéroport depuis deux heures."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la gare",
+      "sr": "železnička stanica",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le train part de la gare centrale."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le billet",
+      "sr": "karta",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai acheté mon billet en ligne."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le passeport",
+      "sr": "pasoš",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Mon passeport expire dans un mois."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la valise",
+      "sr": "kofer",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Ma valise est trop lourde."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le vol",
+      "sr": "let",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le vol dure deux heures et demie."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le retard",
+      "sr": "kašnjenje",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le train a du retard de trente minutes."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la correspondance",
+      "sr": "presedanje",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Il faut changer à Lyon."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'enregistrement",
+      "sr": "check-in (aerodrom)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "L'enregistrement ferme 45 min avant."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la carte d'embarquement",
+      "sr": "karta za ukrcaj",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "N'oubliez pas votre carte d'embarquement."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "composter",
+      "sr": "kompostirati kartu",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Composez votre billet avant de monter!"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "un aller simple",
+      "sr": "karta u jednom pravcu",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Un aller simple pour Bordeaux."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "un aller-retour",
+      "sr": "povratna karta",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Un aller-retour pour Lyon, s'il vous plaît."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le quai",
+      "sr": "peron",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le train part du quai numéro 5."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le TGV",
+      "sr": "brzi voz",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le TGV Paris-Lyon dure 2 heures."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le carnet de tickets",
+      "sr": "karnet karata",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Un carnet de 10 tickets, s'il vous plaît."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la carte Navigo",
+      "sr": "Navigo kartica",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "La carte Navigo semaine coûte 30 euros."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le RER",
+      "sr": "prigradska železnica",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Prenez le RER B pour CDG."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la navette",
+      "sr": "naveta, šatl",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La navette relie l'aéroport au centre."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le péage",
+      "sr": "naplata autoputa",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le péage coûte 8 euros."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'embouteillage",
+      "sr": "saobraćajna gužva",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Il y a un embouteillage sur le périphérique."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le VTC",
+      "sr": "taksi aplikacija (Uber)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai commandé un VTC pour l'aéroport."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le séjour",
+      "sr": "boravak",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Notre séjour à Paris a duré une semaine."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la destination",
+      "sr": "destinacija",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Quelle est votre destination finale?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le décalage horaire",
+      "sr": "razlika u vremenskim zonama",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai du mal avec le décalage horaire."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la douane",
+      "sr": "carina",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Avez-vous quelque chose à déclarer?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le guide touristique",
+      "sr": "turistički vodič",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le guide parle plusieurs langues."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la réservation",
+      "sr": "rezervacija",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai fait une réservation en ligne."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le terminus",
+      "sr": "krajnja stanica",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "C'est le terminus, tout le monde descend."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "à l'heure",
+      "sr": "na vreme",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le train est à l'heure aujourd'hui."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la rue",
+      "sr": "ulica",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Cette rue est très animée."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les transports en commun",
+      "sr": "javni prevoz",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je prends les transports en commun."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la circulation",
+      "sr": "saobraćaj",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La circulation est dense le matin."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le feu de circulation",
+      "sr": "semafor",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Attendez au feu rouge."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'arrêt de bus",
+      "sr": "autobuska stanica",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "L'arrêt de bus est juste en face."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le centre-ville",
+      "sr": "centar grada",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le centre-ville est difficile à garer."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le parking",
+      "sr": "parking",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Il y a un parking souterrain."
+      },
+      "izvor": [
+        "portal"
+      ]
+    }
+  ],
+  "situacije": {
+    "put": {
+      "naslov": "S'orienter — Orijentacija i Pitanje Puta",
+      "ikona": "🗺️",
+      "opis": "Traženje smera, razumevanje uputstava. Pariz može biti zbunjujući — evo kako da pitaš i razumeš odgovor.",
+      "raspored": [
+        {
+          "vrsta": "dijalog",
+          "naslov": "🎭 Kompletan dijalog",
+          "odeljak": "k1"
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "📋 Smerovi",
+              "odeljak": "k2"
+            },
+            {
+              "vrsta": "zasto",
+              "naslov": "💡 Zašto se tako kaže",
+              "odeljak": "k3"
+            }
+          ]
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "💬 Molbe i pitanja",
+              "odeljak": "k5"
+            },
+            {
+              "vrsta": "fraze",
+              "naslov": "🗣️ Odgovori, reakcije i problemi",
+              "odeljak": "k6"
+            }
+          ]
+        },
+        {
+          "vrsta": "greske",
+          "naslov": "⚠️ Tipične greške",
+          "odeljak": "k4"
+        }
+      ],
+      "zasto": {
+        "k3": [
+          "<strong>„Excusez-moi\"</strong> pre pitanja je obavezno — prići nekome bez pozdrava smatramo nepristojnim.",
+          "<strong>„Vous pouvez répéter plus lentement ?\"</strong> — nema srama reći da ne razumeš! Francuzi to cene.",
+          "<strong>„C'est par là\"</strong> (tamo, u tom smeru) — korisno kad nisi siguran u tačnu udaljenost.",
+          "Uvek ponovi smernicu (comme écho): „Jusqu'au carrefour, d'accord\" — potvrđuješ da si razumeo/la."
+        ]
+      },
+      "greske": {
+        "k4": [
+          {
+            "pogresno": "Où est la rue de Rivoli ? (direktno, bez uvoda)",
+            "ispravno": "Excusez-moi, je cherche la rue de Rivoli.",
+            "objasnjenje": "Direktno pitanje bez uvoda zvuči grubo. Uvek: Excusez-moi + kontekst pre pitanja."
+          },
+          {
+            "pogresno": "Allez tout droitement.",
+            "ispravno": "Allez tout droit.",
+            "objasnjenje": "„Droit\" kao prilog ne dobija „-ement\". Samo „tout droit\" je tačan oblik."
+          }
+        ]
+      }
+    },
+    "prevoz": {
+      "naslov": "Les Transports — Prevoz",
+      "ikona": "🚆",
+      "opis": "Metro, voz, taksi. SNCF, RATP — francuski prevozni sistem je odličan, ali ima sopstveni vokabular.",
+      "raspored": [
+        {
+          "vrsta": "dijalog",
+          "naslov": "🎭 Na blagajni — kupovina karte",
+          "odeljak": "k1"
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "📋 Metro & gradski prevoz",
+              "odeljak": "k2"
+            },
+            {
+              "vrsta": "pojmovi",
+              "naslov": "💡 Ključni pojmovi",
+              "odeljak": "k3"
+            }
+          ]
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "💬 Molbe i pitanja",
+              "odeljak": "k5"
+            },
+            {
+              "vrsta": "fraze",
+              "naslov": "🗣️ Odgovori, reakcije i problemi",
+              "odeljak": "k6"
+            }
+          ]
+        },
+        {
+          "vrsta": "greske",
+          "naslov": "⚠️ Tipične greške",
+          "odeljak": "k4"
+        }
+      ],
+      "greske": {
+        "k4": [
+          {
+            "pogresno": "Oublier de composter le billet !",
+            "ispravno": "Toujours composter avant de monter dans le train !",
+            "objasnjenje": "Zaboravljanje poništavanja karte (compostage) = kazna! Na SNCF prugama je obavezno pre ulaska u voz."
+          },
+          {
+            "pogresno": "Je veux aller à Lyon. Un billet.",
+            "ispravno": "Un aller simple pour Lyon, s'il vous plaît.",
+            "objasnjenje": "Na blagajni je uobičajeno direktno tražiti kartu (aller/retour za + destinacija) — kratko i jasno."
+          }
+        ]
+      }
+    }
+  }
+}

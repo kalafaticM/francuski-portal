@@ -1,0 +1,1497 @@
+{
+ "izvor": "Lexique 3.83, www.lexique.org (B. New, C. Pallier i saradnici)",
+ "licenca": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/",
+ "napomena": "GENERISANO pomoću tools/oblici.js — ne menjati ručno.",
+ "reci": [
+  "abonnement",
+  "actualité",
+  "addition",
+  "algorithme",
+  "aller-retour",
+  "allergie",
+  "allongé",
+  "annulation",
+  "application",
+  "apéritif",
+  "article",
+  "ascenseur",
+  "assurance-vie",
+  "aéroport",
+  "baguette",
+  "banlieue",
+  "basilic",
+  "bibliothèque",
+  "bien-être",
+  "billet",
+  "bio",
+  "biodiversité",
+  "biodégradable",
+  "biologique",
+  "blessure",
+  "boucherie",
+  "boulangerie",
+  "boutique",
+  "bug",
+  "bureau",
+  "bénévolat",
+  "café",
+  "caisse",
+  "candidature",
+  "canicule",
+  "carte",
+  "caution",
+  "centre-ville",
+  "chambre",
+  "chauffage",
+  "chaîne",
+  "check-in",
+  "check-out",
+  "chef-d'œuvre",
+  "chirurgien",
+  "chèque",
+  "chômage",
+  "cinéma",
+  "circulation",
+  "climatisation",
+  "cloud",
+  "coffre-fort",
+  "collègue",
+  "colocation",
+  "commander",
+  "commissariat",
+  "commission",
+  "compost",
+  "composter",
+  "comprimé",
+  "comptoir",
+  "concert",
+  "confiture",
+  "consulter",
+  "contrat",
+  "convalescence",
+  "cordialement",
+  "correspondance",
+  "coton",
+  "courgette",
+  "crédit",
+  "cteur",
+  "cuir",
+  "cv",
+  "cybersécurité",
+  "danse",
+  "demi-pension",
+  "diagnostic",
+  "direct",
+  "dosage",
+  "douane",
+  "douleur",
+  "débat",
+  "découvert",
+  "déforestation",
+  "démission",
+  "dépenser",
+  "emballer",
+  "embouteillage",
+  "emploi",
+  "enregistrement",
+  "entreprise",
+  "entrée",
+  "environnement",
+  "exposition",
+  "facture",
+  "faune",
+  "festival",
+  "fièvre",
+  "flore",
+  "formation",
+  "fracture",
+  "frais",
+  "fraîche",
+  "fromage",
+  "fromagerie",
+  "gare",
+  "grippe",
+  "grève",
+  "guichet",
+  "hôpital",
+  "iban",
+  "immeuble",
+  "indépendant",
+  "indépendante",
+  "inondation",
+  "journal",
+  "journaliste",
+  "licenciement",
+  "littérature",
+  "livraison",
+  "locataire",
+  "logiciel",
+  "loyer",
+  "mairie",
+  "manifestation",
+  "marché",
+  "marque",
+  "match",
+  "menu",
+  "miel",
+  "minibar",
+  "mode",
+  "monsieur",
+  "musée",
+  "médaille",
+  "médecin",
+  "médicament",
+  "nausée",
+  "navette",
+  "nuitée",
+  "numérique",
+  "ong",
+  "opéra",
+  "ordonnance",
+  "panier",
+  "parc",
+  "parking",
+  "passe-temps",
+  "passeport",
+  "persil",
+  "petit-déjeuner",
+  "pharmacie",
+  "piscine",
+  "plafond",
+  "podcast",
+  "pointure",
+  "poisson",
+  "pollution",
+  "posologie",
+  "poste",
+  "poubelle",
+  "poulet",
+  "pourboire",
+  "prix",
+  "programmation",
+  "promotion",
+  "propriétaire",
+  "prélèvement",
+  "publicité",
+  "pâtisserie",
+  "péage",
+  "quai",
+  "quartier",
+  "quotidien",
+  "quotidienne",
+  "randonnée",
+  "rayon",
+  "recette",
+  "recyclage",
+  "rembourser",
+  "remise",
+  "reposer",
+  "rer",
+  "retard",
+  "retraite",
+  "rez-de-chaussée",
+  "reçu",
+  "rhume",
+  "rib",
+  "robot",
+  "roman",
+  "rt",
+  "rue",
+  "rveur",
+  "réception",
+  "réservation",
+  "réunion",
+  "saignant",
+  "salaire",
+  "santé",
+  "sirop",
+  "solde",
+  "sondage",
+  "spa",
+  "spectacle",
+  "spécialité",
+  "stage",
+  "stagiaire",
+  "streaming",
+  "stress",
+  "supermarché",
+  "syndicat",
+  "sécheresse",
+  "séjour",
+  "tableau",
+  "taille",
+  "tarif",
+  "terminus",
+  "terrasse",
+  "tgv",
+  "thé",
+  "théâtre",
+  "tination",
+  "tomate",
+  "toux",
+  "télétravail",
+  "urgence",
+  "vaccin",
+  "valise",
+  "vendeur",
+  "vernissage",
+  "viande",
+  "victoire",
+  "vin",
+  "virement",
+  "vitrine",
+  "voisin",
+  "vol",
+  "vtc",
+  "végétarien",
+  "végétarienne",
+  "échanger",
+  "écologie",
+  "émission",
+  "éolienne",
+  "équipe",
+  "événement"
+ ],
+ "oblici": {
+  "abonnements": [
+   "abonnement"
+  ],
+  "actualités": [
+   "actualité"
+  ],
+  "additions": [
+   "addition"
+  ],
+  "algorithmes": [
+   "algorithme"
+  ],
+  "allergies": [
+   "allergie"
+  ],
+  "allers-retours": [
+   "aller-retour"
+  ],
+  "allongée": [
+   "allongé"
+  ],
+  "allongées": [
+   "allongé"
+  ],
+  "allongés": [
+   "allongé"
+  ],
+  "annulations": [
+   "annulation"
+  ],
+  "applications": [
+   "application"
+  ],
+  "apéritifs": [
+   "apéritif"
+  ],
+  "apéritive": [
+   "apéritif"
+  ],
+  "apéritives": [
+   "apéritif"
+  ],
+  "articles": [
+   "article"
+  ],
+  "ascenseurs": [
+   "ascenseur"
+  ],
+  "assurances-vie": [
+   "assurance-vie"
+  ],
+  "aéroports": [
+   "aéroport"
+  ],
+  "baguettes": [
+   "baguette"
+  ],
+  "banlieues": [
+   "banlieue"
+  ],
+  "bibliothèques": [
+   "bibliothèque"
+  ],
+  "billets": [
+   "billet"
+  ],
+  "biodégradables": [
+   "biodégradable"
+  ],
+  "biologiques": [
+   "biologique"
+  ],
+  "blessures": [
+   "blessure"
+  ],
+  "boucheries": [
+   "boucherie"
+  ],
+  "boulangeries": [
+   "boulangerie"
+  ],
+  "boutiques": [
+   "boutique"
+  ],
+  "bugs": [
+   "bug"
+  ],
+  "bureaux": [
+   "bureau"
+  ],
+  "cafés": [
+   "café"
+  ],
+  "caisses": [
+   "caisse"
+  ],
+  "candidatures": [
+   "candidature"
+  ],
+  "canicules": [
+   "canicule"
+  ],
+  "cartes": [
+   "carte"
+  ],
+  "cautions": [
+   "caution"
+  ],
+  "chambres": [
+   "chambre"
+  ],
+  "chaînes": [
+   "chaîne"
+  ],
+  "chirurgienne": [
+   "chirurgien"
+  ],
+  "chirurgiens": [
+   "chirurgien"
+  ],
+  "chèques": [
+   "chèque"
+  ],
+  "cinémas": [
+   "cinéma"
+  ],
+  "circulations": [
+   "circulation"
+  ],
+  "coffres-forts": [
+   "coffre-fort"
+  ],
+  "collègues": [
+   "collègue"
+  ],
+  "commanda": [
+   "commander"
+  ],
+  "commandai": [
+   "commander"
+  ],
+  "commandaient": [
+   "commander"
+  ],
+  "commandais": [
+   "commander"
+  ],
+  "commandait": [
+   "commander"
+  ],
+  "commandant": [
+   "commander"
+  ],
+  "commande": [
+   "commander"
+  ],
+  "commandent": [
+   "commander"
+  ],
+  "commandera": [
+   "commander"
+  ],
+  "commanderai": [
+   "commander"
+  ],
+  "commanderait": [
+   "commander"
+  ],
+  "commanderas": [
+   "commander"
+  ],
+  "commanderez": [
+   "commander"
+  ],
+  "commanderons": [
+   "commander"
+  ],
+  "commanderont": [
+   "commander"
+  ],
+  "commandes": [
+   "commander"
+  ],
+  "commandez": [
+   "commander"
+  ],
+  "commandiez": [
+   "commander"
+  ],
+  "commandions": [
+   "commander"
+  ],
+  "commandons": [
+   "commander"
+  ],
+  "commandât": [
+   "commander"
+  ],
+  "commandèrent": [
+   "commander"
+  ],
+  "commandé": [
+   "commander"
+  ],
+  "commandée": [
+   "commander"
+  ],
+  "commandées": [
+   "commander"
+  ],
+  "commandés": [
+   "commander"
+  ],
+  "commissariats": [
+   "commissariat"
+  ],
+  "commissions": [
+   "commission"
+  ],
+  "compostez": [
+   "composter"
+  ],
+  "composté": [
+   "composter"
+  ],
+  "comprimée": [
+   "comprimé"
+  ],
+  "comprimées": [
+   "comprimé"
+  ],
+  "comprimés": [
+   "comprimé"
+  ],
+  "comptoirs": [
+   "comptoir"
+  ],
+  "concerts": [
+   "concert"
+  ],
+  "confitures": [
+   "confiture"
+  ],
+  "consulta": [
+   "consulter"
+  ],
+  "consultai": [
+   "consulter"
+  ],
+  "consultaient": [
+   "consulter"
+  ],
+  "consultais": [
+   "consulter"
+  ],
+  "consultait": [
+   "consulter"
+  ],
+  "consultant": [
+   "consulter"
+  ],
+  "consulte": [
+   "consulter"
+  ],
+  "consultent": [
+   "consulter"
+  ],
+  "consultera": [
+   "consulter"
+  ],
+  "consulterai": [
+   "consulter"
+  ],
+  "consulteraient": [
+   "consulter"
+  ],
+  "consulterais": [
+   "consulter"
+  ],
+  "consulteras": [
+   "consulter"
+  ],
+  "consulterons": [
+   "consulter"
+  ],
+  "consulteront": [
+   "consulter"
+  ],
+  "consultes": [
+   "consulter"
+  ],
+  "consultez": [
+   "consulter"
+  ],
+  "consultions": [
+   "consulter"
+  ],
+  "consultons": [
+   "consulter"
+  ],
+  "consultâmes": [
+   "consulter"
+  ],
+  "consultèrent": [
+   "consulter"
+  ],
+  "consulté": [
+   "consulter"
+  ],
+  "consultée": [
+   "consulter"
+  ],
+  "consultées": [
+   "consulter"
+  ],
+  "consultés": [
+   "consulter"
+  ],
+  "contrats": [
+   "contrat"
+  ],
+  "convalescences": [
+   "convalescence"
+  ],
+  "correspondances": [
+   "correspondance"
+  ],
+  "cotons": [
+   "coton"
+  ],
+  "courgettes": [
+   "courgette"
+  ],
+  "crédits": [
+   "crédit"
+  ],
+  "cuirs": [
+   "cuir"
+  ],
+  "danses": [
+   "danse"
+  ],
+  "diagnostics": [
+   "diagnostic"
+  ],
+  "directe": [
+   "direct"
+  ],
+  "directes": [
+   "direct"
+  ],
+  "directs": [
+   "direct"
+  ],
+  "dosages": [
+   "dosage"
+  ],
+  "douanes": [
+   "douane"
+  ],
+  "douleurs": [
+   "douleur"
+  ],
+  "débats": [
+   "débat"
+  ],
+  "découverte": [
+   "découvert"
+  ],
+  "découvertes": [
+   "découvert"
+  ],
+  "découverts": [
+   "découvert"
+  ],
+  "démissions": [
+   "démission"
+  ],
+  "dépensa": [
+   "dépenser"
+  ],
+  "dépensai": [
+   "dépenser"
+  ],
+  "dépensaient": [
+   "dépenser"
+  ],
+  "dépensais": [
+   "dépenser"
+  ],
+  "dépensait": [
+   "dépenser"
+  ],
+  "dépensant": [
+   "dépenser"
+  ],
+  "dépense": [
+   "dépenser"
+  ],
+  "dépensent": [
+   "dépenser"
+  ],
+  "dépensera": [
+   "dépenser"
+  ],
+  "dépenserai": [
+   "dépenser"
+  ],
+  "dépenseraient": [
+   "dépenser"
+  ],
+  "dépenserais": [
+   "dépenser"
+  ],
+  "dépenserait": [
+   "dépenser"
+  ],
+  "dépenseras": [
+   "dépenser"
+  ],
+  "dépenserez": [
+   "dépenser"
+  ],
+  "dépenserions": [
+   "dépenser"
+  ],
+  "dépenseront": [
+   "dépenser"
+  ],
+  "dépenses": [
+   "dépenser"
+  ],
+  "dépensez": [
+   "dépenser"
+  ],
+  "dépensiez": [
+   "dépenser"
+  ],
+  "dépensons": [
+   "dépenser"
+  ],
+  "dépensé": [
+   "dépenser"
+  ],
+  "dépensée": [
+   "dépenser"
+  ],
+  "dépensées": [
+   "dépenser"
+  ],
+  "dépensés": [
+   "dépenser"
+  ],
+  "emballa": [
+   "emballer"
+  ],
+  "emballai": [
+   "emballer"
+  ],
+  "emballaient": [
+   "emballer"
+  ],
+  "emballais": [
+   "emballer"
+  ],
+  "emballait": [
+   "emballer"
+  ],
+  "emballant": [
+   "emballer"
+  ],
+  "emballe": [
+   "emballer"
+  ],
+  "emballent": [
+   "emballer"
+  ],
+  "emballera": [
+   "emballer"
+  ],
+  "emballeraient": [
+   "emballer"
+  ],
+  "emballerait": [
+   "emballer"
+  ],
+  "emballeras": [
+   "emballer"
+  ],
+  "emballerons": [
+   "emballer"
+  ],
+  "emballes": [
+   "emballer"
+  ],
+  "emballez": [
+   "emballer"
+  ],
+  "emballons": [
+   "emballer"
+  ],
+  "emballât": [
+   "emballer"
+  ],
+  "emballèrent": [
+   "emballer"
+  ],
+  "emballé": [
+   "emballer"
+  ],
+  "emballée": [
+   "emballer"
+  ],
+  "emballées": [
+   "emballer"
+  ],
+  "emballés": [
+   "emballer"
+  ],
+  "embouteillages": [
+   "embouteillage"
+  ],
+  "emplois": [
+   "emploi"
+  ],
+  "enregistrements": [
+   "enregistrement"
+  ],
+  "entreprises": [
+   "entreprise"
+  ],
+  "entrées": [
+   "entrée"
+  ],
+  "environnements": [
+   "environnement"
+  ],
+  "expositions": [
+   "exposition"
+  ],
+  "factures": [
+   "facture"
+  ],
+  "faunes": [
+   "faune"
+  ],
+  "festivals": [
+   "festival"
+  ],
+  "fièvres": [
+   "fièvre"
+  ],
+  "flores": [
+   "flore"
+  ],
+  "formations": [
+   "formation"
+  ],
+  "fractures": [
+   "fracture"
+  ],
+  "frais": [
+   "fraîche"
+  ],
+  "fraîche": [
+   "frais"
+  ],
+  "fraîches": [
+   "frais",
+   "fraîche"
+  ],
+  "fromages": [
+   "fromage"
+  ],
+  "gares": [
+   "gare"
+  ],
+  "grippes": [
+   "grippe"
+  ],
+  "grèves": [
+   "grève"
+  ],
+  "guichets": [
+   "guichet"
+  ],
+  "hôpitaux": [
+   "hôpital"
+  ],
+  "immeubles": [
+   "immeuble"
+  ],
+  "indépendant": [
+   "indépendante"
+  ],
+  "indépendante": [
+   "indépendant"
+  ],
+  "indépendantes": [
+   "indépendant",
+   "indépendante"
+  ],
+  "indépendants": [
+   "indépendant",
+   "indépendante"
+  ],
+  "inondations": [
+   "inondation"
+  ],
+  "journalistes": [
+   "journaliste"
+  ],
+  "journaux": [
+   "journal"
+  ],
+  "licenciements": [
+   "licenciement"
+  ],
+  "littératures": [
+   "littérature"
+  ],
+  "livraisons": [
+   "livraison"
+  ],
+  "locataires": [
+   "locataire"
+  ],
+  "logiciels": [
+   "logiciel"
+  ],
+  "loyers": [
+   "loyer"
+  ],
+  "mairies": [
+   "mairie"
+  ],
+  "manifestations": [
+   "manifestation"
+  ],
+  "marchés": [
+   "marché"
+  ],
+  "marques": [
+   "marque"
+  ],
+  "matchs": [
+   "match"
+  ],
+  "menue": [
+   "menu"
+  ],
+  "menues": [
+   "menu"
+  ],
+  "menus": [
+   "menu"
+  ],
+  "messieurs": [
+   "monsieur"
+  ],
+  "miels": [
+   "miel"
+  ],
+  "modes": [
+   "mode"
+  ],
+  "musées": [
+   "musée"
+  ],
+  "médailles": [
+   "médaille"
+  ],
+  "médecins": [
+   "médecin"
+  ],
+  "médicaments": [
+   "médicament"
+  ],
+  "nausées": [
+   "nausée"
+  ],
+  "navettes": [
+   "navette"
+  ],
+  "nuitées": [
+   "nuitée"
+  ],
+  "numériques": [
+   "numérique"
+  ],
+  "opéras": [
+   "opéra"
+  ],
+  "ordonnances": [
+   "ordonnance"
+  ],
+  "paniers": [
+   "panier"
+  ],
+  "parcs": [
+   "parc"
+  ],
+  "parkings": [
+   "parking"
+  ],
+  "passeports": [
+   "passeport"
+  ],
+  "petits-déjeuners": [
+   "petit-déjeuner"
+  ],
+  "pharmacies": [
+   "pharmacie"
+  ],
+  "piscines": [
+   "piscine"
+  ],
+  "plafonds": [
+   "plafond"
+  ],
+  "pointures": [
+   "pointure"
+  ],
+  "poissons": [
+   "poisson"
+  ],
+  "pollutions": [
+   "pollution"
+  ],
+  "posologies": [
+   "posologie"
+  ],
+  "postes": [
+   "poste"
+  ],
+  "poubelles": [
+   "poubelle"
+  ],
+  "poulets": [
+   "poulet"
+  ],
+  "pourboires": [
+   "pourboire"
+  ],
+  "promotions": [
+   "promotion"
+  ],
+  "propriétaires": [
+   "propriétaire"
+  ],
+  "prélèvements": [
+   "prélèvement"
+  ],
+  "publicités": [
+   "publicité"
+  ],
+  "pâtisseries": [
+   "pâtisserie"
+  ],
+  "péages": [
+   "péage"
+  ],
+  "quais": [
+   "quai"
+  ],
+  "quartiers": [
+   "quartier"
+  ],
+  "quotidien": [
+   "quotidienne"
+  ],
+  "quotidienne": [
+   "quotidien"
+  ],
+  "quotidiennes": [
+   "quotidien",
+   "quotidienne"
+  ],
+  "quotidiens": [
+   "quotidien",
+   "quotidienne"
+  ],
+  "randonnées": [
+   "randonnée"
+  ],
+  "rayonne": [
+   "rayon"
+  ],
+  "rayons": [
+   "rayon"
+  ],
+  "recettes": [
+   "recette"
+  ],
+  "remboursa": [
+   "rembourser"
+  ],
+  "remboursaient": [
+   "rembourser"
+  ],
+  "remboursais": [
+   "rembourser"
+  ],
+  "remboursait": [
+   "rembourser"
+  ],
+  "remboursant": [
+   "rembourser"
+  ],
+  "rembourse": [
+   "rembourser"
+  ],
+  "remboursent": [
+   "rembourser"
+  ],
+  "remboursera": [
+   "rembourser"
+  ],
+  "rembourserai": [
+   "rembourser"
+  ],
+  "rembourserais": [
+   "rembourser"
+  ],
+  "rembourserait": [
+   "rembourser"
+  ],
+  "rembourseras": [
+   "rembourser"
+  ],
+  "rembourserez": [
+   "rembourser"
+  ],
+  "rembourserons": [
+   "rembourser"
+  ],
+  "rembourseront": [
+   "rembourser"
+  ],
+  "rembourses": [
+   "rembourser"
+  ],
+  "remboursez": [
+   "rembourser"
+  ],
+  "remboursons": [
+   "rembourser"
+  ],
+  "remboursât": [
+   "rembourser"
+  ],
+  "remboursèrent": [
+   "rembourser"
+  ],
+  "remboursé": [
+   "rembourser"
+  ],
+  "remboursée": [
+   "rembourser"
+  ],
+  "remboursées": [
+   "rembourser"
+  ],
+  "remboursés": [
+   "rembourser"
+  ],
+  "remises": [
+   "remise"
+  ],
+  "reposa": [
+   "reposer"
+  ],
+  "reposai": [
+   "reposer"
+  ],
+  "reposaient": [
+   "reposer"
+  ],
+  "reposais": [
+   "reposer"
+  ],
+  "reposait": [
+   "reposer"
+  ],
+  "reposant": [
+   "reposer"
+  ],
+  "repose": [
+   "reposer"
+  ],
+  "reposent": [
+   "reposer"
+  ],
+  "reposera": [
+   "reposer"
+  ],
+  "reposerai": [
+   "reposer"
+  ],
+  "reposeraient": [
+   "reposer"
+  ],
+  "reposerais": [
+   "reposer"
+  ],
+  "reposerait": [
+   "reposer"
+  ],
+  "reposeras": [
+   "reposer"
+  ],
+  "reposerez": [
+   "reposer"
+  ],
+  "reposerions": [
+   "reposer"
+  ],
+  "reposerons": [
+   "reposer"
+  ],
+  "reposeront": [
+   "reposer"
+  ],
+  "reposes": [
+   "reposer"
+  ],
+  "reposez": [
+   "reposer"
+  ],
+  "reposiez": [
+   "reposer"
+  ],
+  "reposions": [
+   "reposer"
+  ],
+  "reposons": [
+   "reposer"
+  ],
+  "reposât": [
+   "reposer"
+  ],
+  "reposèrent": [
+   "reposer"
+  ],
+  "reposé": [
+   "reposer"
+  ],
+  "reposée": [
+   "reposer"
+  ],
+  "reposées": [
+   "reposer"
+  ],
+  "reposés": [
+   "reposer"
+  ],
+  "retards": [
+   "retard"
+  ],
+  "retraites": [
+   "retraite"
+  ],
+  "reçue": [
+   "reçu"
+  ],
+  "reçues": [
+   "reçu"
+  ],
+  "reçus": [
+   "reçu"
+  ],
+  "rhumes": [
+   "rhume"
+  ],
+  "robots": [
+   "robot"
+  ],
+  "romane": [
+   "roman"
+  ],
+  "romanes": [
+   "roman"
+  ],
+  "romans": [
+   "roman"
+  ],
+  "rues": [
+   "rue"
+  ],
+  "réceptions": [
+   "réception"
+  ],
+  "réservations": [
+   "réservation"
+  ],
+  "réunions": [
+   "réunion"
+  ],
+  "saignante": [
+   "saignant"
+  ],
+  "saignantes": [
+   "saignant"
+  ],
+  "saignants": [
+   "saignant"
+  ],
+  "salaires": [
+   "salaire"
+  ],
+  "santés": [
+   "santé"
+  ],
+  "sirops": [
+   "sirop"
+  ],
+  "soldes": [
+   "solde"
+  ],
+  "sondages": [
+   "sondage"
+  ],
+  "spas": [
+   "spa"
+  ],
+  "spectacles": [
+   "spectacle"
+  ],
+  "spécialités": [
+   "spécialité"
+  ],
+  "stages": [
+   "stage"
+  ],
+  "stagiaires": [
+   "stagiaire"
+  ],
+  "supermarchés": [
+   "supermarché"
+  ],
+  "syndicats": [
+   "syndicat"
+  ],
+  "sécheresses": [
+   "sécheresse"
+  ],
+  "séjours": [
+   "séjour"
+  ],
+  "tableaux": [
+   "tableau"
+  ],
+  "tailles": [
+   "taille"
+  ],
+  "tarifs": [
+   "tarif"
+  ],
+  "terrasses": [
+   "terrasse"
+  ],
+  "thés": [
+   "thé"
+  ],
+  "théâtres": [
+   "théâtre"
+  ],
+  "tomates": [
+   "tomate"
+  ],
+  "urgences": [
+   "urgence"
+  ],
+  "vaccins": [
+   "vaccin"
+  ],
+  "valises": [
+   "valise"
+  ],
+  "vendeurs": [
+   "vendeur"
+  ],
+  "vendeuse": [
+   "vendeur"
+  ],
+  "vendeuses": [
+   "vendeur"
+  ],
+  "vernissages": [
+   "vernissage"
+  ],
+  "viandes": [
+   "viande"
+  ],
+  "victoires": [
+   "victoire"
+  ],
+  "vins": [
+   "vin"
+  ],
+  "virements": [
+   "virement"
+  ],
+  "vitrines": [
+   "vitrine"
+  ],
+  "voisine": [
+   "voisin"
+  ],
+  "voisines": [
+   "voisin"
+  ],
+  "voisins": [
+   "voisin"
+  ],
+  "vols": [
+   "vol"
+  ],
+  "végétarien": [
+   "végétarienne"
+  ],
+  "végétarienne": [
+   "végétarien"
+  ],
+  "végétariennes": [
+   "végétarien",
+   "végétarienne"
+  ],
+  "végétariens": [
+   "végétarien",
+   "végétarienne"
+  ],
+  "échange": [
+   "échanger"
+  ],
+  "échangea": [
+   "échanger"
+  ],
+  "échangeai": [
+   "échanger"
+  ],
+  "échangeaient": [
+   "échanger"
+  ],
+  "échangeais": [
+   "échanger"
+  ],
+  "échangeait": [
+   "échanger"
+  ],
+  "échangeant": [
+   "échanger"
+  ],
+  "échangent": [
+   "échanger"
+  ],
+  "échangeons": [
+   "échanger"
+  ],
+  "échangera": [
+   "échanger"
+  ],
+  "échangerai": [
+   "échanger"
+  ],
+  "échangeraient": [
+   "échanger"
+  ],
+  "échangerais": [
+   "échanger"
+  ],
+  "échangerait": [
+   "échanger"
+  ],
+  "échangeras": [
+   "échanger"
+  ],
+  "échangerez": [
+   "échanger"
+  ],
+  "échangeriez": [
+   "échanger"
+  ],
+  "échangerions": [
+   "échanger"
+  ],
+  "échangerons": [
+   "échanger"
+  ],
+  "échangeront": [
+   "échanger"
+  ],
+  "échanges": [
+   "échanger"
+  ],
+  "échangez": [
+   "échanger"
+  ],
+  "échangeâmes": [
+   "échanger"
+  ],
+  "échangiez": [
+   "échanger"
+  ],
+  "échangions": [
+   "échanger"
+  ],
+  "échangèrent": [
+   "échanger"
+  ],
+  "échangé": [
+   "échanger"
+  ],
+  "échangée": [
+   "échanger"
+  ],
+  "échangées": [
+   "échanger"
+  ],
+  "échangés": [
+   "échanger"
+  ],
+  "émissions": [
+   "émission"
+  ],
+  "éolien": [
+   "éolienne"
+  ],
+  "éoliennes": [
+   "éolienne"
+  ],
+  "éoliens": [
+   "éolienne"
+  ],
+  "équipes": [
+   "équipe"
+  ],
+  "événements": [
+   "événement"
+  ]
+ }
+}

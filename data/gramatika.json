@@ -1,0 +1,344 @@
+[
+  {
+    "id": "subj",
+    "tab": "Subjonctif",
+    "cards": [
+      {
+        "h": "Subjonctif présent — tvorba",
+        "s": "Osnova iz 3. l. mn. présenta + nastavci -e/-es/-e/-ions/-iez/-ent",
+        "body": "<table class=\"gram-table\"><tr><td>je / j'</td><td>parle</td></tr><tr><td>tu</td><td>parles</td></tr><tr><td>il/elle</td><td>parle</td></tr><tr><td>nous</td><td>parlions</td></tr><tr><td>vous</td><td>parliez</td></tr><tr><td>ils/elles</td><td>parlent</td></tr></table><div class=\"gram-note\">⚠️ Nepravilni: être→sois/soit/soyons… · avoir→aie/ait/ayons… · aller→aille… · faire→fasse… · pouvoir→puisse… · savoir→sache…</div>",
+        "ex": [
+          [
+            "Il faut que tu parles avec le directeur.",
+            "Moraš da razgovaraš sa direktorom."
+          ],
+          [
+            "Je suis content que vous soyez là.",
+            "Drago mi je što ste tu."
+          ]
+        ]
+      },
+      {
+        "h": "Subjonctif — okidači",
+        "s": "Nužnost · Volja · Emocija · Sumnja · Cilj · Ustupanje",
+        "body": "<table class=\"gram-table\"><tr><td>Nužnost</td><td>il faut que, il est nécessaire que</td></tr><tr><td>Volja/želja</td><td>vouloir que, souhaiter que, préférer que</td></tr><tr><td>Emocija</td><td>être content/triste/surpris/désolé que</td></tr><tr><td>Sumnja</td><td>douter que, ne pas croire que</td></tr><tr><td>Cilj</td><td>pour que, afin que, de peur que</td></tr><tr><td>Ustupanje</td><td>bien que, quoique, encore que</td></tr><tr><td>Uslov</td><td>à condition que, pourvu que, à moins que</td></tr></table><div class=\"gram-note\">💡 Isti subjekat = infinitiv: «Je veux partir» (ne «que je parte»)</div>",
+        "ex": [
+          [
+            "Je veux qu'il finisse à temps.",
+            "Želim da završi na vreme."
+          ],
+          [
+            "Bien qu'il soit fatigué, il continue.",
+            "Iako je umoran, nastavlja."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cond",
+    "tab": "Conditionnel",
+    "cards": [
+      {
+        "h": "Conditionnel présent",
+        "s": "Infinitiv + nastavci imparfaita (-ais/-ais/-ait/-ions/-iez/-aient)",
+        "body": "<table class=\"gram-table\"><tr><td>je/tu</td><td>parler<em>ais</em></td></tr><tr><td>il/elle</td><td>parler<em>ait</em></td></tr><tr><td>nous</td><td>parler<em>ions</em></td></tr><tr><td>vous</td><td>parler<em>iez</em></td></tr><tr><td>ils/elles</td><td>parler<em>aient</em></td></tr></table><div class=\"gram-note\">Nepravilne osnove: être→ser- · avoir→aur- · aller→ir- · faire→fer- · pouvoir→pourr- · vouloir→voudr- · venir→viendr-</div>",
+        "ex": [
+          [
+            "Je voudrais un café, s'il vous plaît.",
+            "Hteo bih kafu, molim."
+          ],
+          [
+            "Tu devrais aller chez le médecin.",
+            "Trebalo bi da ideš kod lekara."
+          ]
+        ]
+      },
+      {
+        "h": "Conditionnel passé",
+        "s": "Prošla hipoteza — šta bi se desilo da…",
+        "body": "<table class=\"gram-table\"><tr><td>j'aurais parlé</td><td>bio bih govorio</td></tr><tr><td>il serait venu</td><td>bio bi došao</td></tr><tr><td>nous aurions fini</td><td>bili bismo završili</td></tr></table><div class=\"gram-note\">Si + plus-que-parfait → conditionnel passé<br>«J'aurais dû» = trebalo je da (kajanje)</div>",
+        "ex": [
+          [
+            "Si tu avais étudié, tu aurais réussi.",
+            "Da si učio, bio bi uspeo."
+          ],
+          [
+            "J'aurais dû partir plus tôt.",
+            "Trebalo je da odem ranije."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "temps",
+    "tab": "Prošla vremena",
+    "cards": [
+      {
+        "h": "Passé composé vs Imparfait",
+        "s": "Ključna razlika u pripovedanju",
+        "body": "<table class=\"gram-table\"><tr><td><em>Passé composé</em></td><td>završena, jednokratna radnja; sled događaja</td></tr><tr><td><em>Imparfait</em></td><td>opis, navika, pozadina, trajanje</td></tr></table><div class=\"gram-note\">💡 Imparfait = pozornica (opis/scena) · PC = glumci (akcija)<br>Okidači PC: soudain, tout à coup, un jour, puis, ensuite<br>Okidači IMP: tous les jours, souvent, autrefois, pendant que</div>",
+        "ex": [
+          [
+            "Il lisait quand le téléphone a sonné.",
+            "Čitao je kada je telefon zazvonio."
+          ],
+          [
+            "Quand j'étais enfant, je jouais au foot chaque jour.",
+            "Kada sam bio dete, igrao sam fudbal svaki dan."
+          ]
+        ]
+      },
+      {
+        "h": "Plus-que-parfait",
+        "s": "Prošlost PRE prošlosti",
+        "body": "<table class=\"gram-table\"><tr><td>j'avais parlé</td><td>bio sam govorio (ranije)</td></tr><tr><td>il était parti</td><td>bio je otišao (ranije)</td></tr><tr><td>nous avions fini</td><td>bili smo završili (ranije)</td></tr></table>",
+        "ex": [
+          [
+            "Quand je suis arrivé, il était déjà parti.",
+            "Kada sam stigao, već je bio otišao."
+          ],
+          [
+            "Elle avait oublié qu'il y avait une réunion.",
+            "Zaboravila je da je bio sastanak."
+          ]
+        ]
+      },
+      {
+        "h": "Futur simple vs Futur proche vs Passé récent",
+        "s": "Daleka · bliska · upravo završena",
+        "body": "<table class=\"gram-table\"><tr><td><em>Futur simple</em></td><td>daleka budućnost — infinitif + -ai/-as/-a/-ons/-ez/-ont</td></tr><tr><td><em>Futur proche</em></td><td>bliska, planirana — aller (présent) + infinitif</td></tr><tr><td><em>Passé récent</em></td><td>upravo završena — venir de + infinitif</td></tr></table>",
+        "ex": [
+          [
+            "Demain, il parlera au directeur.",
+            "Sutra će razgovarati sa direktorom."
+          ],
+          [
+            "Je vais manger. / Je viens de manger.",
+            "Sada ću da jedem. / Upravo sam pojeo."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rel",
+    "tab": "Pronoms relatifs",
+    "cards": [
+      {
+        "h": "qui / que / dont / où",
+        "s": "Osnovna 4 relativna pronomena",
+        "body": "<table class=\"gram-table\"><tr><td><em>qui</em></td><td>subjekat (osoba ili stvar)</td></tr><tr><td><em>que / qu'</em></td><td>direktni objekat</td></tr><tr><td><em>dont</em></td><td>zamenjuje «de + imenica» (parler de, avoir besoin de…)</td></tr><tr><td><em>où</em></td><td>mesto ili vreme</td></tr></table>",
+        "ex": [
+          [
+            "L'homme dont je parle est médecin.",
+            "Čovek o kome govorim je lekar."
+          ],
+          [
+            "La ville où j'habite est très belle.",
+            "Grad u kome živim je lep."
+          ]
+        ]
+      },
+      {
+        "h": "lequel / laquelle / lesquels…",
+        "s": "Posle predloga (osim de+osoba → dont)",
+        "body": "<table class=\"gram-table\"><tr><td>masc. jed.</td><td>lequel → auquel / duquel</td></tr><tr><td>fem. jed.</td><td>laquelle → à laquelle / de laquelle</td></tr><tr><td>mn.</td><td>lesquels → auxquels / desquels</td></tr></table>",
+        "ex": [
+          [
+            "C'est le problème auquel je pense.",
+            "To je problem o kome razmišljam."
+          ],
+          [
+            "La raison pour laquelle je pars est simple.",
+            "Razlog zbog kojeg odlazim je jednostavan."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hyp",
+    "tab": "Hypothèse (Si)",
+    "cards": [
+      {
+        "h": "Periodi sa «si» — 3 tipa",
+        "s": "Realni · potencijalni · irealni uslov",
+        "body": "<table class=\"gram-table\"><tr><th>Tip</th><th>Si-rečenica</th><th>Glavna rečenica</th></tr><tr><td>1 realni</td><td>présent</td><td>futur / présent / impératif</td></tr><tr><td>2 potencijalni</td><td>imparfait</td><td>conditionnel présent</td></tr><tr><td>3 irealni</td><td>plus-que-parfait</td><td>conditionnel passé</td></tr></table><div class=\"gram-note\">⚠️ Nakon «si» NIKAD conditionnel! «Si je voudrais» = GREŠKA</div>",
+        "ex": [
+          [
+            "Si tu travailles, tu réussiras.",
+            "Ako budeš radio, uspećeš."
+          ],
+          [
+            "Si elle avait su, elle ne serait pas venue.",
+            "Da je znala, ne bi bila došla."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "disc",
+    "tab": "Discours indirect",
+    "cards": [
+      {
+        "h": "Neupravni govor — pomak vremena",
+        "s": "Prenošenje tuđih reči u prošlost",
+        "body": "<table class=\"gram-table\"><tr><td>présent →</td><td>imparfait</td></tr><tr><td>passé composé →</td><td>plus-que-parfait</td></tr><tr><td>futur simple →</td><td>conditionnel présent</td></tr><tr><td>impératif →</td><td>de + infinitif</td></tr></table><div class=\"gram-note\">Menjaju se i: demain→le lendemain · hier→la veille · maintenant→alors · ici→là</div>",
+        "ex": [
+          [
+            "Il a dit: «Je suis fatigué.» → qu'il était fatigué.",
+            "Rekao je da je umoran."
+          ],
+          [
+            "Elle a demandé: «Viens!» → de venir.",
+            "Zamolila ga je da dođe."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "passive",
+    "tab": "Voix passive",
+    "cards": [
+      {
+        "h": "Pasivna forma — tvorba i upotreba",
+        "s": "Être (odg. vreme) + participe passé (slaže se sa subj.)",
+        "body": "<table class=\"gram-table\"><tr><td>présent</td><td>La lettre <em>est écrite</em>.</td></tr><tr><td>passé composé</td><td>La lettre <em>a été écrite</em>.</td></tr><tr><td>imparfait</td><td>La lettre <em>était écrite</em>.</td></tr><tr><td>futur</td><td>La lettre <em>sera écrite</em>.</td></tr></table><div class=\"gram-note\">Agens: «par» (konkretna radnja) · «de» (opis stanja)<br>«Le livre est aimé de tous» vs «La loi a été votée par les députés»</div>",
+        "ex": [
+          [
+            "Ce roman a été écrit par Victor Hugo.",
+            "Ovaj roman je napisao Viktor Igo."
+          ],
+          [
+            "La ville est entourée de montagnes.",
+            "Grad je okružen planinama."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "conn",
+    "tab": "Connecteurs",
+    "cards": [
+      {
+        "h": "Logički konektori — 8 kategorija",
+        "s": "Za pisanje i usmeno izražavanje B1–B2",
+        "body": "<table class=\"gram-table\"><tr><td><em>Uzrok</em></td><td>car, parce que, puisque, étant donné que</td></tr><tr><td><em>Posledica</em></td><td>donc, c'est pourquoi, par conséquent, ainsi</td></tr><tr><td><em>Suprotnost</em></td><td>mais, cependant, néanmoins, pourtant, en revanche</td></tr><tr><td><em>Dopuna</em></td><td>de plus, en outre, par ailleurs, qui plus est</td></tr><tr><td><em>Zaključak</em></td><td>en conclusion, bref, finalement, en définitive</td></tr><tr><td><em>Ilustracija</em></td><td>par exemple, c'est-à-dire, notamment, ainsi</td></tr><tr><td><em>Uslov</em></td><td>si, à condition que, pourvu que, en cas de</td></tr><tr><td><em>Vreme</em></td><td>quand, lorsque, dès que, avant que, pendant que</td></tr></table>",
+        "ex": [
+          [
+            "Il est malade, c'est pourquoi il reste chez lui.",
+            "Bolestan je, zato ostaje kod kuće."
+          ],
+          [
+            "Certes, c'est difficile ; néanmoins, c'est faisable.",
+            "Teško je; ipak, izvodljivo je."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "neg",
+    "tab": "Négation",
+    "cards": [
+      {
+        "h": "Složena negacija",
+        "s": "Ne…plus · jamais · rien · personne · que · ni…ni",
+        "body": "<table class=\"gram-table\"><tr><td>ne…pas</td><td>obična negacija</td></tr><tr><td>ne…plus</td><td>više ne</td></tr><tr><td>ne…jamais</td><td>nikad</td></tr><tr><td>ne…rien</td><td>ništa</td></tr><tr><td>ne…personne</td><td>niko</td></tr><tr><td>ne…aucun(e)</td><td>nijedan/jedna</td></tr><tr><td>ne…que</td><td>samo (restriktivna)</td></tr><tr><td>ne…ni…ni</td><td>ni…ni</td></tr></table><div class=\"gram-note\">Govorni jezik: «ne» se izostavlja → «Je sais pas» umesto «Je ne sais pas»</div>",
+        "ex": [
+          [
+            "Il ne mange plus de viande depuis un an.",
+            "Više ne jede meso godinu dana."
+          ],
+          [
+            "Elle ne parle ni français ni espagnol.",
+            "Ne govori ni francuski ni španski."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "articles",
+    "tab": "Članovi",
+    "cards": [
+      {
+        "h": "Određeni / neodređeni / deljivi",
+        "s": "le/la/les · un/une/des · du/de la/des",
+        "body": "<table class=\"gram-table\"><tr><th>Tip</th><th>Masc.</th><th>Fem.</th><th>Mn.</th></tr><tr><td>Određeni</td><td>le / l'</td><td>la / l'</td><td>les</td></tr><tr><td>Neodređeni</td><td>un</td><td>une</td><td>des</td></tr><tr><td>Deljivi</td><td>du (de+le)</td><td>de la</td><td>des</td></tr></table><div class=\"gram-note\">Posle negacije: du/de la/des → DE: «Je ne mange pas de viande.»<br>Posle negacije: un/une → DE: «Je n'ai pas de voiture.»<br>Profesija bez člana: «Il est médecin.»</div>",
+        "ex": [
+          [
+            "Je bois du café le matin.",
+            "Pijem kafu ujutru (neodređena količina)."
+          ],
+          [
+            "Il n'y a plus de pain. / Il est professeur.",
+            "Nema više hleba. / On je profesor."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prep",
+    "tab": "Predlozi / Gérondif",
+    "cards": [
+      {
+        "h": "À / De / En / Dans / Par / Pour",
+        "s": "Najčešće greške na B1–B2 nivou",
+        "body": "<table class=\"gram-table\"><tr><td><em>à</em></td><td>grad: à Paris · cilj: aller à · «avoir mal à»</td></tr><tr><td><em>de</em></td><td>poreklo: venir de · sadržaj: verre de vin</td></tr><tr><td><em>en</em></td><td>zemlja (fem.): en France · materijal · trajanje · prevoz</td></tr><tr><td><em>dans</em></td><td>unutar: dans la rue · budućnost: dans un an</td></tr><tr><td><em>par</em></td><td>agens u pasivu · puta: deux fois par jour</td></tr><tr><td><em>pour</em></td><td>cilj: partir pour · trajanje: pour 3 jours</td></tr></table><div class=\"gram-note\">Grad→à · Zemlja (fem.)→en · Zemlja (muš.)→au · Mn.→aux<br>Primer: à Lyon · en France · au Maroc · aux États-Unis</div>",
+        "ex": [
+          [
+            "J'habite en France mais je vais à Lyon.",
+            "Živim u Francuskoj ali idem u Lion."
+          ],
+          [
+            "J'ai mal au dos. / Il vient de Paris.",
+            "Boli me leđa. / Dolazi iz Pariza."
+          ]
+        ]
+      },
+      {
+        "h": "Gérondif — tvorba i upotreba",
+        "s": "en + participe présent",
+        "body": "<table class=\"gram-table\"><tr><td>Istovremenost</td><td>Il chante <em>en travaillant</em>.</td></tr><tr><td>Uslov</td><td><em>En travaillant</em> plus, tu réussiras.</td></tr><tr><td>Način</td><td>Elle répond <em>en souriant</em>.</td></tr></table><div class=\"gram-note\">Tvorba: en + osnova iz 1. l. mn. + -ant<br>Nepravilan: être→étant · avoir→ayant · savoir→sachant</div>",
+        "ex": [
+          [
+            "Il a appris le français en regardant des films.",
+            "Naučio je gledajući filmove."
+          ],
+          [
+            "Elle est tombée en courant.",
+            "Pala je dok je trčala."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "depuis",
+    "tab": "Depuis / Pendant",
+    "cards": [
+      {
+        "h": "Depuis vs Pendant vs Pour vs Il y a",
+        "s": "Četiri načina za izražavanje vremena",
+        "body": "<table class=\"gram-table\"><tr><td><em>depuis</em> + présent</td><td>Trajanje DO SADA: «J'ai mal depuis lundi.»</td></tr><tr><td><em>depuis</em> + imparfait</td><td>Trajanje DO prošlog trenutka: «Je travaillais depuis 2h.»</td></tr><tr><td><em>pendant</em></td><td>Završeno trajanje: «J'ai étudié pendant 3 ans.»</td></tr><tr><td><em>pour</em></td><td>Predviđeno trajanje: «Je pars pour 3 jours.»</td></tr><tr><td><em>il y a</em></td><td>Pre X vremena: «Il est parti il y a 2 ans.»</td></tr></table>",
+        "ex": [
+          [
+            "J'habite ici depuis 5 ans. (i dalje živim)",
+            "Živim ovde 5 godina."
+          ],
+          [
+            "J'ai vécu là-bas pendant 3 ans. (završeno)",
+            "Živeo sam tamo 3 godine (završeno)."
+          ]
+        ]
+      }
+    ]
+  }
+]

@@ -128,6 +128,25 @@
     display: none;
   }
   #pop-sent.show { display: block; }
+
+  /* ── IZVOR PREVODA ── */
+  .src {
+    display: inline-block; margin-bottom: 0.35rem;
+    font-family: 'DM Mono', monospace; font-size: 0.7rem;
+    padding: 0.12rem 0.5rem; border-radius: 4px;
+  }
+  .src-rec { color: #6db88a; background: rgba(74,140,106,0.15); border: 1px solid rgba(74,140,106,0.35); }
+  .src-auto { color: #e87a6a; background: rgba(212,101,74,0.12); border: 1px solid rgba(212,101,74,0.35); }
+  .hit + .hit { margin-top: 0.5rem; padding-top: 0.5rem; border-top: 1px solid rgba(255,255,255,0.08); }
+  .hit-meta { font-size: 0.75rem; color: rgba(245,238,220,0.5); margin-top: 0.15rem; }
+  .hit-meta i { color: rgba(245,238,220,0.7); }
+  .hit-note { font-size: 0.78rem; color: rgba(245,238,220,0.65); margin-top: 0.25rem; }
+
+  footer {
+    max-width: 900px; margin: 0 auto; padding: 0 1.5rem 2rem;
+    font-size: 0.75rem; color: rgba(245,238,220,0.4); line-height: 1.6;
+  }
+  footer a { color: rgba(245,238,220,0.6); }
 </style>
 </head>
 <body>
@@ -150,7 +169,7 @@
       <button class="btn" type="button" id="showPaste">Prikaži nalepljeni tekst</button>
     </div>
     <div id="status"></div>
-    <p class="hint">Klikni na bilo koju reč da vidiš prevod, a dugme u prozorčiću prevodi celu rečenicu. Datoteka se otvara samo na tvom uređaju. Na internet se šalje samo reč ili rečenica koju prevodiš, i to servisu Google Prevodilac.</p>
+    <p class="hint">Klikni na bilo koju reč da vidiš prevod, a dugme u prozorčiću prevodi celu rečenicu. Prevod se prvo traži u rečniku portala (oznaka „📘 Rečnik portala“). Ako reči tamo nema, koristi se Google Prevodilac, sa oznakom „⚠ automatski prevod, proveri“. Datoteka se otvara samo na tvom uređaju. Na internet se šalje samo reč ili rečenica koje nema u rečniku.</p>
   </div>
 
   <div class="card" id="viewer">
@@ -179,6 +198,12 @@
   <div id="pop-sent"></div>
 </div>
 
+<footer>
+  Oblici reči u rečniku: <a href="http://www.lexique.org/" target="_blank" rel="noopener">Lexique 3.83</a> (B. New, C. Pallier i saradnici), licenca <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Iz nje su izvedeni oblici reči u data/oblici.json, koji se dele pod istom licencom.
+</footer>
+
+<script src="data/podaci.js"></script>
+<script src="js/recnik.js"></script>
 <script>
 // ── ELEMENTI ────────────────────────────────────────────
 const $ = id => document.getElementById(id);
@@ -296,12 +321,24 @@ function toLatin(s) {
   });
 }
 
-const CACHE_KEY = 'citac-prevodi';
+// v2: stari keš („citac-prevodi“) je mogao da sačuva pogrešne prevode reči sa velikim slovom
+// (npr. „Quotidien“ → „Daili“), pa se više ne koristi.
+const CACHE_KEY = 'citac-prevodi-v2';
 let cache = {};
+try { localStorage.removeItem('citac-prevodi'); } catch (e) { /* blokiran */ }
 try { cache = JSON.parse(localStorage.getItem(CACHE_KEY)) || {}; } catch (e) { cache = {}; }
 function saveCache() {
   try { localStorage.setItem(CACHE_KEY, JSON.stringify(cache)); } catch (e) { /* pun ili blokiran */ }
 }
+
+// Rečnik portala (data/podaci.js + js/recnik.js); ako se nije učitao, ostaje samo spoljni prevod.
+const INDEKS = (window.PODACI && window.Recnik)
+  ? Recnik.napraviIndeks(PODACI.teme, PODACI.oblici) : null;
+
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+const AUTO = '<span class="src src-auto">⚠ automatski prevod, proveri</span>';
 
 async function translate(q) {
   const key = q.toLowerCase();
@@ -356,11 +393,25 @@ async function openPop(wEl) {
   pop.classList.add('open');
   placePop(wEl);
 
+  // 1) rečnik portala (tačan oblik, pa osnovni oblik iz tabele oblika)
+  const hits = INDEKS ? INDEKS.nadji(word) : [];
+  if (hits.length) {
+    popTr.className = '';
+    popTr.innerHTML = '<span class="src src-rec">📘 Rečnik portala</span>' + hits.slice(0, 3).map(h =>
+      `<div class="hit"><div>${esc(h.stavka.sr)}</div>` +
+      `<div class="hit-meta"><i>${esc(h.stavka.fr)}</i> · ${esc(h.tema.naslov)} · ${esc(h.stavka.nivo)}</div>` +
+      (h.stavka.napomena ? `<div class="hit-note">${esc(h.stavka.napomena)}</div>` : '') + '</div>').join('');
+    placePop(wEl);
+    return;
+  }
+
+  // 2) spoljni prevod; reč se šalje malim slovima, jer Google samostalnu reč
+  //    sa velikim slovom tumači kao ime („Quotidien“ → „Daili“)
   const mine = current;
   try {
-    const tr = await translate(word);
+    const tr = await translate(word.toLowerCase());
     if (current !== mine) return;
-    popTr.textContent = tr;
+    popTr.innerHTML = AUTO + `<div>${esc(tr)}</div>`;
     popTr.className = '';
   } catch (err) {
     if (current !== mine) return;
@@ -385,7 +436,7 @@ popSentBtn.addEventListener('click', async () => {
   try {
     const tr = await translate(current.sentence);
     if (current !== mine) return;
-    popSent.textContent = tr;
+    popSent.innerHTML = AUTO + `<div>${esc(tr)}</div>`;
   } catch (err) {
     if (current !== mine) return;
     popSent.textContent = 'Prevod rečenice trenutno nije dostupan.';

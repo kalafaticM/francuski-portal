@@ -1,0 +1,398 @@
+{
+  "id": "vreme-priroda",
+  "naslov": "Vreme i priroda",
+  "ikona": "🌿",
+  "opis": "pollution, canicule, faune…",
+  "stavke": [
+    {
+      "fr": "l'environnement",
+      "sr": "životna sredina",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Il faut protéger l'environnement."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le réchauffement climatique",
+      "sr": "globalno zagrevanje",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le réchauffement climatique s'accélère."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le développement durable",
+      "sr": "održivi razvoj",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Notre entreprise s'engage."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la pollution",
+      "sr": "zagađenje",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "La pollution de l'air nuit à la santé."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les énergies renouvelables",
+      "sr": "obnovljive energije",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Les renouvelables sont l'avenir."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le panneau solaire",
+      "sr": "solarni panel",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Ils ont installé des panneaux solaires."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'éolienne",
+      "sr": "vetroturbina",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "La côte est couverte d'éoliennes."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le biodégradable",
+      "sr": "biorazgradiv",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'achète des produits biodégradables."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le compost",
+      "sr": "kompost",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Nous faisons du compost au jardin."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la déforestation",
+      "sr": "deforestacija",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "La déforestation menace la biodiversité."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la biodiversité",
+      "sr": "biodiverzitet",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "La perte de biodiversité est alarmante."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'empreinte carbone",
+      "sr": "ugljenični otisak",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je réduis mon empreinte carbone."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le tri sélectif",
+      "sr": "razdvajanje otpada",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le tri sélectif est obligatoire."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la canicule",
+      "sr": "toplotni talas",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "La canicule a duré trois semaines."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'inondation",
+      "sr": "poplava",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Des inondations ont touché le sud."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la sécheresse",
+      "sr": "suša",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "La sécheresse menace les récoltes."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le plastique à usage unique",
+      "sr": "plastika za jednokratnu upotrebu",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Interdit en France depuis 2021."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le bilan carbone",
+      "sr": "ugljenični bilans",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "L'entreprise a réduit son bilan."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'agriculture biologique",
+      "sr": "organska poljoprivreda",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "L'agriculture bio est en plein essor."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le véhicule électrique",
+      "sr": "električno vozilo",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Les ventes de VE augmentent."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la consommation responsable",
+      "sr": "odgovorna potrošnja",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je pratique la consommation responsable."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le zéro déchet",
+      "sr": "nula otpada",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le mouvement zéro déchet gagne du terrain."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la transition écologique",
+      "sr": "ekološka tranzicija",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "La transition écologique est urgente."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'écologie",
+      "sr": "ekologija",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "L'écologie est une priorité politique."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le gaz à effet de serre",
+      "sr": "gas staklene bašte",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Les gaz réchauffent la planète."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'espèce menacée",
+      "sr": "ugrožena vrsta",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Ce projet menace une espèce protégée."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la faune",
+      "sr": "fauna",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "La faune locale est menacée."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la flore",
+      "sr": "flora",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "La flore méditerranéenne est unique."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'ONG",
+      "sr": "NVO",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Cette ONG protège les forêts tropicales."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la marée noire",
+      "sr": "izliv nafte",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "La marée noire a pollué la côte."
+      },
+      "izvor": [
+        "portal"
+      ]
+    }
+  ]
+}

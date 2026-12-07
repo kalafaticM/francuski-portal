@@ -1,0 +1,281 @@
+{
+  "id": "telefon-hitno",
+  "naslov": "Telefon, internet, hitni slučajevi",
+  "ikona": "📱",
+  "opis": "mot de passe, appli, urgence…",
+  "stavke": [
+    {
+      "fr": "le commissariat",
+      "sr": "policijska stanica",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le commissariat est ouvert 24h/24."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'intelligence artificielle",
+      "sr": "veštačka inteligencija",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "L'IA transforme notre société."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le logiciel",
+      "sr": "softver",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Ce logiciel est open source."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'application",
+      "sr": "aplikacija",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai téléchargé une nouvelle application."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le mot de passe",
+      "sr": "lozinka",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Mon mot de passe a 12 caractères."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le cloud",
+      "sr": "oblak (cloud)",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Mes fichiers sont dans le cloud."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la cybersécurité",
+      "sr": "sajber bezbednost",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "La cybersécurité est un enjeu majeur."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la donnée personnelle",
+      "sr": "lični podaci",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Vos données sont protégées."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le moteur de recherche",
+      "sr": "pretraživač",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Google est le plus utilisé."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la mise à jour",
+      "sr": "ažuriranje",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "La mise à jour est disponible."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le bug",
+      "sr": "greška (bug)",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Il y a un bug dans le programme."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le streaming",
+      "sr": "striming",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je regarde des séries en streaming."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les réseaux sociaux",
+      "sr": "društvene mreže",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Il passe trop de temps sur les réseaux."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le podcast",
+      "sr": "podkast",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'écoute des podcasts pendant le trajet."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les fake news",
+      "sr": "lažne vesti",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Vérifiez toujours vos sources."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le numérique",
+      "sr": "digitalno",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "La presse numérique remplace le papier."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'algorithme",
+      "sr": "algoritam",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Cet algorithme analyse les données."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la programmation",
+      "sr": "programiranje",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Apprendre la programmation est utile."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le robot",
+      "sr": "robot",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Les robots remplacent certains emplois."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la réalité virtuelle",
+      "sr": "virtuelna stvarnost",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "La VR transforme les jeux vidéo."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'objet connecté",
+      "sr": "pametni uređaj (IoT)",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Les objets connectés facilitent la vie."
+      },
+      "izvor": [
+        "portal"
+      ]
+    }
+  ]
+}

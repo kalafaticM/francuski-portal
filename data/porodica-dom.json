@@ -1,0 +1,216 @@
+{
+  "id": "porodica-dom",
+  "naslov": "Porodica i dom",
+  "ikona": "🏠",
+  "opis": "loyer, voisin, quartier…",
+  "stavke": [
+    {
+      "fr": "le quartier",
+      "sr": "kvart, četvrt",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'habite dans un quartier tranquille."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la mairie",
+      "sr": "opština",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La mairie est fermée le lundi."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la banlieue",
+      "sr": "predgrađe",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Il habite en banlieue parisienne."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le loyer",
+      "sr": "stanarina",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le loyer a augmenté de 10%."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'immeuble",
+      "sr": "zgrada",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Ils habitent dans un grand immeuble."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le voisin",
+      "sr": "komšija",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Mes voisins font trop de bruit."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le recyclage",
+      "sr": "recikliranje",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le recyclage est obligatoire."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le propriétaire",
+      "sr": "vlasnik (stana)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le propriétaire répare le chauffage."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le locataire",
+      "sr": "podstanar",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le locataire paie le premier du mois."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la facture",
+      "sr": "komunalni račun",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai reçu la facture d'électricité."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la manifestation",
+      "sr": "demonstracije",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Une manifestation est prévue."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'agent immobilier",
+      "sr": "agent za nekretnine",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "L'agent nous a montré trois appartements."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la colocation",
+      "sr": "sustanarstvo",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "La colocation est courante chez les étudiants."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la poubelle",
+      "sr": "kanta za smeće",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La collecte est le mardi matin."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la maison de retraite",
+      "sr": "dom penzionera",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Ma grand-mère vit en maison de retraite."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'ascenseur",
+      "sr": "lift",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "L'ascenseur est en panne depuis hier."
+      },
+      "izvor": [
+        "portal"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Lokalna kopija baze Lexique (~25 MB), preuzima je tools/oblici.js
+tools/.lexique/
+node_modules/

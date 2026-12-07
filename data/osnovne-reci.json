@@ -1,0 +1,22 @@
+{
+  "id": "osnovne-reci",
+  "naslov": "Osnovne reči",
+  "ikona": "🔤",
+  "opis": "najčešće opšte reči: quotidien…",
+  "stavke": [
+    {
+      "fr": "quotidien / quotidienne",
+      "sr": "svakodnevni, dnevni",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Pridev; kao imenica „le quotidien“ znači i „svakodnevica“ ili „dnevne novine“.",
+      "primer": {
+        "fr": "La marche est mon sport quotidien.",
+        "sr": "Hodanje je moj svakodnevni sport."
+      },
+      "izvor": [
+        "autor"
+      ]
+    }
+  ]
+}

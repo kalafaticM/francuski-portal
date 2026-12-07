@@ -1,0 +1,979 @@
+{
+  "id": "posao",
+  "naslov": "Posao",
+  "ikona": "💼",
+  "opis": "réunion, CV, contrat…",
+  "stavke": [
+    {
+      "fr": "Cabinet Moreau, bonjour.",
+      "sr": "Kancelarija Moreau, dobar dan.",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k1",
+      "govornik": "SEC",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Bonjour, je m'appelle Martin Kovač. Je voudrais parler à Madame Leclerc, s'il vous plaît.",
+      "sr": "Dobar dan, zovem se Martin Kovač. Hteo bih da razgovaram s gospođom Leclerc, molim.",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "C'est à quel sujet ?",
+      "sr": "U vezi s čim?",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k1",
+      "govornik": "SEC",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "C'est au sujet de notre réunion de lundi prochain.",
+      "sr": "U vezi s našim sastankom sledećeg ponedeljka.",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Ne quittez pas, je vous la passe.",
+      "sr": "Ne spuštajte, ja vam je prebacujem.",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k1",
+      "govornik": "SEC",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Leclerc, j'écoute.",
+      "sr": "Leclerc, slušam.",
+      "tip": "dijalog",
+      "nivo": "B2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k1",
+      "govornik": "LEC",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Bonjour Madame, je vous appelle pour confirmer notre rendez-vous.",
+      "sr": "Dobar dan gospođo, zovem vas da potvrdim naš termin.",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Madame, Monsieur,",
+      "sr": "Gospođo, Gospodine, (uvod mejla)",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Suite à notre entretien…",
+      "sr": "Povodom našeg razgovora…",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je me permets de vous contacter…",
+      "sr": "Slobodam sebi da vam se obratim…",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Dans l'attente de votre réponse…",
+      "sr": "U iščekivanju vašeg odgovora…",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Veuillez agréer mes salutations",
+      "sr": "Izvolite primiti moje pozdrave (završnica)",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Cordialement,",
+      "sr": "S poštovanjem, (manje formalno)",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Pouvons-nous fixer une réunion ?",
+      "sr": "Možemo li zakazati sastanak?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Êtes-vous disponible jeudi ?",
+      "sr": "Da li ste slobodni u četvrtak?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je vous propose 14h.",
+      "sr": "Predlažem 14h.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Ça me convient parfaitement.",
+      "sr": "To mi savršeno odgovara.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Désolé(e), je suis pris(e).",
+      "sr": "Žao mi je, zauzet/a sam.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "On peut reporter à…?",
+      "sr": "Možemo li odložiti za…?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je peux laisser un message ?",
+      "sr": "Mogu li da ostavim poruku?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pouvez-vous lui dire de me rappeler ?",
+      "sr": "Možete li da mu/joj kažete da me pozove?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est de la part de qui ?",
+      "sr": "Ko ga/je traži?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Standardno pitanje na telefonu; odgovor: „De la part de Martin Kovač.“",
+      "situacija": "posao",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez épeler votre nom ?",
+      "sr": "Možete li da sricate svoje prezime?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„Nom“ u službenom kontekstu znači prezime; ime je „prénom“.",
+      "situacija": "posao",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous avez un moment ?",
+      "sr": "Imate li trenutak?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux vous poser une question ?",
+      "sr": "Mogu li da vam postavim pitanje?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pourriez m'envoyer le document par mail ?",
+      "sr": "Da li biste mogli da mi pošaljete dokument mejlom?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Kondicional „vous pourriez“ je učtiviji od „vous pouvez“.",
+      "situacija": "posao",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est pour quand ?",
+      "sr": "Za kada je to potrebno?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quelle est la date limite ?",
+      "sr": "Koji je krajnji rok?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Qui s'occupe de ce dossier ?",
+      "sr": "Ko vodi ovaj predmet?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je n'ai pas bien compris, vous pouvez reformuler ?",
+      "sr": "Nisam dobro razumeo/razumela, možete li da kažete drugačije?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Où est la salle de réunion ?",
+      "sr": "Gde je sala za sastanke?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je suis en réunion, je vous rappelle.",
+      "sr": "Na sastanku sam, javiću vam se.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il est absent aujourd'hui.",
+      "sr": "Danas nije tu.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Elle est en ligne.",
+      "sr": "Ona trenutno razgovara telefonom.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„En ligne“ ovde znači da je zauzeta na telefonu, ne da je na internetu.",
+      "situacija": "posao",
+      "odeljak": "k6",
+      "proveri": true,
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je m'en occupe.",
+      "sr": "Ja ću se time pozabaviti.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est noté.",
+      "sr": "Zabeleženo. / Važi.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je suis d'accord avec vous.",
+      "sr": "Slažem se sa vama.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je ne suis pas tout à fait d'accord.",
+      "sr": "Ne slažem se baš potpuno.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Učtiviji način neslaganja od „Je ne suis pas d'accord“.",
+      "situacija": "posao",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Désolé(e) pour le retard.",
+      "sr": "Izvinite zbog kašnjenja.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vous tiens au courant.",
+      "sr": "Obavestiću vas.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Doslovno „držim vas u toku“.",
+      "situacija": "posao",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Bon week-end !",
+      "sr": "Lep vikend!",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Uobičajen pozdrav kolegama u petak.",
+      "situacija": "posao",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Merci pour votre aide.",
+      "sr": "Hvala na pomoći.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'emploi",
+      "sr": "posao, zaposlenje",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Il cherche un emploi stable."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le bureau",
+      "sr": "kancelarija",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je travaille dans un bureau en open space."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la réunion",
+      "sr": "sastanak",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Nous avons une réunion à 10h."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le salaire",
+      "sr": "plata",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Son salaire a augmenté de 5%."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le collègue",
+      "sr": "kolega",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Mes collègues sont très sympas."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la candidature",
+      "sr": "prijava za posao",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai envoyé ma candidature hier."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le contrat",
+      "sr": "ugovor",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Il a signé son contrat."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la formation",
+      "sr": "obuka",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La formation dure trois jours."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la promotion",
+      "sr": "unapređenje",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Elle a eu une promotion."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le licenciement",
+      "sr": "otpuštanje",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Il a reçu une lettre de licenciement."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la démission",
+      "sr": "otkaz (sopstveni)",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Elle a donné sa démission vendredi."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le stage",
+      "sr": "stažiranje",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai fait un stage de trois mois."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le stagiaire",
+      "sr": "stažist/a",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le stagiaire apprend vite."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le télétravail",
+      "sr": "rad od kuće",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je fais du télétravail deux jours."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'entretien d'embauche",
+      "sr": "razgovor za posao",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai un entretien demain matin."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le CV",
+      "sr": "biografija",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Mon CV est à jour."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la lettre de motivation",
+      "sr": "motivaciono pismo",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "La lettre de motivation est obligatoire."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le poste",
+      "sr": "radno mesto",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Ce poste m'intéresse beaucoup."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les heures supplémentaires",
+      "sr": "prekovremeni rad",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je fais souvent des heures sup."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la retraite",
+      "sr": "penzija",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Il part à la retraite l'année prochaine."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le congé payé",
+      "sr": "plaćeni odmor",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai 25 jours de congé payé."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le chômage",
+      "sr": "nezaposlenost",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le taux de chômage a baissé."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le syndicat",
+      "sr": "sindikat",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le syndicat a organisé une grève."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la grève",
+      "sr": "štrajk",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Les transports sont perturbés à cause de la grève."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'entreprise",
+      "sr": "preduzeće",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Cette entreprise emploie 500 personnes."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le chef de projet",
+      "sr": "vodja projekta",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Elle est chef de projet."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la pièce jointe",
+      "sr": "prilog (mejl)",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Voir les documents en pièce jointe."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le secteur",
+      "sr": "sektor",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je travaille dans le secteur public."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'indépendant(e)",
+      "sr": "preduzetnik",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Elle travaille comme indépendante."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la réunion en ligne",
+      "sr": "onlajn sastanak",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "On a une réunion en ligne à 15h."
+      },
+      "izvor": [
+        "portal"
+      ]
+    }
+  ],
+  "situacije": {
+    "posao": {
+      "naslov": "Au Travail — Na Poslu",
+      "ikona": "💼",
+      "opis": "Sastanak, telefonski razgovor, mejlovi. Profesionalni registar je neophodan — „vous\" je pravilo.",
+      "raspored": [
+        {
+          "vrsta": "dijalog",
+          "naslov": "🎭 Telefonski razgovor",
+          "odeljak": "k1"
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "📋 Mejl — fraze",
+              "odeljak": "k2"
+            },
+            {
+              "vrsta": "fraze",
+              "naslov": "📋 Sastanak — fraze",
+              "odeljak": "k3"
+            }
+          ]
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "💬 Molbe i pitanja",
+              "odeljak": "k5"
+            },
+            {
+              "vrsta": "fraze",
+              "naslov": "🗣️ Odgovori, reakcije i problemi",
+              "odeljak": "k6"
+            }
+          ]
+        },
+        {
+          "vrsta": "greske",
+          "naslov": "⚠️ Tipične greške",
+          "odeljak": "k4"
+        }
+      ],
+      "greske": {
+        "k4": [
+          {
+            "pogresno": "Cher Monsieur Dupont, (u formalnom mejlu)",
+            "ispravno": "Monsieur Dupont, (bez „Cher\" u poslovnom kontekstu)",
+            "objasnjenje": "„Cher/Chère\" je za prijatelje i poznanike. Poslovni mejl počinje samo titulom i prezimenom."
+          },
+          {
+            "pogresno": "Je suis Martin. (po telefonu)",
+            "ispravno": "Je m'appelle Martin Kovač.",
+            "objasnjenje": "Po telefonu uvek puno ime — „Je suis\" + ime zvuči neformalno i neidentifikovano."
+          },
+          {
+            "pogresno": "Bonne chance ! (kolegi pred prezentaciju)",
+            "ispravno": "Bonne chance ! (ispravno!) ili Bon courage !",
+            "objasnjenje": "Obe fraze su u redu — ali „Bon courage\" (doslovno: snage!) je tipično fr. ohrabrenje za teške situacije."
+          }
+        ]
+      }
+    }
+  }
+}

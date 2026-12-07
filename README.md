@@ -6,10 +6,16 @@ Portal za učenje francuskog za odrasle polaznike koji govore srpski. Sadrži di
 
 | Datoteka | Šta je |
 |---|---|
-| `index.html` | Portal: situacije, Vokabular, Gramatika, Kviz i Čitanje |
+| `index.html` | Portal: izgled (CSS) i okvir stranice |
 | `citac.html` | Čitač francuskog: otvara PDF ili TXT i prevodi reč na koju klikneš |
+| `data/*.json` | Sav sadržaj: jedna datoteka po temi, plus `teme.json` (redosled), `gramatika.json` i `kviz.json` |
+| `data/oblici.json` | Oblici reči (množina, rod, glagolski oblici), izvedeni iz Lexique-a; generisan |
+| `data/podaci.js` | Sav sadržaj spojen u jedan fajl koji stranice učitavaju; generisan |
+| `js/portal.js` | Prikaz situacija, Vokabulara, Gramatike i Kviza iz podataka |
+| `js/recnik.js` | Pretraga rečnika po obliku reči (koriste je čitač i alatke) |
+| `tools/` | Alatke za Node: `build.js`, `provera.js`, `oblici.js` |
 
-Obe datoteke moraju biti u istom folderu, jer se međusobno povezuju relativnim linkovima.
+Sve mora ostati u istoj strukturi foldera, jer se datoteke povezuju relativnim putanjama.
 
 ## Pokretanje
 
@@ -25,7 +31,7 @@ Potrebna je internet veza za fontove, za čitanje PDF-a (biblioteka pdf.js se u�
 U navigaciji na vrhu bira se jedan od tabova:
 
 - **Situacije** (Kafić, Restoran, Kupovina, Posao, Doktor, Apoteka, Put i orijentacija, Prevoz, Banka, Hotel): dijalog na francuskom sa prevodom, korisne fraze, objašnjenja i tipične greške.
-- **Vokabular:** 12 tema sa po 30 reči. Klik na temu otvara tabelu sa prevodom i primerom rečenice, a polje za pretragu filtrira reči.
+- **Vokabular:** reči i izrazi po temama. Klik na temu otvara tabelu sa prevodom i primerom rečenice, a polje za pretragu filtrira reči.
 - **Gramatika:** 12 tema B1–B2 sa tabelama, pravilima i primerima.
 - **Kviz:** 4 kategorije (Vokabular, Gramatika, Fraze, Mešovito). Svaka runda ima 20 nasumičnih pitanja iz seta od 40.
 - **Čitanje:** kartica za Čitač francuskog i linkovi ka besplatnim tekstovima za početnike.
@@ -53,11 +59,14 @@ Preuzmi PDF ili TXT na svoj uređaj, pa ga otvori u čitaču.
 
 ### Šta treba znati
 
-- **Privatnost:** datoteka se otvara samo na tvom uređaju i nigde se ne šalje. Na internet ide samo reč ili rečenica koju prevodiš.
-- **Prevod** daje Google Prevodilac preko adrese koja nije zvanični API. Radi bez naloga i ključa, ali Google može da je promeni ili ograniči. Tada u prozorčiću piše „Prevod trenutno nije dostupan“.
-- **Ćirilica i latinica:** prevod stiže ćirilicom, a čitač ga sam preslovljava u latinicu.
-- **Kvalitet:** reč se prevodi bez okolnog teksta, pa rod i oblik ponekad nisu tačni („fatiguée“ daje „umoran“). Za pravi smisao koristi prevod cele rečenice.
-- **Zapamćeni prevodi:** već prevedene reči čuvaju se u pretraživaču (localStorage), pa se drugi put ne traže ponovo. Brisanjem podataka sajta u pretraživaču brišu se i oni.
+- **Odakle je prevod:**
+  1. Prvo se reč traži u rečniku portala (`data/*.json`), i u tačnom obliku i u osnovnom obliku („chambres“ → „la chambre“). Pogodak ima oznaku **📘 Rečnik portala**, uz temu i nivo.
+  2. Ako reči nema u rečniku, prevod daje Google Prevodilac, uz oznaku **⚠ automatski prevod, proveri**. Prevod cele rečenice uvek dolazi odatle i uvek nosi tu oznaku.
+- **Privatnost:** datoteka se otvara samo na tvom uređaju i nigde se ne šalje. Na internet ide samo reč koje nema u rečniku ili rečenica koju prevodiš.
+- **Google Prevodilac** se koristi preko adrese koja nije zvanični API. Radi bez naloga i ključa, ali Google može da je promeni ili ograniči. Tada u prozorčiću piše „Prevod trenutno nije dostupan“. Reč se šalje malim slovima, jer Google samostalnu reč sa velikim slovom tumači kao ime („Quotidien“ je davalo „Daili“).
+- **Ćirilica i latinica:** automatski prevod stiže ćirilicom, a čitač ga sam preslovljava u latinicu.
+- **Kvalitet automatskog prevoda:** reč se prevodi bez okolnog teksta, pa rod i oblik ponekad nisu tačni („fatiguée“ daje „umoran“). Za pravi smisao koristi prevod cele rečenice.
+- **Zapamćeni prevodi:** automatski prevodi čuvaju se u pretraživaču (localStorage), pa se drugi put ne traže ponovo. Brisanjem podataka sajta u pretraživaču brišu se i oni.
 - **PDF:** prikazuje se samo tekst, bez slika i prvobitnog izgleda stranice. Skenirani PDF (stranice kao slike) nema tekst koji se može pročitati, i čitač to javlja porukom.
 
 ## Česti problemi
@@ -72,9 +81,32 @@ Preuzmi PDF ili TXT na svoj uređaj, pa ga otvori u čitaču.
 
 ## Izmene sadržaja
 
-- **Nova situacija:** u `index.html` dodaj dugme `nav-btn` sa `onclick="show('id',this)"` i blok `<div class="situation" id="id">` po uzoru na postojeće.
-- **Vokabular:** objekat `VOCAB` u skripti na dnu `index.html`. Svaka reč je `["francuski", "srpski", "primer rečenice"]`.
-- **Gramatika:** niz `GRAM`.
-- **Kviz:** objekat `QD`, sa kategorijama `vocab`, `gram`, `fraze` i `mix`. Polje `ans` je redni broj tačnog odgovora u `opts`, a brojanje počinje od 0.
+Sadržaj se menja samo u `data/*.json`. Posle svake izmene pokreni (potreban je Node.js):
+
+```
+node tools/build.js     # osveži data/oblici.json i napravi data/podaci.js
+node tools/provera.js   # proveri podatke; izlazni kod 1 ako ima grešaka
+```
+
+`build.js` sam osvežava oblike reči kad se rečnik promeni. Pri prvom pokretanju preuzima bazu Lexique (~25 MB) u `tools/.lexique/`, koja nije u repozitorijumu. Ako preuzimanje ne uspe, zadržava stari `oblici.json`, a `provera.js` javlja da nije ažuran.
+
+**Stavka u temi** (`data/<tema>.json`, niz `stavke`):
+
+```json
+{ "fr": "la chambre", "sr": "soba", "tip": "reč", "nivo": "A1",
+  "napomena": "", "primer": { "fr": "La chambre est calme.", "sr": "Soba je mirna." },
+  "izvor": ["autor"] }
+```
+
+- `tip` je `reč`, `izraz` ili `dijalog`, a `nivo` je `A1`, `A2`, `B1` ili `B2`.
+- Varijante se pišu sa kosom crtom („frais / fraîche“) ili sa zagradom („végétarien(ne)“). Čitač tako prepoznaje oba oblika.
+- `"proveri": true` označava stavku čiji prevod, rod ili značenje treba ručno pregledati.
+- Polja `situacija`, `odeljak`, `govornik` i `strana` povezuju stavku sa tabom situacije. Raspored kartica tog taba je u delu `situacije` iste datoteke.
+- **Nova tema:** napravi `data/<id>.json` sa poljima `id`, `naslov`, `ikona`, `opis` i `stavke`, i dodaj `id` u `data/teme.json`.
+- **Gramatika** je u `data/gramatika.json`. **Kviz** je u `data/kviz.json`, sa kategorijama `vocab`, `gram`, `fraze` i `mix`. Polje `ans` je redni broj tačnog odgovora u `opts`, a brojanje počinje od 0.
 
 Tekst na portalu pisan je latinicom, na ekavici.
+
+## Izvori i licence
+
+- **Lexique 3.83**, [www.lexique.org](http://www.lexique.org/) (B. New, C. Pallier i saradnici), licenca [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Iz nje su izvedeni oblici reči u `data/oblici.json`, koji se zato dele pod istom licencom (CC BY-SA 4.0). Lexique je korišćen i za procenu nivoa (A1–B2) postojećih stavki, prema učestalosti reči.

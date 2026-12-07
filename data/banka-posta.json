@@ -1,0 +1,955 @@
+{
+  "id": "banka-posta",
+  "naslov": "Banka i pošta",
+  "ikona": "🏦",
+  "opis": "virement, IBAN, colis…",
+  "stavke": [
+    {
+      "fr": "Bonjour, je voudrais ouvrir un compte courant.",
+      "sr": "Dobar dan, hteo/la bih da otvorim tekući račun.",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Bien sûr. Avez-vous vos pièces d'identité et un justificatif de domicile ?",
+      "sr": "Naravno. Imate li lična dokumenta i dokaz o adresi?",
+      "tip": "dijalog",
+      "nivo": "B2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k1",
+      "govornik": "SLU",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Oui, voici mon passeport et ma quittance de loyer.",
+      "sr": "Da, evo mog pasoša i potvrde o zakupnini.",
+      "tip": "dijalog",
+      "nivo": "B2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Parfait. Voulez-vous une carte bancaire aussi ?",
+      "sr": "Odlično. Želite li i bankovnu karticu?",
+      "tip": "dijalog",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k1",
+      "govornik": "SLU",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Oui. Est-ce qu'il y a des frais mensuels ?",
+      "sr": "Da. Da li ima mesečnih naknada?",
+      "tip": "dijalog",
+      "nivo": "B2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Il y a deux euros par mois pour la carte standard.",
+      "sr": "Dva evra mesečno za standardnu karticu.",
+      "tip": "dijalog",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k1",
+      "govornik": "SLU",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je voudrais faire un virement",
+      "sr": "Hteo/la bih da izvršim prenos",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "J'ai perdu ma carte bancaire",
+      "sr": "Izgubio/la sam bankovnu karticu",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Faire opposition à la carte",
+      "sr": "Blokirati karticu",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Retirer de l'argent",
+      "sr": "Podići novac",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Quel est le taux de change ?",
+      "sr": "Koji je kurs?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Mon RIB, s'il vous plaît",
+      "sr": "Moj RIB (bankovni identifikator), molim",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "un compte courant",
+      "sr": "tekući račun",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "un RIB",
+      "sr": "bankovni identifikator",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "un virement",
+      "sr": "bankovni transfer",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "un prélèvement",
+      "sr": "automatsko plaćanje",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le solde",
+      "sr": "stanje na računu",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "être à découvert",
+      "sr": "biti u minusu",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je voudrais prendre rendez-vous avec un conseiller.",
+      "sr": "Hteo/htela bih da zakažem sastanak sa savetnikom.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k4",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais déposer de l'argent.",
+      "sr": "Hteo/htela bih da uplatim novac na račun.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k4",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais changer des euros en dinars.",
+      "sr": "Hteo/htela bih da promenim evre u dinare.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k4",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Combien de temps prend un virement ?",
+      "sr": "Koliko traje prenos novca?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k4",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux avoir un relevé de compte ?",
+      "sr": "Mogu li da dobijem izvod sa računa?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k4",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quel est mon solde ?",
+      "sr": "Koliko imam na računu?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k4",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Où est le distributeur le plus proche ?",
+      "sr": "Gde je najbliži bankomat?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k4",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais changer mon code.",
+      "sr": "Hteo/htela bih da promenim PIN.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k4",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux payer sans contact ?",
+      "sr": "Mogu li da platim beskontaktno?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k4",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quel est le plafond de ma carte ?",
+      "sr": "Koji je limit moje kartice?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k4",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais fermer mon compte.",
+      "sr": "Hteo/htela bih da zatvorim račun.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k4",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quels documents faut-il apporter ?",
+      "sr": "Koja dokumenta treba da donesem?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k4",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le distributeur a gardé ma carte.",
+      "sr": "Bankomat mi je zadržao karticu.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ma carte est bloquée.",
+      "sr": "Kartica mi je blokirana.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ma carte a été refusée.",
+      "sr": "Kartica mi je odbijena.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je ne reconnais pas ce paiement.",
+      "sr": "Ne prepoznajem ovo plaćanje.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On m'a volé mon portefeuille.",
+      "sr": "Ukrali su mi novčanik.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "J'ai oublié mon code.",
+      "sr": "Zaboravio/zaboravila sam PIN.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je n'ai pas reçu ma nouvelle carte.",
+      "sr": "Nisam dobio/dobila novu karticu.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "L'argent n'est pas arrivé.",
+      "sr": "Novac nije stigao.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a une erreur sur mon relevé.",
+      "sr": "Na mom izvodu ima greška.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Signez ici, s'il vous plaît.",
+      "sr": "Potpišite ovde, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Votre pièce d'identité, s'il vous plaît.",
+      "sr": "Vaš lični dokument, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le compte courant",
+      "sr": "tekući račun",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai ouvert un compte courant."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le compte épargne",
+      "sr": "štedni račun",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le Livret A est un compte épargne."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le virement bancaire",
+      "sr": "bankarski transfer",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai effectué un virement de 500€."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le distributeur automatique",
+      "sr": "bankomat",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le distributeur est hors service."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le code PIN",
+      "sr": "PIN kod",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Ne communiquez jamais votre code PIN."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la carte bancaire",
+      "sr": "bankarska kartica",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Ma carte bancaire a été bloquée."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le prélèvement automatique",
+      "sr": "automatska uplata",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le loyer est prélevé automatiquement."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le taux d'intérêt",
+      "sr": "kamatna stopa",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le taux d'intérêt est de 3,5%."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le crédit",
+      "sr": "kredit",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai demandé un crédit à la banque."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le prêt immobilier",
+      "sr": "stambeni kredit",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Nous avons contracté un prêt."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le RIB",
+      "sr": "bankovni identifikator",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Voici mon RIB pour le virement."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'IBAN",
+      "sr": "IBAN broj",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Mon IBAN commence par FR76."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les frais bancaires",
+      "sr": "bankarske naknade",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Les frais bancaires sont élevés."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le taux de change",
+      "sr": "kurs valute",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Quel est le taux de change?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la commission",
+      "sr": "provizija",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La commission est de 3%."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le plafond",
+      "sr": "limit (kartice)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le plafond de retrait est de 500€."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la carte de crédit",
+      "sr": "kreditna kartica",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je paie avec ma carte de crédit."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le relevé de compte",
+      "sr": "izvod sa računa",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai reçu mon relevé mensuel."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le solde",
+      "sr": "stanje na računu",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Mon solde est positif ce mois-ci."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "être à découvert",
+      "sr": "biti u minusu",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je suis à découvert de 200€."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "faire opposition",
+      "sr": "blokirati karticu",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai fait opposition à ma carte."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le bureau de change",
+      "sr": "menjačnica",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le bureau de change est à l'aéroport."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "retirer de l'argent",
+      "sr": "podići novac",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je voudrais retirer 200 euros."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le guichet",
+      "sr": "šalter banke",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je vais au guichet."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le domiciliation bancaire",
+      "sr": "domiciliranje",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "Rod: verovatno „la domiciliation bancaire“.",
+      "primer": {
+        "fr": "Mon salaire est domicilié ici."
+      },
+      "izvor": [
+        "portal"
+      ],
+      "proveri": true
+    },
+    {
+      "fr": "le conseiller bancaire",
+      "sr": "bankovni savetnik",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Mon conseiller m'a proposé un placement."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'assurance-vie",
+      "sr": "životno osiguranje",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "L'assurance-vie est un placement populaire."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le chèque",
+      "sr": "ček",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le paiement par chèque est encore courant."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le virement",
+      "sr": "transfer novca",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai fait un virement hier."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le découvert",
+      "sr": "minus na računu",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je suis à découvert ce mois-ci."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la poste",
+      "sr": "pošta",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je vais à la poste envoyer un colis."
+      },
+      "izvor": [
+        "portal"
+      ]
+    }
+  ],
+  "situacije": {
+    "banka": {
+      "naslov": "À la Banque — U Banci",
+      "ikona": "🏦",
+      "opis": "Otvaranje računa, transfer, problemi s karticom. Bankarski vokabular je tehnički, ali neophodan.",
+      "raspored": [
+        {
+          "vrsta": "dijalog",
+          "naslov": "🎭 Kompletan dijalog",
+          "odeljak": "k1"
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "📋 Korisne fraze",
+              "odeljak": "k2"
+            },
+            {
+              "vrsta": "pojmovi",
+              "naslov": "💡 Ključni pojmovi",
+              "odeljak": "k3"
+            }
+          ]
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "💬 Molbe i pitanja",
+              "odeljak": "k4"
+            },
+            {
+              "vrsta": "fraze",
+              "naslov": "🗣️ Odgovori, reakcije i problemi",
+              "odeljak": "k5"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

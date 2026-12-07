@@ -1,0 +1,997 @@
+{
+  "id": "hotel",
+  "naslov": "Hotel i smeštaj",
+  "ikona": "🏨",
+  "opis": "check-in, chambre, caution…",
+  "stavke": [
+    {
+      "fr": "Bonsoir ! J'ai une réservation au nom de Marić.",
+      "sr": "Dobro veče! Imam rezervaciju na ime Marić.",
+      "tip": "dijalog",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Oui, une chambre double pour deux nuits. Voici votre clé, chambre 214.",
+      "sr": "Da, dvokrevetna soba za dve noći. Evo vašeg ključa, soba 214.",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k1",
+      "govornik": "REC",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Le petit-déjeuner est compris ?",
+      "sr": "Da li je doručak uključen?",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Oui, il est servi de 7h à 10h au rez-de-chaussée.",
+      "sr": "Da, servira se od 7h do 10h u prizemlju.",
+      "tip": "dijalog",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k1",
+      "govornik": "REC",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "La chambre donne sur la rue ? J'aurais préféré côté jardin.",
+      "sr": "Da li soba gleda na ulicu? Preferirao/la bih stranu sa baštom.",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je vais voir si une autre chambre est disponible.",
+      "sr": "Pogledaću da li je neka druga soba slobodna.",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k1",
+      "govornik": "REC",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "La chambre est trop bruyante",
+      "sr": "Soba je previše bučna",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "La climatisation ne marche pas",
+      "sr": "Klima ne radi",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Pouvez-vous me réveiller à 7h ?",
+      "sr": "Možete li me probuditi u 7h?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je voudrais prolonger mon séjour",
+      "sr": "Hteo/la bih da produžim boravak",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "À quelle heure est le check-out ?",
+      "sr": "U koje vreme je odjava?",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Pouvez-vous garder mes bagages ?",
+      "sr": "Možete li čuvati moj prtljag?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "une chambre simple",
+      "sr": "jednokrevetna soba",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "une chambre double",
+      "sr": "dvokrevetna soba",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le rez-de-chaussée",
+      "sr": "prizemlje",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'ascenseur",
+      "sr": "lift/elevator",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la demi-pension",
+      "sr": "polupansion",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la pension complète",
+      "sr": "pun pansion",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le coffre-fort",
+      "sr": "sef (u sobi)",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la femme de chambre",
+      "sr": "sobarica",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k3",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Vous avez une chambre pour ce soir ?",
+      "sr": "Imate li sobu za večeras?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est combien la nuit ?",
+      "sr": "Koliko košta noćenje?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "La taxe de séjour est comprise ?",
+      "sr": "Da li je boravišna taksa uračunata?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux arriver plus tôt ?",
+      "sr": "Mogu li da stignem ranije?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux libérer la chambre plus tard ?",
+      "sr": "Mogu li kasnije da napustim sobu?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a un parking ?",
+      "sr": "Ima li parking?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quel est le mot de passe du wifi ?",
+      "sr": "Koja je šifra za wifi?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez m'appeler un taxi ?",
+      "sr": "Možete li da mi pozovete taksi?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux avoir une serviette de plus ?",
+      "sr": "Mogu li da dobijem još jedan peškir?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a un sèche-cheveux dans la chambre ?",
+      "sr": "Ima li fen u sobi?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "L'ascenseur est où ?",
+      "sr": "Gde je lift?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le restaurant ferme à quelle heure ?",
+      "sr": "U koliko sati se zatvara restoran?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez me recommander un bon restaurant ?",
+      "sr": "Možete li da mi preporučite dobar restoran?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il n'y a pas d'eau chaude.",
+      "sr": "Nema tople vode.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "La douche ne marche pas.",
+      "sr": "Tuš ne radi.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "La chambre n'a pas été faite.",
+      "sr": "Soba nije spremljena.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "J'ai perdu ma clé.",
+      "sr": "Izgubio/izgubila sam ključ.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je me suis enfermé(e) dehors.",
+      "sr": "Zaključao/zaključala sam se napolju.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k6",
+      "proveri": true,
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Les draps ne sont pas propres.",
+      "sr": "Posteljina nije čista.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il fait trop chaud dans la chambre.",
+      "sr": "U sobi je prevruće.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On entend tout depuis la chambre d'à côté.",
+      "sr": "Iz susedne sobe se sve čuje.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez envoyer quelqu'un ?",
+      "sr": "Možete li da pošaljete nekoga?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais régler la note.",
+      "sr": "Hteo/htela bih da platim račun.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„La note“ je hotelski račun; u restoranu se kaže „l'addition“.",
+      "situacija": "hotel",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le séjour s'est très bien passé, merci.",
+      "sr": "Boravak je bio odličan, hvala.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la chambre",
+      "sr": "soba",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "La chambre est propre et confortable."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la réception",
+      "sr": "recepcija",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La réception est ouverte 24h/24."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le check-in",
+      "sr": "prijava u hotel",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le check-in est à partir de 15h."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le check-out",
+      "sr": "odjava iz hotela",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le check-out est avant midi."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la chambre double",
+      "sr": "dvokrevetna soba",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai réservé une chambre double."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la chambre simple",
+      "sr": "jednokrevetna soba",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je voudrais une chambre simple."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les lits jumeaux",
+      "sr": "dva odvojena kreveta",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je voudrais des lits jumeaux."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le rez-de-chaussée",
+      "sr": "prizemlje",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le restaurant est au rez-de-chaussée."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'ascenseur",
+      "sr": "lift",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "L'ascenseur est en panne."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le minibar",
+      "sr": "minibar",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai consommé des boissons du minibar."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le coffre-fort",
+      "sr": "sef",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai mis mon passeport dans le coffre."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le petit-déjeuner",
+      "sr": "doručak",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le petit-déjeuner est servi de 7h à 10h."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la demi-pension",
+      "sr": "polupansion",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La demi-pension inclut le dîner."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la pension complète",
+      "sr": "pun pansion",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La pension complète inclut tous les repas."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la caution",
+      "sr": "depozit (hotel)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La caution sera rendue à la sortie."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la facture d'hôtel",
+      "sr": "hotelski račun",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Pouvez-vous me faire une facture?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le service en chambre",
+      "sr": "room service",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai commandé le service en chambre."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la femme de chambre",
+      "sr": "sobarica",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "La femme de chambre nettoie chaque matin."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'annulation",
+      "sr": "otkazivanje rezervacije",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "L'annulation est gratuite avant 48h."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le tarif",
+      "sr": "cena sobe",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Quel est le tarif par nuitée?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la nuitée",
+      "sr": "noćenje",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le prix par nuitée est de 120€."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la climatisation",
+      "sr": "klima uređaj",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "La climatisation ne fonctionne pas."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le chauffage",
+      "sr": "grejanje",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Pouvez-vous réparer le chauffage?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la clé magnétique",
+      "sr": "magnetna kartica",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Voici votre clé magnétique."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "prolonger le séjour",
+      "sr": "produžiti boravak",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je voudrais prolonger mon séjour."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la réservation confirmée",
+      "sr": "potvrđena rezervacija",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Votre réservation est confirmée."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le spa",
+      "sr": "spa centar",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le spa est ouvert de 9h à 21h."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le parking de l'hôtel",
+      "sr": "hotelski parking",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le parking coûte 15€ par nuit."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la vue sur mer",
+      "sr": "pogled na more",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Une chambre avec vue sur la mer."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le service de réveil",
+      "sr": "telefonski budilnik",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Pouvez-vous me réveiller à 7h?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    }
+  ],
+  "situacije": {
+    "hotel": {
+      "naslov": "À l'Hôtel — U Hotelu",
+      "ikona": "🏨",
+      "opis": "Check-in, problemi sa sobom, usluge. Od boutique hotela do grande chaîne — ista osnova, isti vokabular.",
+      "raspored": [
+        {
+          "vrsta": "dijalog",
+          "naslov": "🎭 Kompletan dijalog — check-in",
+          "odeljak": "k1"
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "📋 Korisne fraze",
+              "odeljak": "k2"
+            },
+            {
+              "vrsta": "pojmovi",
+              "naslov": "💡 Ključni pojmovi",
+              "odeljak": "k3"
+            }
+          ]
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "💬 Molbe i pitanja",
+              "odeljak": "k5"
+            },
+            {
+              "vrsta": "fraze",
+              "naslov": "🗣️ Odgovori, reakcije i problemi",
+              "odeljak": "k6"
+            }
+          ]
+        },
+        {
+          "vrsta": "greske",
+          "naslov": "⚠️ Tipične greške",
+          "odeljak": "k4"
+        }
+      ],
+      "greske": {
+        "k4": [
+          {
+            "pogresno": "Je veux une chambre avec deux lits séparés.",
+            "ispravno": "Je voudrais une chambre avec lits jumeaux.",
+            "objasnjenje": "„Lits jumeaux\" = dva odvojena kreveta (twin); „lit double\" = jedan veliki bračni krevet."
+          },
+          {
+            "pogresno": "Le premier étage = prizemlje (po engleskom modelu)",
+            "ispravno": "Le rez-de-chaussée = prizemlje; le premier étage = prvi sprat",
+            "objasnjenje": "Francuski sistem etaža se razlikuje od engleskog — prizemlje je uvek „rez-de-chaussée\"!"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,567 @@
+{
+  "id": "slobodno-vreme",
+  "naslov": "Slobodno vreme",
+  "ikona": "🎭",
+  "opis": "musée, concert, randonnée…",
+  "stavke": [
+    {
+      "fr": "la bibliothèque",
+      "sr": "biblioteka",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La bibliothèque est gratuite."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le parc",
+      "sr": "park",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Nous promenons le chien au parc."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la piscine municipale",
+      "sr": "gradski bazen",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La piscine est ouverte l'été."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'exposition",
+      "sr": "izložba",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai visité une exposition au Louvre."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le musée",
+      "sr": "muzej",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le musée est gratuit le premier dimanche."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le tableau",
+      "sr": "slika (umetnička)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Ce tableau est un Picasso."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le spectacle",
+      "sr": "predstava, nastup",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le spectacle commence à 20h30."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le théâtre",
+      "sr": "pozorište",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'adore aller au théâtre."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le concert",
+      "sr": "koncert",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le concert de jazz est complet."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'opéra",
+      "sr": "opera",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "L'opéra de Paris est magnifique."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la comédie musicale",
+      "sr": "mjuzikl",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai vu une comédie musicale."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le cinéma",
+      "sr": "bioskop",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le cinéma français est reconnu."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le roman",
+      "sr": "roman",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai lu un roman de Flaubert."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la littérature",
+      "sr": "književnost",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Elle enseigne la littérature française."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le patrimoine culturel",
+      "sr": "kulturno nasleđe",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Ce château est patrimoine culturel."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le festival",
+      "sr": "festival",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le festival d'Avignon est célèbre."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la galerie d'art",
+      "sr": "galerija",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La galerie expose des artistes."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le chef-d'œuvre",
+      "sr": "remek-delo",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Ce film est un vrai chef-d'œuvre."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la danse",
+      "sr": "ples",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "La danse classique demande des années."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la bande dessinée",
+      "sr": "strip",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La BD belge est très appréciée."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la randonnée",
+      "sr": "planinarenje",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "On fait une randonnée en montagne."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le bénévolat",
+      "sr": "volontiranje",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je fais du bénévolat le samedi."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le passe-temps",
+      "sr": "hobi",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "La lecture est mon passe-temps favori."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la piscine",
+      "sr": "bazen",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je vais à la piscine trois fois par semaine."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le match",
+      "sr": "utakmica",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le match commence à 21h."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la médaille",
+      "sr": "medalja",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Elle a gagné une médaille d'or."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la victoire",
+      "sr": "pobeda",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Quelle victoire magnifique!"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'équipe",
+      "sr": "ekipa",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "L'équipe de France a gagné."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'abonnement",
+      "sr": "pretplata",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai un abonnement au musée."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la visite guidée",
+      "sr": "vođena tura",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je voudrais une visite guidée."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le vernissage",
+      "sr": "otvaranje izložbe",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le vernissage a lieu jeudi soir."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la programmation",
+      "sr": "program institucije",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "La programmation de l'opéra est riche."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'événement",
+      "sr": "događaj",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "C'est un événement incontournable."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le journal",
+      "sr": "novine",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Il lit le journal chaque matin."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'actualité",
+      "sr": "aktuelnosti",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Les actualités sont préoccupantes."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le débat",
+      "sr": "debata",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Il y a eu un débat télévisé hier soir."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'émission",
+      "sr": "emisija",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Cette émission est diffusée chaque semaine."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la liberté de la presse",
+      "sr": "sloboda štampe",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La liberté de la presse est fondamentale."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le journaliste",
+      "sr": "novinar",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le journaliste a interviewé le ministre."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la publicité",
+      "sr": "reklama",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Il y a trop de publicité à la télévision."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la chaîne",
+      "sr": "TV kanal",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Quelle chaîne diffuse le match?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le sondage",
+      "sr": "anketa",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Selon le sondage, 60% sont favorables."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le direct",
+      "sr": "prenos uživo",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le discours est diffusé en direct."
+      },
+      "izvor": [
+        "portal"
+      ]
+    }
+  ]
+}

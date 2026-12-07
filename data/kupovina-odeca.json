@@ -1,0 +1,1234 @@
+{
+  "id": "kupovina-odeca",
+  "naslov": "Kupovina i odeća",
+  "ikona": "🛍️",
+  "opis": "boutique, taille, marché…",
+  "stavke": [
+    {
+      "fr": "Bonjour ! Je peux vous aider ?",
+      "sr": "Dobar dan! Mogu li vam pomoći?",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k1",
+      "govornik": "PRD",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Oui, je cherche une veste en taille M.",
+      "sr": "Da, tražim jaknu u veličini M.",
+      "tip": "dijalog",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "En quelle couleur ? On a du bleu marine et du gris.",
+      "sr": "U kojoj boji? Imamo mornarsko plavo i sivo.",
+      "tip": "dijalog",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k1",
+      "govornik": "PRD",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Le bleu, s'il vous plaît. C'est quel prix ?",
+      "sr": "Plavo, molim. Koja je cena?",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Soixante-dix euros. Vous voulez l'essayer ?",
+      "sr": "Sedamdeset evra. Želite da probate?",
+      "tip": "dijalog",
+      "nivo": "B2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k1",
+      "govornik": "PRD",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Oui, où sont les cabines d'essayage ?",
+      "sr": "Da, gde su kabine za presvlačenje?",
+      "tip": "dijalog",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Au fond à droite. Est-ce que ça vous va ?",
+      "sr": "Na dnu desno. Da li vam odgovara?",
+      "tip": "dijalog",
+      "nivo": "B2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k1",
+      "govornik": "PRD",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "C'est un peu trop grand. Vous avez du S ?",
+      "sr": "Malo je preveliko. Imate li S?",
+      "tip": "dijalog",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k1",
+      "govornik": "VI",
+      "strana": "b",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je cherche…",
+      "sr": "Tražim…",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "C'est combien ? / Quel est le prix ?",
+      "sr": "Koliko košta?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "C'est trop cher",
+      "sr": "Preskupo je",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Vous faites des remises ?",
+      "sr": "Da li pravite popuste?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je peux échanger / rembourser ?",
+      "sr": "Mogu li da zamenim / refundiram?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Avez-vous ça en autre couleur ?",
+      "sr": "Imate li to u drugoj boji?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je vais le prendre / Je ne le prends pas",
+      "sr": "Uzimam to / Ne uzimam",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k2",
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je regarde seulement, merci.",
+      "sr": "Samo razgledam, hvala.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Učtiv odgovor na „Je peux vous aider ?“.",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous l'avez en 40 ?",
+      "sr": "Imate li to u veličini 40?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous avez la taille au-dessus ?",
+      "sr": "Imate li veći broj?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Manji broj je „la taille en dessous“.",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je fais du 39.",
+      "sr": "Nosim broj 39.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Za veličinu se koristi glagol „faire“: „Je fais du 38.“",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est en quelle matière ?",
+      "sr": "Od kog je materijala?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On peut le laver en machine ?",
+      "sr": "Može li da se pere u mašini?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez me faire un paquet cadeau ?",
+      "sr": "Možete li to da upakujete kao poklon?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous livrez à domicile ?",
+      "sr": "Da li dostavljate na kućnu adresu?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux payer en espèces ?",
+      "sr": "Mogu li da platim gotovinom?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais un sac, s'il vous plaît.",
+      "sr": "Hteo/htela bih kesu, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Kese se u Francuskoj uglavnom plaćaju.",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est en solde ?",
+      "sr": "Da li je to na sniženju?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a une garantie ?",
+      "sr": "Ima li garanciju?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez le commander ?",
+      "sr": "Možete li to da poručite?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux avoir le ticket de caisse ?",
+      "sr": "Mogu li da dobijem fiskalni račun?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Sačuvaj ga: bez njega obično nema zamene ni povraćaja novca.",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous êtes ouverts le dimanche ?",
+      "sr": "Da li radite nedeljom?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Un kilo de tomates, s'il vous plaît.",
+      "sr": "Kilo paradajza, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux goûter ?",
+      "sr": "Mogu li da probam?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Na pijaci je uobičajeno pitati pre nego što probaš.",
+      "situacija": "kupovina",
+      "odeljak": "k5",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ça me va bien ?",
+      "sr": "Da li mi lepo stoji?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est trop petit. / C'est trop serré.",
+      "sr": "Premalo je. / Previše je usko.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ça ne me plaît pas trop.",
+      "sr": "Ne sviđa mi se baš.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vais réfléchir.",
+      "sr": "Razmisliću.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Učtiv način da odbiješ kupovinu.",
+      "situacija": "kupovina",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a un défaut ici.",
+      "sr": "Ovde ima oštećenje.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais retourner cet article.",
+      "sr": "Hteo/htela bih da vratim ovaj artikal.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il ne marche pas.",
+      "sr": "Ne radi.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est pour offrir.",
+      "sr": "To je za poklon.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Prodavac će tada obično ponuditi da upakuje.",
+      "situacija": "kupovina",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ça fait combien en tout ?",
+      "sr": "Koliko je to ukupno?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous me faites un prix ?",
+      "sr": "Možete li mi spustiti cenu?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Cenjkanje je uobičajeno na buvljaku (marché aux puces), a u prodavnicama retko.",
+      "situacija": "kupovina",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je n'ai pas besoin de sac.",
+      "sr": "Ne treba mi kesa.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k6",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la boutique",
+      "sr": "prodavnica, butik",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Cette boutique vend des vêtements."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le grand magasin",
+      "sr": "robna kuća",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le Bon Marché est un grand magasin."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le rayon",
+      "sr": "odeljenje",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le rayon électroménager est au 3e étage."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la taille",
+      "sr": "veličina (odeće)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Vous faites quelle taille?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les cabines d'essayage",
+      "sr": "kabine za presvlačenje",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Les cabines sont au fond à droite."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le prix",
+      "sr": "cena",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Quel est le prix de cette veste?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la remise",
+      "sr": "popust",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Vous faites une remise?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les soldes",
+      "sr": "rasprodaja",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Les soldes de janvier commencent le 12."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la promotion",
+      "sr": "akcija",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Ce produit est en promotion."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la caisse",
+      "sr": "kasa",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Où est la caisse?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le reçu",
+      "sr": "priznanica",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Pouvez-vous me donner un reçu?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "échanger",
+      "sr": "zameniti robu",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je voudrais échanger ce pull."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "rembourser",
+      "sr": "refundirati",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "On peut me rembourser?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "en plusieurs fois",
+      "sr": "na rate",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je peux payer en plusieurs fois?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la carte de fidélité",
+      "sr": "kartica lojalnosti",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Avez-vous une carte de fidélité?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "emballer",
+      "sr": "zapakirati",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Pouvez-vous l'emballer, c'est pour offrir."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la livraison",
+      "sr": "dostava",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La livraison est gratuite à partir de 50€."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la pointure",
+      "sr": "broj cipela",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Vous faites quelle pointure?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le cuir",
+      "sr": "koža (materijal)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Cette veste est en cuir véritable."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le coton",
+      "sr": "pamuk",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je préfère les vêtements en coton."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la marque",
+      "sr": "marka, brend",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "C'est une marque française de luxe."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le vendeur",
+      "sr": "prodavac",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le vendeur est très serviable."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "dépenser",
+      "sr": "potrošiti",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai dépensé trop ce mois-ci."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "faire du shopping",
+      "sr": "ići u kupovinu",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "On fait du shopping samedi?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la mode",
+      "sr": "moda",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "La mode française est reconnue."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "à la mode",
+      "sr": "u modi",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Cette couleur est très à la mode."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le comptoir",
+      "sr": "šalter, pult",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Rendez-vous au comptoir service client."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "l'article",
+      "sr": "artikal",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Cet article est en rupture de stock."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le panier",
+      "sr": "korpa",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Votre panier est plein."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la vitrine",
+      "sr": "izlog",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Cette robe en vitrine m'intéresse."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le marché",
+      "sr": "pijaca",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le marché a lieu le samedi matin."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le supermarché",
+      "sr": "supermarket",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le supermarché ferme à 21h."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le marché en plein air",
+      "sr": "pijaca na otvorenom",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Le marché a lieu le dimanche."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le producteur local",
+      "sr": "lokalni proizvođač",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Ces tomates viennent du producteur local."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "frais / fraîche",
+      "sr": "svež/a",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Ces légumes sont très frais."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "bio / biologique",
+      "sr": "organski",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je préfère les produits bio."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "le label rouge",
+      "sr": "oznaka kvaliteta",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Ce poulet a le label rouge."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la fromagerie",
+      "sr": "prodavnica sira",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "La fromagerie propose 50 fromages."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la boucherie",
+      "sr": "mesnica",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "La boucherie est ouverte le matin."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la boulangerie",
+      "sr": "pekara",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "La boulangerie ouvre à 7h."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la pâtisserie",
+      "sr": "poslastičarnica",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Cette pâtisserie est excellente."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les surgelés",
+      "sr": "zamrznuta hrana",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "J'évite les surgelés autant que possible."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "la date de péremption",
+      "sr": "rok upotrebe",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "",
+      "primer": {
+        "fr": "Vérifiez la date de péremption."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "les conserves",
+      "sr": "konzerve",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Les conserves durent longtemps."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "une douzaine",
+      "sr": "tucet",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Il me faut une douzaine d'œufs."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Il me faut…",
+      "sr": "Treba mi…",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Il me faut un kilo de tomates."
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "Je vous en mets…",
+      "sr": "Da Vam stavim…",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je vous en mets 500 grammes?"
+      },
+      "izvor": [
+        "portal"
+      ]
+    },
+    {
+      "fr": "C'est de ce matin",
+      "sr": "od jutros je",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Ces fleurs sont de ce matin."
+      },
+      "izvor": [
+        "portal"
+      ]
+    }
+  ],
+  "situacije": {
+    "kupovina": {
+      "naslov": "Les Courses — Kupovina",
+      "ikona": "🛍️",
+      "opis": "Traženje veličine, pitanje za cenu, reklamacija, plaćanje. Od marché do grande surface.",
+      "raspored": [
+        {
+          "vrsta": "dijalog",
+          "naslov": "🎭 Kompletan dijalog",
+          "odeljak": "k1"
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "📋 Korisne fraze",
+              "odeljak": "k2"
+            },
+            {
+              "vrsta": "zasto",
+              "naslov": "💡 Zašto se tako kaže",
+              "odeljak": "k3"
+            }
+          ]
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "💬 Molbe i pitanja",
+              "odeljak": "k5"
+            },
+            {
+              "vrsta": "fraze",
+              "naslov": "🗣️ Odgovori, reakcije i problemi",
+              "odeljak": "k6"
+            }
+          ]
+        },
+        {
+          "vrsta": "greske",
+          "naslov": "⚠️ Tipične greške",
+          "odeljak": "k4"
+        }
+      ],
+      "zasto": {
+        "k3": [
+          "<strong>„Ça vous va ?\"</strong> znači i „pristaje vam?\" (veličina/boja) i „odgovara vam?\" (cena) — višeznačna fraza.",
+          "<strong>Veličine</strong>: FR koristi EU sistem (36, 38, 40…) za odeću — američki/britanski XS/S/M/L/XL se razume, ali nije standardno.",
+          "<strong>„Les soldes\"</strong> (rasprodaja) su zakonski regulisane u Francuskoj — januarska i julska su najvažnije.",
+          "<strong>„Vous\"</strong> uvek u prodavnici, nikad „tu\" sa prodavcem koga ne poznaješ."
+        ]
+      },
+      "greske": {
+        "k4": [
+          {
+            "pogresno": "C'est combien le prix ?",
+            "ispravno": "C'est combien ? / Quel est le prix ?",
+            "objasnjenje": "„C'est combien le prix\" je redudantno — ili jedno ili drugo."
+          },
+          {
+            "pogresno": "Je veux essayer la veste.",
+            "ispravno": "Est-ce que je peux essayer la veste ?",
+            "objasnjenje": "U prodavnici se pita dozvola, ne izražava direktno „hoću\"."
+          },
+          {
+            "pogresno": "La veste est trop grande pour moi.",
+            "ispravno": "La veste est trop grande. / Elle est trop grande.",
+            "objasnjenje": "„Pour moi\" je suvišno u ovom kontekstu — se podrazumeva."
+          }
+        ]
+      }
+    }
+  }
+}
