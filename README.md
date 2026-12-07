@@ -15,8 +15,8 @@ Portal za učenje francuskog za odrasle polaznike koji govore srpski. Sadrži di
 | `data/oblici.json` | Oblici reči (množina, rod, glagolski oblici), izvedeni iz Lexique-a; generisan |
 | `data/podaci.js` | Sav sadržaj spojen u jedan fajl koji stranice učitavaju; generisan |
 | `js/portal.js` | Prikaz situacija, Vokabulara, Gramatike i Kviza iz podataka |
-| `js/recnik.js` | Pretraga rečnika po obliku reči (koriste je čitač i alatke) |
-| `tools/` | Alatke za Node: `build.js`, `provera.js`, `oblici.js`, `knjige.js` |
+| `js/recnik.js` | Pretraga rečnika po obliku reči (čitač, biblioteka) i pretraga kroz sve teme (Vokabular) |
+| `tools/` | Alatke za Node: `build.js`, `provera.js`, `oblici.js`, `knjige.js`, `test-pretraga.js` |
 
 Sve mora ostati u istoj strukturi foldera, jer se datoteke povezuju relativnim putanjama.
 
@@ -34,7 +34,11 @@ Potrebna je internet veza za fontove, za čitanje PDF-a (biblioteka pdf.js se u�
 U navigaciji na vrhu bira se jedan od tabova:
 
 - **Situacije** (Kafić, Restoran, Kupovina, Posao, Doktor, Apoteka, Put i orijentacija, Prevoz, Banka, Hotel): dijalog na francuskom sa prevodom, korisne fraze, objašnjenja i tipične greške.
-- **Vokabular:** reči i izrazi po temama. Klik na temu otvara tabelu sa prevodom i primerom rečenice, a polje za pretragu filtrira reči.
+- **Vokabular:** reči i izrazi po temama. Klik na temu otvara tabelu sa prevodom i primerom rečenice, a polje za pretragu u njoj filtrira reči.
+  - **Pretraga kroz sve teme** (polje iznad tema) traži i francuski i srpski. Akcenti i kvačice se ne moraju kucati („cafe“ nalazi „café“, „cesto“ nalazi „često“). Ako upit ima više reči, svaka mora da postoji u reči, prevodu, napomeni ili primeru. Tačan pogodak ide prvi. Rezultat prikazuje temu i nivo, a klik na temu je otvara.
+  - **Filter po nivou** (Svi, A1, A2, B1, B2) važi za kartice tema, pretragu, tabelu teme i vežbanje. Izabrani nivo se pamti.
+  - **🔊 Izgovor** postoji u rezultatima pretrage, u tabeli teme i na karticama za vežbanje. Dugme se vidi samo ako pretraživač ima francuski glas.
+  - **🃏 Vežbanje:** do 20 nasumičnih kartica iz izabrane teme (ili svih tema) i nivoa. „Otkrij prevod“ pokazuje srpski, posle toga biraš „Znam“ ili „Ne znam“. Kartica koju ne znaš vraća se posle još tri kartice. Na kraju se vidi koliko reči si znao/la iz prvog pokušaja i koje treba ponoviti.
 - **Gramatika:** 12 tema B1–B2 sa tabelama, pravilima i primerima.
 - **Kviz:** 4 kategorije (Vokabular, Gramatika, Fraze, Mešovito). Svaka runda ima 20 nasumičnih pitanja iz seta od 40.
 - **Čitanje:** kartica za Čitač francuskog i linkovi ka besplatnim tekstovima za početnike.
@@ -95,7 +99,7 @@ Poglavlje se učitava tek kad ga otvoriš, kao poseban `<script>`, pa biblioteka
 
 **Nova knjiga:**
 
-1. Dodaj je u `data/knjige/katalog.json` (`id`, `naslov`, `autor`, `autorZivot`, `godina`, `nivo`, `nivoObrazlozenje`, `stih`, `pg` = broj eBook-a na gutenberg.org, `napomena`). Samo tekstovi u javnom vlasništvu: autor (i prevodilac) umro pre više od 70 godina.
+1. Dodaj je u `data/knjige/katalog.json` (`id`, `naslov`, `autor`, `autorZivot`, `godina`, `nivo`, `nivoObrazlozenje`, `stih`, `pg` = broj eBook-a na gutenberg.org, `napomena`). Ako je knjiga u stihu (`"stih": true`), a neka poglavlja su u prozi, navedi njihove naslove u `"proza"` (kod La Fontainea: `["Préface"]`). Samo tekstovi u javnom vlasništvu: autor (i prevodilac) umro pre više od 70 godina.
 2. U `tools/knjige.js` dodaj pravilo podele u `PODELA` (kako se prepoznaju naslovi poglavlja te knjige).
 3. Pokreni:
 
@@ -124,6 +128,7 @@ Sadržaj se menja samo u `data/*.json`. Posle svake izmene pokreni (potreban je 
 ```
 node tools/build.js     # osveži data/oblici.json i napravi data/podaci.js
 node tools/provera.js   # proveri podatke; izlazni kod 1 ako ima grešaka
+node tools/test-pretraga.js   # proveri pretragu kroz sve teme na stvarnim podacima
 ```
 
 `build.js` sam osvežava oblike reči kad se rečnik promeni. Pri prvom pokretanju preuzima bazu Lexique (~25 MB) u `tools/.lexique/`, koja nije u repozitorijumu. Ako preuzimanje ne uspe, zadržava stari `oblici.json`, a `provera.js` javlja da nije ažuran.

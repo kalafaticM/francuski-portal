@@ -17,6 +17,48 @@
       "izvor": [
         "autor"
       ]
+    },
+    {
+      "fr": "l'école",
+      "sr": "škola",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Ženski rod: „une école“. „L'école primaire“ je osnovna škola.",
+      "primer": {
+        "fr": "Les enfants vont à l'école à pied.",
+        "sr": "Deca idu u školu peške."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le français",
+      "sr": "francuski (jezik)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Jezik se piše malim slovom (le français), a stanovnik velikim (un Français, une Française).",
+      "primer": {
+        "fr": "J'apprends le français depuis un an.",
+        "sr": "Učim francuski godinu dana."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "souvent",
+      "sr": "često",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Stoji posle glagola: „Je vais souvent au marché“, ne „Je souvent vais“.",
+      "primer": {
+        "fr": "Nous mangeons souvent chez nous le soir.",
+        "sr": "Uveče često jedemo kod kuće."
+      },
+      "izvor": [
+        "autor"
+      ]
     }
   ]
 }

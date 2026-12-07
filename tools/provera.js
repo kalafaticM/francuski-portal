@@ -124,6 +124,7 @@ if (fs.existsSync(path.join(KNJ, 'katalog.json'))) {
     ids.add(k.id);
     if (k.nivo && !NIVO_KNJIGE.test(k.nivo)) G(`${gde}: nivo mora biti npr. A2 ili A2–B1`);
     if (typeof k.stih !== 'boolean') G(`${gde}: „stih“ mora biti true/false`);
+    if (k.proza !== undefined && (!Array.isArray(k.proza) || k.proza.some(n => !(k.naslovi || []).includes(n)))) G(`${gde}: „proza“ mora biti niz postojećih naslova poglavlja`);
     for (const tekst of [k.nivoObrazlozenje, k.napomena, k.licenca]) if (tekst && IJEKAVICA.test(tekst)) U(`${gde}: moguća ijekavica u „${tekst}“`);
     if (!Number.isInteger(k.poglavlja)) continue;
     if (!Array.isArray(k.naslovi) || k.naslovi.length !== k.poglavlja) G(`${gde}: broj naslova ≠ poglavlja`);

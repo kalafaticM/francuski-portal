@@ -3,6 +3,7 @@
 // i izračunata polja u data/knjige/katalog.json.
 //
 // Spisak knjiga i ručna polja (naslov, autor, nivo, napomena…) su u data/knjige/katalog.json.
+// „stih“: true čuva prelome redova; „proza“: [naslovi] su izuzeci u takvoj knjizi (npr. „Préface“).
 // Alatka upisuje: izvor, licenca, poglavlja, naslovi, reci, lakoUdeo, velicinaKB.
 //
 // Tekstovi se preuzimaju sa gutenberg.org u tools/.knjige/pgN.txt (nije u repozitorijumu).
@@ -157,7 +158,11 @@ par pour sur sous dans avec sans chez entre vers plus moins très si oui non tou
     if (!PODELA[k.id]) { console.log(`GREŠKA ${k.id}: nema pravila podele u tools/knjige.js`); greske++; continue; }
     const t = ocisti(telo(await izvorniTekst(k.pg)));
     const { delovi, ukupno } = PODELA[k.id](t);
-    const poglavlja = delovi.map(d => ({ naslov: d.naslov, pasusi: d.pasusi || pasusi(d.tekst, k.stih) }));
+    // u knjizi u stihu, poglavlja iz „proza“ (npr. predgovor) spajaju redove kao proza
+    const proza = k.proza || [];
+    const nepoznata = proza.filter(n => !delovi.some(d => d.naslov === n));
+    if (nepoznata.length) { console.log(`GREŠKA ${k.id}: „proza“ navodi nepostojeća poglavlja: ${nepoznata.join(', ')}`); greske++; continue; }
+    const poglavlja = delovi.map(d => ({ naslov: d.naslov, pasusi: d.pasusi || pasusi(d.tekst, k.stih && !proza.includes(d.naslov)) }));
 
     // bez gubitka: reči u poglavljima = reči u delu teksta koji je ušao
     const uPogl = poglavlja.reduce((s, p) => s + brojReci(p.pasusi.join(' ')), 0);

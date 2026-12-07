@@ -76,26 +76,123 @@ function pojmova(n) {
   return n + ' pojmova';
 }
 
+// 1 rezultat, 2+ rezultata (11 rezultata)
+const rezultata = n => n + (n % 10 === 1 && n % 100 !== 11 ? ' rezultat' : ' rezultata');
+
+// ── NIVO: važi za kartice tema, pretragu, prozor teme i vežbanje ──
+const NIVOI = ['A1', 'A2', 'B1', 'B2'];
+let nivo = '';
+try { const n = localStorage.getItem('vokabular-nivo'); if (NIVOI.includes(n)) nivo = n; } catch (e) { /* blokiran */ }
+const uNivou = s => !nivo || s.nivo === nivo;
+let otvorenaTema = null;
+
+function postaviNivo(n) {
+  nivo = NIVOI.includes(n) ? n : '';
+  try { localStorage.setItem('vokabular-nivo', nivo); } catch (e) { /* blokiran */ }
+  document.querySelectorAll('.nfil').forEach(b => b.classList.toggle('active', b.dataset.nivo === nivo));
+  const sel = document.getElementById('vz-nivo');
+  if (sel) sel.value = nivo;
+  renderTeme();
+  renderPretraga();
+  if (otvorenaTema && document.getElementById('vmodal').classList.contains('open')) openVocab(otvorenaTema);
+}
+
+// ── IZGOVOR (speechSynthesis, fr-FR); dugme 🔊 se vidi samo ako postoji francuski glas ──
+let glasFr = null;
+function proveriGlas() {
+  glasFr = speechSynthesis.getVoices().find(v => /^fr([-_]|$)/i.test(v.lang)) || null;
+  document.body.classList.toggle('ima-glas', !!glasFr);
+}
+if ('speechSynthesis' in window) {
+  proveriGlas();
+  if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', proveriGlas);
+  else speechSynthesis.onvoiceschanged = proveriGlas;
+}
+function izgovori(tekst) {
+  if (!glasFr) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(String(tekst).replace(/\s*\/\s*/g, ', '));
+  u.lang = 'fr-FR';
+  u.voice = glasFr;
+  speechSynthesis.speak(u);
+}
+const dugmeGovor = fr => `<button class="say" type="button" data-say="${esc(fr)}" title="Izgovor" aria-label="Izgovori na francuskom">🔊</button>`;
+document.addEventListener('click', e => {
+  const b = e.target.closest && e.target.closest('.say');
+  if (b) izgovori(b.dataset.say);
+});
+
+// ── ZAGLAVLJE: broj tema i stavki računa se iz podataka (teme bez reči se ne prikazuju) ──
 (function() {
+  const brojevi = TEME.map(t => recnik(t).length).filter(n => n);
+  const n = brojevi.reduce((a, b) => a + b, 0);
+  const el = id => document.getElementById(id);
+  if (el('v-broj-tema')) el('v-broj-tema').textContent = brojevi.length + (brojevi.length % 10 >= 2 && brojevi.length % 10 <= 4 && (brojevi.length % 100 < 12 || brojevi.length % 100 > 14) ? ' teme' : ' tema');
+  if (el('v-broj-stavki')) el('v-broj-stavki').textContent = n + (n % 10 === 1 && n % 100 !== 11 ? ' reč ili izraz' : ' reči i izraza');
+})();
+
+// ── KARTICE TEMA ──
+function renderTeme() {
   const grid = document.getElementById('topic-grid');
   if (!grid) return;
+  grid.replaceChildren();
   TEME.forEach(t => {
-    const n = recnik(t).length;
+    const n = recnik(t).filter(uNivou).length;
     if (!n) return;
     const d = document.createElement('div');
     d.className = 'topic-card';
     d.onclick = () => openVocab(t.id);
-    d.innerHTML = `<div class="tc-icon">${esc(t.ikona)}</div><h3>${esc(t.naslov)}</h3><div class="tc-sub">${esc(t.opis)} &nbsp;·&nbsp; ${pojmova(n)}</div>`;
+    d.innerHTML = `<div class="tc-icon">${esc(t.ikona)}</div><h3>${esc(t.naslov)}</h3><div class="tc-sub">${esc(t.opis)} &nbsp;·&nbsp; ${pojmova(n)}${nivo ? ' (' + nivo + ')' : ''}</div>`;
     grid.appendChild(d);
+  });
+  if (!grid.children.length) grid.innerHTML = `<p class="vempty">Nema reči nivoa ${esc(nivo)}.</p>`;
+}
+
+// ── PRETRAGA KROZ SVE TEME (js/recnik.js) ──
+const MAX_REZ = 100;
+function renderPretraga() {
+  const inp = document.getElementById('vq'), box = document.getElementById('vrez'), grid = document.getElementById('topic-grid');
+  if (!inp || !box || !window.Recnik) return;
+  const q = inp.value;
+  if (!Recnik.normPretraga(q)) {
+    box.hidden = true;
+    box.innerHTML = '';
+    grid.hidden = false;
+    return;
+  }
+  const r = Recnik.pretrazi(TEME, q, nivo);
+  grid.hidden = true;
+  box.hidden = false;
+  const uNivouTxt = nivo ? ` (nivo ${nivo})` : '';
+  if (!r.length) {
+    box.innerHTML = `<div class="vempty">Nema rezultata za „${esc(q.trim())}“${uNivouTxt}.</div>`;
+    return;
+  }
+  box.innerHTML = `<div class="vres-info">${rezultata(r.length)}${uNivouTxt}${r.length > MAX_REZ ? ` · prikazano prvih ${MAX_REZ}` : ''}</div>` +
+    '<table class="word-table"><thead><tr><th>Français</th><th>Srpski</th><th>Tema · nivo</th></tr></thead><tbody>' +
+    r.slice(0, MAX_REZ).map(x => `<tr><td lang="fr">${dugmeGovor(x.stavka.fr)}${esc(x.stavka.fr)}</td>` +
+      `<td>${esc(x.stavka.sr)}${x.stavka.napomena ? `<div class="vnote">${esc(x.stavka.napomena)}</div>` : ''}</td>` +
+      `<td><a href="#" class="vtema" data-tema="${esc(x.tema.id)}">${esc(x.tema.ikona)} ${esc(x.tema.naslov)}</a> · ${esc(x.stavka.nivo)}</td></tr>`).join('') +
+    '</tbody></table>';
+}
+(function() {
+  const box = document.getElementById('vrez');
+  if (box) box.addEventListener('click', e => {
+    const a = e.target.closest('.vtema');
+    if (a) { e.preventDefault(); openVocab(a.dataset.tema); }
   });
 })();
 
+// ── PROZOR TEME ──
 function openVocab(id) {
   const t = TEME.find(x => x.id === id);
-  document.getElementById('vmodal-title').textContent = t.ikona + ' ' + t.naslov;
-  document.querySelector('.vsearch').value = '';
-  document.getElementById('vtbody').innerHTML = recnik(t).map(s =>
-    `<tr><td>${esc(s.fr)}</td><td>${esc(s.sr)}</td><td>${esc(s.primer && s.primer.fr)}</td></tr>`).join('');
+  otvorenaTema = id;
+  document.getElementById('vmodal-title').textContent = t.ikona + ' ' + t.naslov + (nivo ? ' · ' + nivo : '');
+  document.querySelector('#vmodal .vsearch').value = '';
+  const st = recnik(t).filter(uNivou);
+  document.getElementById('vtbody').innerHTML = st.length
+    ? st.map(s => `<tr><td lang="fr">${dugmeGovor(s.fr)}${esc(s.fr)}<span class="ntag">${esc(s.nivo)}</span></td><td>${esc(s.sr)}</td><td>${esc(s.primer && s.primer.fr)}</td></tr>`).join('')
+    : `<tr><td colspan="3" class="vempty">Nema reči nivoa ${esc(nivo)} u ovoj temi.</td></tr>`;
   document.getElementById('vmodal').classList.add('open');
 }
 function filterV(val) {
@@ -105,6 +202,92 @@ function filterV(val) {
 }
 function closeVMo(e) { if (e.target.id === 'vmodal') closeVM(); }
 function closeVM() { document.getElementById('vmodal').classList.remove('open'); }
+
+// ── VEŽBANJE: kartice za temu (ili sve teme) i nivo ──
+// Klik na „Otkrij prevod“ pokazuje srpski; „Ne znam“ vraća karticu posle još 3 kartice u istoj rundi.
+const RUNDA = 20;
+let vz = null; // { izbor, red, ukupno, gotovo, znam, promaseno: Set, otkriveno }
+const kljucStavke = s => s.fr + '|' + s.sr;
+
+function otvoriVezbu(temaId) {
+  closeVM();
+  const sel = document.getElementById('vz-tema');
+  if (!sel.options.length) {
+    sel.innerHTML = '<option value="">Sve teme</option>' + TEME.filter(t => recnik(t).length)
+      .map(t => `<option value="${esc(t.id)}">${esc(t.ikona)} ${esc(t.naslov)}</option>`).join('');
+  }
+  sel.value = temaId || '';
+  document.getElementById('vz-nivo').value = nivo;
+  document.getElementById('vezba').classList.add('open');
+  novaRunda();
+}
+function zatvoriVezbu() { document.getElementById('vezba').classList.remove('open'); }
+function zatvoriVezbuO(e) { if (e.target.id === 'vezba') zatvoriVezbu(); }
+
+function novaRunda() {
+  const tid = document.getElementById('vz-tema').value;
+  const vidjeno = new Set(), sve = [];
+  for (const t of TEME.filter(x => !tid || x.id === tid)) {
+    for (const s of recnik(t).filter(uNivou)) {
+      if (vidjeno.has(kljucStavke(s))) continue;
+      vidjeno.add(kljucStavke(s));
+      sve.push({ s, t });
+    }
+  }
+  const izbor = shuffle(sve).slice(0, RUNDA);
+  vz = { izbor, red: [...izbor], ukupno: izbor.length, gotovo: 0, znam: 0, promaseno: new Set(), otkriveno: false };
+  renderVezba();
+}
+
+function otkrij() { vz.otkriveno = true; renderVezba(); }
+
+function odgovor(znam) {
+  const k = vz.red.shift();
+  if (znam) {
+    vz.gotovo++;
+    if (!vz.promaseno.has(kljucStavke(k.s))) vz.znam++;
+  } else {
+    vz.promaseno.add(kljucStavke(k.s));
+    vz.red.splice(Math.min(3, vz.red.length), 0, k);
+  }
+  vz.otkriveno = false;
+  renderVezba();
+}
+
+function renderVezba() {
+  const el = document.getElementById('vz-sadrzaj');
+  if (!vz.ukupno) {
+    el.innerHTML = `<div class="vempty">Nema reči za izabranu temu${nivo ? ' i nivo ' + esc(nivo) : ''}.</div>`;
+    return;
+  }
+  if (!vz.red.length) {
+    const ponovi = vz.izbor.filter(k => vz.promaseno.has(kljucStavke(k.s)));
+    el.innerHTML = `<div class="qresult show vz-rez"><div class="rnum">${vz.znam}/${vz.ukupno}</div>` +
+      `<div class="rmsg">${vz.znam === vz.ukupno ? '🎉 Sve reči iz prvog pokušaja!' : 'reči si znao/la iz prvog pokušaja.'}</div>` +
+      (ponovi.length ? `<div class="tc-sub">Ove reči ponovi:</div><ul>${ponovi.map(k =>
+        `<li><span lang="fr">${dugmeGovor(k.s.fr)}<i>${esc(k.s.fr)}</i></span> — ${esc(k.s.sr)}</li>`).join('')}</ul>` : '') +
+      '<div class="vz-dugmad"><button class="rbtn" type="button" onclick="novaRunda()">Nova runda</button></div></div>';
+    return;
+  }
+  const { s, t } = vz.red[0];
+  const ponovo = vz.promaseno.has(kljucStavke(s));
+  const otkriveno = vz.otkriveno
+    ? `<div class="vz-sr">${esc(s.sr)}</div>` +
+      (s.primer && s.primer.fr ? `<div class="vz-primer"><i lang="fr">${esc(s.primer.fr)}</i>${s.primer.sr ? '<br>' + esc(s.primer.sr) : ''}</div>` : '') +
+      (s.napomena ? `<div class="vz-primer">💡 ${esc(s.napomena)}</div>` : '')
+    : '';
+  el.innerHTML =
+    `<div class="qtop"><span class="qnum">Naučeno ${vz.gotovo}/${vz.ukupno}${ponovo ? ' · ↻ ponovo' : ''}</span><span class="qscore">✓ ${vz.znam} iz prvog pokušaja</span></div>` +
+    `<div class="qprogress"><div class="qpbar" style="width:${vz.gotovo / vz.ukupno * 100}%"></div></div>` +
+    `<div class="vz-kartica"><div class="vz-fr" lang="fr">${dugmeGovor(s.fr)}<span>${esc(s.fr)}</span></div>` +
+    `<div class="tc-sub vz-tema">${esc(t.ikona)} ${esc(t.naslov)} · ${esc(s.nivo)}</div>${otkriveno}` +
+    '<div class="vz-dugmad">' + (vz.otkriveno
+      ? '<button class="vbtn vz-znam" type="button" onclick="odgovor(true)">✓ Znam</button><button class="vbtn vz-neznam" type="button" onclick="odgovor(false)">✗ Ne znam</button>'
+      : '<button class="vbtn" type="button" onclick="otkrij()">Otkrij prevod</button>') +
+    '</div></div>';
+}
+
+postaviNivo(nivo); // prvi prikaz kartica tema (i dugmadi nivoa)
 
 // ── GRAMMAR ─────────────────────────────────────────────
 const GRAM = PODACI.gramatika;

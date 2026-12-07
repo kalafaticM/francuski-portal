@@ -450,6 +450,87 @@
   .word-table td:last-child { color: rgba(245,238,220,0.4); font-size: 0.78rem; font-style: italic; }
   .word-table tr.wh { display: none; }
 
+  /* ═══════════════ VOKABULAR: PRETRAGA, NIVO, IZGOVOR, VEŽBANJE ═══════════════ */
+  #vokabular [hidden] { display: none !important; }
+  .vtools { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-bottom: 1.5rem; }
+  .vtools .vsearch { width: auto; flex: 1 1 260px; margin: 0; }
+  .nivoi { display: flex; gap: 0.35rem; flex-wrap: wrap; }
+  .nfil {
+    padding: 0.4rem 0.75rem;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 6px;
+    color: rgba(245,238,220,0.6);
+    font-family: 'DM Mono', monospace; font-size: 0.78rem;
+    cursor: pointer; transition: all 0.2s;
+  }
+  .nfil:hover { border-color: var(--gold); color: var(--gold-light); }
+  .nfil.active { background: rgba(201,168,76,0.15); border-color: var(--gold); color: var(--gold-light); }
+  .vbtn {
+    padding: 0.5rem 1rem;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.4);
+    border-radius: 8px;
+    color: var(--gold-light);
+    font-family: 'Lora', serif; font-size: 0.85rem;
+    cursor: pointer; transition: background 0.2s;
+  }
+  .vbtn:hover { background: rgba(201,168,76,0.25); }
+  .vres { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; overflow: hidden; }
+  .vres-info { font-family: 'DM Mono', monospace; font-size: 0.75rem; color: rgba(245,238,220,0.5); padding: 0.75rem 1rem; }
+  .vres .word-table { margin-bottom: 0; }
+  .vres .word-table td:last-child { font-style: normal; white-space: nowrap; }
+  .vres a.vtema { color: rgba(245,238,220,0.6); text-decoration: none; border-bottom: 1px dotted rgba(245,238,220,0.35); }
+  .vres a.vtema:hover { color: var(--gold-light); }
+  .vnote { font-size: 0.75rem; color: rgba(245,238,220,0.45); margin-top: 0.2rem; }
+  .vempty { padding: 1.5rem; text-align: center; color: rgba(245,238,220,0.5); font-style: italic; }
+  .ntag {
+    display: inline-block; margin-left: 0.4rem; vertical-align: middle;
+    font-family: 'DM Mono', monospace; font-size: 0.62rem; font-style: normal;
+    padding: 0.05rem 0.35rem; border-radius: 4px;
+    color: var(--gold); border: 1px solid rgba(201,168,76,0.3);
+  }
+  .say {
+    display: none; align-items: center; justify-content: center;
+    width: 26px; height: 26px; margin-right: 0.45rem; vertical-align: middle;
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50%; color: var(--cream); font-size: 0.72rem; font-style: normal;
+    cursor: pointer;
+  }
+  .say:hover { border-color: var(--gold); }
+  body.ima-glas .say { display: inline-flex; }
+  .vmodal-btns { display: flex; gap: 0.5rem; align-items: center; }
+  .vz-body { padding: 1.2rem 1.5rem 1.5rem; }
+  .vz-ctrl { display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: center; margin-bottom: 1.2rem; }
+  .vz-ctrl select {
+    padding: 0.45rem 0.7rem;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(201,168,76,0.25);
+    border-radius: 8px;
+    color: var(--cream); font-family: 'Lora', serif; font-size: 0.85rem;
+  }
+  .vz-ctrl select option { background: var(--midnight); }
+  .vz-kartica {
+    text-align: center; padding: 2rem 1rem 1.5rem;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+  }
+  .vz-fr {
+    font-family: 'Playfair Display', serif; font-style: italic;
+    font-size: 1.6rem; color: var(--gold-light);
+    display: flex; align-items: center; justify-content: center; gap: 0.3rem; flex-wrap: wrap;
+  }
+  .vz-tema { margin-top: 0.4rem; }
+  .vz-sr { font-size: 1.15rem; color: var(--cream); margin-top: 1.1rem; }
+  .vz-primer { margin-top: 0.7rem; font-size: 0.85rem; line-height: 1.6; color: rgba(245,238,220,0.6); }
+  .vz-primer i { color: rgba(245,238,220,0.85); }
+  .vz-dugmad { display: flex; gap: 0.6rem; justify-content: center; flex-wrap: wrap; margin-top: 1.4rem; }
+  .vbtn.vz-znam { border-color: var(--green-soft); color: #6db88a; background: rgba(74,140,106,0.15); }
+  .vbtn.vz-neznam { border-color: var(--accent); color: #e87a6a; background: rgba(212,101,74,0.12); }
+  .vz-rez ul { list-style: none; text-align: left; max-width: 480px; margin: 0.6rem auto 0; font-size: 0.87rem; }
+  .vz-rez li { padding: 0.35rem 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
+
   /* ═══════════════ GRAMMAR ═══════════════ */
   .gram-tabs {
     display: flex; gap: 0.4rem; flex-wrap: wrap;
@@ -670,9 +751,21 @@
     <div class="sit-icon">📚</div>
     <div>
       <h2>Vokabular po temama</h2>
-      <p>12 tema · 30 reči po modulu · sa prevodom i primerom rečenice. Klikni na temu za pregled i pretraživanje.</p>
+      <p><span id="v-broj-tema">12 tema</span> · <span id="v-broj-stavki">749 reči i izraza</span> sa prevodom i nivoom (A1–B2). Pretraži sve teme odjednom (francuski ili srpski), suzi izbor po nivou ili klikni na temu za pregled. Dugme 🃏 Vežbaj otvara kartice za ponavljanje.</p>
     </div>
   </div>
+  <div class="vtools">
+    <input class="vsearch" id="vq" type="search" placeholder="Pretraži sve teme, francuski ili srpski (npr. cafe, pijaca)…" oninput="renderPretraga()" aria-label="Pretraga kroz sve teme">
+    <div class="nivoi" role="group" aria-label="Nivo">
+      <button class="nfil" type="button" data-nivo="" onclick="postaviNivo('')">Svi</button>
+      <button class="nfil" type="button" data-nivo="A1" onclick="postaviNivo('A1')">A1</button>
+      <button class="nfil" type="button" data-nivo="A2" onclick="postaviNivo('A2')">A2</button>
+      <button class="nfil" type="button" data-nivo="B1" onclick="postaviNivo('B1')">B1</button>
+      <button class="nfil" type="button" data-nivo="B2" onclick="postaviNivo('B2')">B2</button>
+    </div>
+    <button class="vbtn" type="button" onclick="otvoriVezbu()">🃏 Vežbaj</button>
+  </div>
+  <div class="vres" id="vrez" hidden></div>
   <div class="topic-grid" id="topic-grid"></div>
 </div>
 
@@ -788,13 +881,35 @@
   <div class="vmodal">
     <div class="vmodal-head">
       <h3 id="vmodal-title">Tema</h3>
-      <button class="vmodal-close" onclick="closeVM()">✕</button>
+      <div class="vmodal-btns">
+        <button class="vbtn" type="button" onclick="otvoriVezbu(otvorenaTema)">🃏 Vežbaj ovu temu</button>
+        <button class="vmodal-close" onclick="closeVM()">✕</button>
+      </div>
     </div>
     <input class="vsearch" type="text" placeholder="Pretraži reči u ovoj temi…" oninput="filterV(this.value)">
     <table class="word-table">
       <thead><tr><th>Français</th><th>Srpski</th><th>Primer rečenice</th></tr></thead>
       <tbody id="vtbody"></tbody>
     </table>
+  </div>
+</div>
+
+<div class="vmodal-overlay" id="vezba" onclick="zatvoriVezbuO(event)">
+  <div class="vmodal" style="max-width:620px">
+    <div class="vmodal-head">
+      <h3>🃏 Vežbanje reči</h3>
+      <button class="vmodal-close" onclick="zatvoriVezbu()" aria-label="Zatvori">✕</button>
+    </div>
+    <div class="vz-body">
+      <div class="vz-ctrl">
+        <select id="vz-tema" onchange="novaRunda()" aria-label="Tema"></select>
+        <select id="vz-nivo" onchange="postaviNivo(this.value); novaRunda()" aria-label="Nivo">
+          <option value="">Svi nivoi</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option>
+        </select>
+        <span class="tc-sub">do 20 nasumičnih kartica</span>
+      </div>
+      <div id="vz-sadrzaj"></div>
+    </div>
   </div>
 </div>
 
@@ -806,6 +921,7 @@
 
 <script src="data/podaci.js"></script>
 <script src="data/knjige/katalog.js"></script>
+<script src="js/recnik.js"></script>
 <script src="js/portal.js"></script>
 </body>
 </html>

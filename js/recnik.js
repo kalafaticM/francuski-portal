@@ -1,4 +1,5 @@
-// Rečnik portala: osnovne reči iz data/*.json i pretraga po obliku reči.
+// Rečnik portala: osnovne reči iz data/*.json, pretraga po obliku reči (čitač)
+// i pretraga kroz sve teme (tab Vokabular).
 // Radi u pretraživaču (window.Recnik) i u Node-u (require), zbog alatki i testova.
 (function (root) {
   const CLANOVI = /^(le|la|les|un|une|des|du|de la|de l'|l'|d'|se|s')\s*/i;
@@ -51,7 +52,50 @@
     return { nadji, kljucevi: [...poKljucu.keys()].sort() };
   }
 
-  const api = { norm, kljucevi, napraviIndeks };
+  // ── PRETRAGA KROZ SVE TEME (tab Vokabular) ──────────────
+  // Za pretragu se akcenti i kvačice zanemaruju: „cafe“ = „café“, „cesto“ = „često“.
+  function normPretraga(s) {
+    return String(s ?? '').toLowerCase()
+      .replace(/[’`]/g, "'").replace(/đ/g, 'd').replace(/œ/g, 'oe').replace(/æ/g, 'ae')
+      .normalize('NFD').replace(/\p{M}/gu, '')
+      .replace(/\s+/g, ' ').trim();
+  }
+  const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+  // Vraća [{ stavka, tema, rang }] za upit; nivo ('A1'…'B2' ili prazno = svi).
+  // Svaka reč upita mora da se pojavi u fr, sr, napomeni ili primeru.
+  // Rang: 0 tačan pogodak (cela reč ili izraz, fr ili sr), 1 upit kao početak reči u fr/sr,
+  //       2 sve reči upita u fr/sr, 3 pogodak samo u napomeni ili primeru.
+  function pretrazi(teme, upit, nivo) {
+    const q = normPretraga(upit);
+    if (!q) return [];
+    const tokeni = q.split(' ');
+    const naPocetku = new RegExp("(^|[\\s'(/,-])" + escRe(q));
+    const out = [], vidjeno = new Set();
+    for (const t of teme) {
+      for (const s of t.stavke) {
+        if (s.tip === 'dijalog' || (nivo && s.nivo !== nivo)) continue;
+        const fr = normPretraga(s.fr), sr = normPretraga(s.sr);
+        const glavno = fr + ' | ' + sr;
+        const sve = glavno + ' | ' + normPretraga(s.napomena) + ' | ' +
+          normPretraga(s.primer && s.primer.fr) + ' | ' + normPretraga(s.primer && s.primer.sr);
+        if (!tokeni.every(x => sve.includes(x))) continue;
+        const kljuc = t.id + '|' + fr + '|' + sr; // ista stavka u situaciji i u rečniku teme
+        if (vidjeno.has(kljuc)) continue;
+        vidjeno.add(kljuc);
+        const delovi = [...fr.split(/\s*\/\s*/), ...kljucevi(s.fr).map(normPretraga), ...sr.split(/\s*[,;/]\s*/)]
+          .map(x => x.replace(/\([^)]*\)/g, ' ').replace(/[.,;:!?…]+$/, '').replace(/\s+/g, ' ').trim())
+          .flatMap(x => [x, x.replace(CLANOVI, '')]); // „la carte bancaire“ = „carte bancaire“
+        const rang = delovi.includes(q) ? 0
+          : naPocetku.test(glavno) ? 1
+          : tokeni.every(x => glavno.includes(x)) ? 2 : 3;
+        out.push({ stavka: s, tema: t, rang, red: out.length });
+      }
+    }
+    return out.sort((a, b) => a.rang - b.rang || a.red - b.red);
+  }
+
+  const api = { norm, kljucevi, napraviIndeks, normPretraga, pretrazi };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.Recnik = api;
 })(this);

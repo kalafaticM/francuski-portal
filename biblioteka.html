@@ -331,7 +331,7 @@ async function otvoriPoglavlje(k, br) {
   });
   $('c-izvor').innerHTML = izvorHtml(k);
   $('tekst').replaceChildren();
-  $('tekst').classList.toggle('stih', !!k.stih);
+  $('tekst').classList.toggle('stih', !!k.stih && !(k.proza || []).includes(k.naslovi[br - 1]));
   setStatus('Učitavam poglavlje…');
 
   let p;

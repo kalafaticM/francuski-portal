@@ -114,6 +114,9 @@
     "nivo": "B2",
     "nivoObrazlozenje": "Stih, obrnut red reči i izrazi iz 17. veka; udeo lakih reči to ne pokazuje.",
     "stih": true,
+    "proza": [
+      "Préface"
+    ],
     "pg": 17941,
     "napomena": "Basne u stihu, jezik 17. veka; predgovor je u prozi i težak.",
     "izvor": "https://www.gutenberg.org/ebooks/17941",
