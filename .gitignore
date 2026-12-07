@@ -1,3 +1,5 @@
 # Lokalna kopija baze Lexique (~25 MB), preuzima je tools/oblici.js
 tools/.lexique/
+# Izvorni tekstovi sa Project Gutenberga, preuzima ih tools/knjige.js
+tools/.knjige/
 node_modules/

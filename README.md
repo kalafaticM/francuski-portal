@@ -8,12 +8,15 @@ Portal za učenje francuskog za odrasle polaznike koji govore srpski. Sadrži di
 |---|---|
 | `index.html` | Portal: izgled (CSS) i okvir stranice |
 | `citac.html` | Čitač francuskog: otvara PDF ili TXT i prevodi reč na koju klikneš |
+| `biblioteka.html` | Biblioteka: knjige u javnom vlasništvu, po poglavljima, sa prevodom na klik |
+| `data/knjige/` | `katalog.json` (spisak knjiga), `katalog.js` (generisan) i poglavlja `<id>/NN.js` (generisana) |
+| `js/klik-prevod.js`, `css/klik-prevod.css` | Prevod na klik (rečnik, pa Google), zajednički za čitač i biblioteku |
 | `data/*.json` | Sav sadržaj: jedna datoteka po temi, plus `teme.json` (redosled), `gramatika.json` i `kviz.json` |
 | `data/oblici.json` | Oblici reči (množina, rod, glagolski oblici), izvedeni iz Lexique-a; generisan |
 | `data/podaci.js` | Sav sadržaj spojen u jedan fajl koji stranice učitavaju; generisan |
 | `js/portal.js` | Prikaz situacija, Vokabulara, Gramatike i Kviza iz podataka |
 | `js/recnik.js` | Pretraga rečnika po obliku reči (koriste je čitač i alatke) |
-| `tools/` | Alatke za Node: `build.js`, `provera.js`, `oblici.js` |
+| `tools/` | Alatke za Node: `build.js`, `provera.js`, `oblici.js`, `knjige.js` |
 
 Sve mora ostati u istoj strukturi foldera, jer se datoteke povezuju relativnim putanjama.
 
@@ -35,6 +38,7 @@ U navigaciji na vrhu bira se jedan od tabova:
 - **Gramatika:** 12 tema B1–B2 sa tabelama, pravilima i primerima.
 - **Kviz:** 4 kategorije (Vokabular, Gramatika, Fraze, Mešovito). Svaka runda ima 20 nasumičnih pitanja iz seta od 40.
 - **Čitanje:** kartica za Čitač francuskog i linkovi ka besplatnim tekstovima za početnike.
+- **Biblioteka:** kartice knjiga; klik otvara knjigu u `biblioteka.html`, a „Nastavi čitanje“ otvara poglavlje na kome si stao.
 
 ## Čitač francuskog (`citac.html`)
 
@@ -68,6 +72,40 @@ Preuzmi PDF ili TXT na svoj uređaj, pa ga otvori u čitaču.
 - **Kvalitet automatskog prevoda:** reč se prevodi bez okolnog teksta, pa rod i oblik ponekad nisu tačni („fatiguée“ daje „umoran“). Za pravi smisao koristi prevod cele rečenice.
 - **Zapamćeni prevodi:** automatski prevodi čuvaju se u pretraživaču (localStorage), pa se drugi put ne traže ponovo. Brisanjem podataka sajta u pretraživaču brišu se i oni.
 - **PDF:** prikazuje se samo tekst, bez slika i prvobitnog izgleda stranice. Skenirani PDF (stranice kao slike) nema tekst koji se može pročitati, i čitač to javlja porukom.
+
+## Biblioteka (`biblioteka.html`)
+
+Kratke francuske knjige u javnom vlasništvu, preuzete sa Project Gutenberga:
+
+| Knjiga | Autor | Nivo (procena) | Poglavlja | Veličina |
+|---|---|---|---|---|
+| Les malheurs de Sophie | Comtesse de Ségur | A2–B1 | 23 | 200 KB |
+| Contes choisis de la famille | Braća Grimm (prevod iz 19. veka) | B1 | 20 | 60 KB |
+| Riquet à la Houppe | Charles Perrault | B1 | 3 | 12 KB |
+| Fables, Livre I | Jean de La Fontaine | B2 (stih) | 24 | 43 KB |
+
+1. Izaberi knjigu, pa poglavlje u sadržaju (ili **Nastavi čitanje**).
+2. Klik na reč otvara isti prozorčić sa prevodom kao u čitaču.
+3. **A− / A+** menjaju veličinu slova, a **☀ / ☾** prebacuju oblast za čitanje na svetlu ili tamnu pozadinu.
+4. **← Prethodno** i **Sledeće poglavlje →** su iznad i ispod teksta.
+
+Pretraživač pamti (localStorage, ključ `biblioteka-stanje`) poglavlje i pasus na kome si stao u svakoj knjizi, kao i veličinu slova i temu. Pamćenje važi samo za taj pretraživač na tom uređaju.
+
+Poglavlje se učitava tek kad ga otvoriš, kao poseban `<script>`, pa biblioteka radi i kad se `index.html` otvori dvoklikom. Ispod svake knjige stoje izvor i licenca.
+
+**Nova knjiga:**
+
+1. Dodaj je u `data/knjige/katalog.json` (`id`, `naslov`, `autor`, `autorZivot`, `godina`, `nivo`, `nivoObrazlozenje`, `stih`, `pg` = broj eBook-a na gutenberg.org, `napomena`). Samo tekstovi u javnom vlasništvu: autor (i prevodilac) umro pre više od 70 godina.
+2. U `tools/knjige.js` dodaj pravilo podele u `PODELA` (kako se prepoznaju naslovi poglavlja te knjige).
+3. Pokreni:
+
+```
+node tools/knjige.js    # preuzme tekst u tools/.knjige/, očisti ga, podeli na poglavlja, dopuni katalog.json
+node tools/build.js     # napravi data/knjige/katalog.js
+node tools/provera.js   # proveri katalog i sva poglavlja
+```
+
+`knjige.js` uklanja zaglavlje i licencu Project Gutenberga i proverava da se pri podeli nije izgubila nijedna reč. Polje `lakoUdeo` je udeo reči čija je osnovna reč česta (prema Lexique-u). To je samo pomoć pri proceni: `nivo` se upisuje ručno, jer broj ne vidi stih ni stari jezik.
 
 ## Česti problemi
 
@@ -110,3 +148,4 @@ Tekst na portalu pisan je latinicom, na ekavici.
 ## Izvori i licence
 
 - **Lexique 3.83**, [www.lexique.org](http://www.lexique.org/) (B. New, C. Pallier i saradnici), licenca [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Iz nje su izvedeni oblici reči u `data/oblici.json`, koji se zato dele pod istom licencom (CC BY-SA 4.0). Lexique je korišćen i za procenu nivoa (A1–B2) postojećih stavki, prema učestalosti reči.
+- **Knjige u Biblioteci:** tekstovi u javnom vlasništvu sa [Project Gutenberga](https://www.gutenberg.org/) (eBook #15058, #12250, #17098, #17941). Uklonjeni su zaglavlje i licenca PG, kako PG dozvoljava za tekstove u javnom vlasništvu, pa ova kopija nije zvanično izdanje Project Gutenberga. Kod prevoda bajki braće Grimm (#12250) ime prevodioca nije navedeno u izdanju; izdanje je iz 19. veka.

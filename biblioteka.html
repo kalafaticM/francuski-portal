@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biblioteka — Le Français Quotidien</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/klik-prevod.css">
+<style>
+  :root {
+    --navy: #0d1b2a;
+    --midnight: #162032;
+    --cream: #f5eedc;
+    --gold: #c9a84c;
+    --gold-light: #e8c96a;
+    --accent: #d4654a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Lora', Georgia, serif;
+    background: var(--navy);
+    color: var(--cream);
+    min-height: 100vh;
+  }
+  header {
+    background: linear-gradient(135deg, var(--midnight) 0%, #1a2c44 100%);
+    border-bottom: 2px solid var(--gold);
+    padding: 1.2rem 1.5rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+  header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.3rem, 4vw, 1.8rem);
+    color: var(--gold-light);
+  }
+  header h1 a { color: inherit; text-decoration: none; }
+  .back {
+    color: var(--gold-light); text-decoration: none;
+    font-family: 'DM Mono', monospace; font-size: 0.85rem;
+  }
+  .back:hover { text-decoration: underline; }
+  main { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+  .card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem; color: var(--gold);
+    text-transform: uppercase; letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+  }
+  .hint { font-size: 0.85rem; color: rgba(245,238,220,0.6); line-height: 1.6; margin-top: 0.75rem; }
+  .row { display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: center; }
+  .btn {
+    display: inline-block;
+    padding: 0.55rem 1.2rem;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.4);
+    border-radius: 8px;
+    color: var(--gold-light);
+    font-family: 'Lora', serif; font-size: 0.88rem;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .btn:hover { background: rgba(201,168,76,0.25); }
+  [hidden] { display: none !important; }
+  #status { font-size: 0.9rem; color: var(--gold-light); margin: 0.5rem 0 1rem; min-height: 1.2em; }
+  #status.err { color: #e87a6a; }
+
+  /* ── LISTA KNJIGA ── */
+  .knjige { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
+  .knjiga {
+    display: block; text-decoration: none; color: inherit;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(201,168,76,0.25);
+    border-radius: 12px; padding: 1.2rem;
+    transition: background 0.2s, border-color 0.2s;
+  }
+  .knjiga:hover { background: rgba(201,168,76,0.1); border-color: var(--gold); }
+  .knjiga h3 { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--gold-light); margin-bottom: 0.3rem; }
+  .meta { font-family: 'DM Mono', monospace; font-size: 0.75rem; color: rgba(245,238,220,0.55); line-height: 1.6; }
+  .nivo {
+    display: inline-block; font-family: 'DM Mono', monospace; font-size: 0.72rem;
+    padding: 0.1rem 0.5rem; border-radius: 4px;
+    color: var(--gold-light); border: 1px solid rgba(201,168,76,0.4); background: rgba(201,168,76,0.1);
+  }
+  .nastavi { margin-top: 0.6rem; font-size: 0.8rem; color: #6db88a; }
+
+  /* ── KNJIGA: SADRŽAJ ── */
+  .opis { font-size: 0.92rem; line-height: 1.7; color: rgba(245,238,220,0.8); margin: 0.6rem 0 1rem; }
+  ol.sadrzaj { list-style: none; counter-reset: pogl; }
+  ol.sadrzaj li { counter-increment: pogl; border-bottom: 1px solid rgba(255,255,255,0.06); }
+  ol.sadrzaj a {
+    display: flex; gap: 0.8rem; padding: 0.55rem 0.3rem;
+    color: var(--cream); text-decoration: none; font-size: 0.95rem;
+  }
+  ol.sadrzaj a::before { content: counter(pogl); min-width: 2em; text-align: right; font-family: 'DM Mono', monospace; font-size: 0.8rem; color: rgba(245,238,220,0.4); padding-top: 0.15rem; }
+  ol.sadrzaj a:hover { color: var(--gold-light); }
+  ol.sadrzaj li.tu a { color: var(--gold-light); }
+  ol.sadrzaj li.tu a::after { content: '← ovde si stao'; margin-left: auto; font-family: 'DM Mono', monospace; font-size: 0.72rem; color: #6db88a; padding-top: 0.2rem; }
+
+  /* ── ČITANJE ── */
+  .alati { justify-content: space-between; margin-bottom: 1rem; }
+  .size { font-family: 'DM Mono', monospace; font-size: 0.8rem; color: rgba(245,238,220,0.6); min-width: 3em; text-align: center; }
+  .stranica { padding: 1.8rem clamp(1rem, 4vw, 2.5rem); transition: background 0.2s, color 0.2s; }
+  .stranica .knaslov { font-family: 'DM Mono', monospace; font-size: 0.75rem; color: rgba(245,238,220,0.5); margin-bottom: 0.3rem; }
+  .stranica h2 { text-transform: none; letter-spacing: 0; font-size: 1.35rem; color: var(--gold-light); }
+  .pnav { display: flex; justify-content: space-between; gap: 0.6rem; margin: 0.5rem 0 1.2rem; }
+  .pnav.dole { margin: 1.5rem 0 0; }
+  .pnav a { visibility: visible; }
+  .pnav a.nema { visibility: hidden; }
+  #tekst { font-size: 1.15rem; line-height: 1.9; color: var(--cream); }
+  #tekst p { margin-bottom: 0.9em; }
+  #tekst.stih p { white-space: pre-line; margin-bottom: 1.2em; }
+
+  /* svetla tema oblasti za čitanje (☀) */
+  body.svetla .stranica { background: #f7f1e3; border-color: #e3d6b6; }
+  body.svetla .stranica #tekst { color: #2b2620; }
+  body.svetla .stranica h2 { color: #7a5c14; }
+  body.svetla .stranica .knaslov { color: rgba(43,38,32,0.6); }
+  body.svetla .stranica .btn { color: #7a5c14; border-color: rgba(122,92,20,0.45); background: rgba(201,168,76,0.18); }
+  body.svetla .stranica .w:hover { background: rgba(201,168,76,0.3); }
+  body.svetla .stranica .w.sel { background: rgba(201,168,76,0.6); color: #1a1a1a; }
+  body.svetla .stranica .s.sel { background: rgba(74,127,181,0.18); }
+
+  .izvor { font-size: 0.78rem; color: rgba(245,238,220,0.55); line-height: 1.65; }
+  .izvor a { color: rgba(245,238,220,0.75); }
+  .izvor p + p { margin-top: 0.4rem; }
+
+  footer {
+    max-width: 900px; margin: 0 auto; padding: 0 1.5rem 2rem;
+    font-size: 0.75rem; color: rgba(245,238,220,0.4); line-height: 1.6;
+  }
+  footer a { color: rgba(245,238,220,0.6); }
+</style>
+</head>
+<body>
+
+<header>
+  <h1><a href="#">📕 Biblioteka</a></h1>
+  <a class="back" href="index.html#biblioteka">← Nazad na portal</a>
+</header>
+
+<main>
+  <div id="status" role="status"></div>
+
+  <!-- lista knjiga -->
+  <section id="v-lista" hidden>
+    <div class="card">
+      <h2>Knjige</h2>
+      <div class="knjige" id="knjige"></div>
+      <p class="hint">Sve knjige su u javnom vlasništvu i čitaju se poglavlje po poglavlje. Klikni na bilo koju reč za prevod. Prvo se traži u rečniku portala, a ako je tamo nema, koristi se automatski prevod sa oznakom „proveri“. Mesto na kome si stao pamti se na ovom uređaju.</p>
+    </div>
+  </section>
+
+  <!-- jedna knjiga: opis i sadržaj -->
+  <section id="v-knjiga" hidden>
+    <p style="margin-bottom:1rem"><a class="back" href="#">← Sve knjige</a></p>
+    <div class="card">
+      <h2 id="k-naslov"></h2>
+      <div class="meta" id="k-meta"></div>
+      <p class="opis" id="k-opis"></p>
+      <div class="row" id="k-dugmad" style="margin-bottom:1.2rem"></div>
+      <ol class="sadrzaj" id="k-sadrzaj"></ol>
+    </div>
+    <div class="card izvor" id="k-izvor"></div>
+  </section>
+
+  <!-- čitanje poglavlja -->
+  <section id="v-citanje" hidden>
+    <div class="row alati">
+      <a class="back" id="c-nazad" href="#">← Sadržaj</a>
+      <div class="row">
+        <button class="btn" type="button" id="smaller" title="Manja slova">A−</button>
+        <span class="size" id="sizeLbl">100%</span>
+        <button class="btn" type="button" id="bigger" title="Veća slova">A+</button>
+        <button class="btn" type="button" id="tema" title="Svetla tema">☀</button>
+      </div>
+    </div>
+    <div class="card stranica">
+      <div class="knaslov" id="c-knjiga"></div>
+      <h2 id="c-naslov"></h2>
+      <div class="pnav"><a class="btn pret" href="#">← Prethodno</a><a class="btn sled" href="#">Sledeće poglavlje →</a></div>
+      <div id="tekst" lang="fr"></div>
+      <div class="pnav dole"><a class="btn pret" href="#">← Prethodno</a><a class="btn sled" href="#">Sledeće poglavlje →</a></div>
+    </div>
+    <div class="card izvor" id="c-izvor"></div>
+  </section>
+</main>
+
+<footer>
+  Oblici reči u rečniku: <a href="http://www.lexique.org/" target="_blank" rel="noopener">Lexique 3.83</a> (B. New, C. Pallier i saradnici), licenca <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Iz nje su izvedeni oblici reči u data/oblici.json, koji se dele pod istom licencom.
+</footer>
+
+<script src="data/podaci.js"></script>
+<script src="js/recnik.js"></script>
+<script src="js/klik-prevod.js"></script>
+<script src="data/knjige/katalog.js"></script>
+<script>
+// Biblioteka: lista knjiga (#), sadržaj knjige (#id) i čitanje poglavlja (#id/3).
+// Poglavlja su u data/knjige/<id>/NN.js i učitavaju se tek kad se otvore (<script>, radi i dvoklikom).
+const $ = id => document.getElementById(id);
+const KATALOG = window.KATALOG || [];
+const KLJUC = 'biblioteka-stanje';
+
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function setStatus(msg, err) {
+  $('status').textContent = msg || '';
+  $('status').className = err ? 'err' : '';
+}
+
+// ── STANJE (localStorage) ───────────────────────────────
+// { knjige: { id: { p: poglavlje, pasus: prvi vidljivi pasus, vreme } }, velicina: 70–200, tema: 'tamna'|'svetla' }
+function ucitajStanje() {
+  try {
+    const s = JSON.parse(localStorage.getItem(KLJUC));
+    if (s && typeof s === 'object') {
+      return {
+        knjige: (s.knjige && typeof s.knjige === 'object') ? s.knjige : {},
+        velicina: Number.isFinite(s.velicina) ? Math.min(200, Math.max(70, s.velicina)) : 100,
+        tema: s.tema === 'svetla' ? 'svetla' : 'tamna',
+      };
+    }
+  } catch (e) { /* oštećeno ili blokirano */ }
+  return { knjige: {}, velicina: 100, tema: 'tamna' };
+}
+const stanje = ucitajStanje();
+function sacuvaj() {
+  try { localStorage.setItem(KLJUC, JSON.stringify(stanje)); } catch (e) { /* pun ili blokiran */ }
+}
+function pozicija(k) {
+  const s = stanje.knjige[k.id];
+  return (s && Number.isInteger(s.p) && s.p >= 1 && s.p <= k.poglavlja) ? s : null;
+}
+
+// ── UČITAVANJE POGLAVLJA ────────────────────────────────
+const ucitano = new Map();   // 'id/br' -> poglavlje
+const cekanje = new Map();   // 'id/br' -> { resolve, reject, promise }
+window.__poglavlje = p => {
+  const kljuc = p.knjiga + '/' + p.br;
+  ucitano.set(kljuc, p);
+  const c = cekanje.get(kljuc);
+  if (c) { cekanje.delete(kljuc); c.resolve(p); }
+};
+function ucitajPoglavlje(id, br) {
+  const kljuc = id + '/' + br;
+  if (ucitano.has(kljuc)) return Promise.resolve(ucitano.get(kljuc));
+  if (cekanje.has(kljuc)) return cekanje.get(kljuc).promise;
+  let resolve, reject;
+  const promise = new Promise((a, b) => { resolve = a; reject = b; });
+  cekanje.set(kljuc, { resolve, reject, promise });
+  const s = document.createElement('script');
+  s.src = `data/knjige/${encodeURIComponent(id)}/${String(br).padStart(2, '0')}.js`;
+  s.dataset.poglavlje = kljuc;
+  s.onerror = () => { cekanje.delete(kljuc); s.remove(); reject(new Error('fajl nije učitan')); };
+  s.onload = () => { if (cekanje.has(kljuc)) { cekanje.delete(kljuc); reject(new Error('fajl ne sadrži poglavlje')); } };
+  document.head.appendChild(s);
+  return promise;
+}
+
+// ── PRIKAZI ─────────────────────────────────────────────
+let aktivno = null; // { k, br, spremno }
+
+function pogled(ime) {
+  for (const v of ['lista', 'knjiga', 'citanje']) $('v-' + v).hidden = v !== ime;
+  if (ime !== 'citanje') aktivno = null;
+}
+
+function izvorHtml(k) {
+  return `<p><strong>${esc(k.naslov)}</strong>, ${esc(k.autor)} (${esc(k.autorZivot)}). ` +
+    `Izvor: <a href="${esc(k.izvor)}" target="_blank" rel="noopener">Project Gutenberg, eBook #${esc(k.pg)}</a>.</p>` +
+    `<p>${esc(k.licenca)}</p>` +
+    (k.napomena ? `<p>Napomena: ${esc(k.napomena)}</p>` : '');
+}
+
+function prikaziListu() {
+  pogled('lista');
+  document.title = 'Biblioteka — Le Français Quotidien';
+  if (!KATALOG.length) {
+    setStatus('Katalog knjiga nije učitan (nedostaje data/knjige/katalog.js; pokreni „node tools/build.js“).', true);
+    return;
+  }
+  $('knjige').innerHTML = KATALOG.map(k => {
+    const s = pozicija(k);
+    return `<a class="knjiga" href="#${esc(k.id)}">` +
+      `<h3>${esc(k.naslov)}</h3>` +
+      `<div class="meta">${esc(k.autor)}<br>${esc(k.poglavlja)} pogl. · <span class="nivo">${esc(k.nivo)}</span></div>` +
+      (s ? `<div class="nastavi">▶ Nastavi: ${esc(k.naslovi[s.p - 1])}</div>` : '') + '</a>';
+  }).join('');
+}
+
+function prikaziKnjigu(k) {
+  pogled('knjiga');
+  document.title = k.naslov + ' — Biblioteka';
+  const s = pozicija(k);
+  $('k-naslov').textContent = k.naslov;
+  $('k-meta').innerHTML = `${esc(k.autor)} (${esc(k.autorZivot)})${k.godina ? ' · ' + esc(k.godina) : ''}<br>` +
+    `<span class="nivo">${esc(k.nivo)}</span> · ${esc(k.poglavlja)} poglavlja · ${esc(k.reci.toLocaleString('sr-RS'))} reči`;
+  $('k-opis').textContent = 'Procena nivoa: ' + k.nivoObrazlozenje;
+  $('k-dugmad').innerHTML = s
+    ? `<a class="btn" href="#${esc(k.id)}/${s.p}">▶ Nastavi čitanje: ${esc(k.naslovi[s.p - 1])}</a>`
+    : `<a class="btn" href="#${esc(k.id)}/1">▶ Počni čitanje</a>`;
+  $('k-sadrzaj').innerHTML = k.naslovi.map((n, i) =>
+    `<li${s && s.p === i + 1 ? ' class="tu"' : ''}><a href="#${esc(k.id)}/${i + 1}" lang="fr">${esc(n)}</a></li>`).join('');
+  $('k-izvor').innerHTML = izvorHtml(k);
+  vrh();
+}
+
+async function otvoriPoglavlje(k, br) {
+  pogled('citanje');
+  const ovo = { k, br, spremno: false };
+  aktivno = ovo;
+  document.title = k.naslovi[br - 1] + ' — ' + k.naslov;
+  $('c-nazad').href = '#' + k.id;
+  $('c-knjiga').textContent = `${k.naslov} · ${k.autor} · ${br}/${k.poglavlja}`;
+  $('c-naslov').textContent = k.naslovi[br - 1];
+  document.querySelectorAll('.pnav .pret').forEach(a => {
+    a.href = '#' + k.id + '/' + (br - 1);
+    a.classList.toggle('nema', br <= 1);
+  });
+  document.querySelectorAll('.pnav .sled').forEach(a => {
+    const kraj = br >= k.poglavlja;
+    a.href = kraj ? '#' + k.id : '#' + k.id + '/' + (br + 1);
+    a.textContent = kraj ? 'Kraj knjige — sadržaj →' : 'Sledeće poglavlje →';
+  });
+  $('c-izvor').innerHTML = izvorHtml(k);
+  $('tekst').replaceChildren();
+  $('tekst').classList.toggle('stih', !!k.stih);
+  setStatus('Učitavam poglavlje…');
+
+  let p;
+  try {
+    p = await ucitajPoglavlje(k.id, br);
+  } catch (e) {
+    if (aktivno === ovo) setStatus(`Poglavlje nije moglo da se učita (${e.message}). Proveri da li postoji data/knjige/${k.id}/.`, true);
+    return;
+  }
+  if (aktivno !== ovo) return; // u međuvremenu je otvoreno nešto drugo
+  setStatus('');
+  KlikPrevod.prikaziPasuse($('tekst'), p.pasusi);
+
+  // nastavak sa pasusa na kome je čitalac stao (samo ako je to isto poglavlje)
+  const s = pozicija(k);
+  const pasus = (s && s.p === br && Number.isInteger(s.pasus)) ? s.pasus : 0;
+  stanje.knjige[k.id] = { p: br, pasus, vreme: Date.now() };
+  sacuvaj();
+  const el = pasus > 0 && $('tekst').querySelector(`p[data-i="${pasus}"]`);
+  if (el && el.scrollIntoView) el.scrollIntoView({ block: 'start' });
+  else vrh();
+  ovo.spremno = true;
+}
+
+function vrh() {
+  try { window.scrollTo(0, 0); } catch (e) { /* nije podržano */ }
+}
+
+// ── PAMĆENJE PASUSA PRI SKROLOVANJU ─────────────────────
+function zapamtiPasus() {
+  if (!aktivno || !aktivno.spremno) return;
+  let i = 0;
+  for (const p of $('tekst').children) {
+    if (p.getBoundingClientRect().bottom > 40) { i = Number(p.dataset.i) || 0; break; }
+  }
+  stanje.knjige[aktivno.k.id] = { p: aktivno.br, pasus: i, vreme: Date.now() };
+  sacuvaj();
+}
+let tajmer = null;
+window.addEventListener('scroll', () => {
+  if (tajmer) return;
+  tajmer = setTimeout(() => { tajmer = null; zapamtiPasus(); }, 400);
+}, { passive: true });
+window.addEventListener('pagehide', zapamtiPasus);
+
+// ── VELIČINA SLOVA I TEMA ───────────────────────────────
+function primeniIzgled() {
+  $('tekst').style.fontSize = (1.15 * stanje.velicina / 100) + 'rem';
+  $('sizeLbl').textContent = stanje.velicina + '%';
+  const svetla = stanje.tema === 'svetla';
+  document.body.classList.toggle('svetla', svetla);
+  $('tema').textContent = svetla ? '☾' : '☀';
+  $('tema').title = svetla ? 'Tamna tema' : 'Svetla tema';
+  KlikPrevod.pozicioniraj();
+}
+function velicina(d) {
+  stanje.velicina = Math.min(200, Math.max(70, stanje.velicina + d));
+  sacuvaj();
+  primeniIzgled();
+}
+$('smaller').addEventListener('click', () => velicina(-10));
+$('bigger').addEventListener('click', () => velicina(10));
+$('tema').addEventListener('click', () => {
+  stanje.tema = stanje.tema === 'svetla' ? 'tamna' : 'svetla';
+  sacuvaj();
+  primeniIzgled();
+});
+
+// ── RUTA ────────────────────────────────────────────────
+function ruta() {
+  zapamtiPasus();
+  KlikPrevod.zatvori();
+  setStatus('');
+  let h = location.hash.slice(1);
+  try { h = decodeURIComponent(h); } catch (e) { /* neispravan hash */ }
+  const [id, n] = h.split('/');
+  const k = KATALOG.find(x => x.id === id);
+  if (!k) return prikaziListu();
+  const br = parseInt(n, 10);
+  if (br >= 1 && br <= k.poglavlja) return otvoriPoglavlje(k, br);
+  prikaziKnjigu(k);
+}
+window.addEventListener('hashchange', ruta);
+primeniIzgled();
+ruta();
+</script>
+</body>
+</html>

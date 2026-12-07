@@ -601,6 +601,9 @@
   /* ═══════════════ ČITANJE ═══════════════ */
   #citanje a { color: var(--gold-light); }
   #citanje a.topic-card { display: block; text-decoration: none; color: inherit; }
+  /* ═══════════════ BIBLIOTEKA ═══════════════ */
+  #biblioteka a.topic-card { display: block; text-decoration: none; color: inherit; }
+  #biblioteka .tc-nastavi { margin-top: 0.5rem; font-size: 0.78rem; color: #6db88a; }
 
   /* ═══════════════ PODNOŽJE ═══════════════ */
   .site-footer {
@@ -653,6 +656,7 @@
     <button class="nav-btn" onclick="showSec('gramatika',this)"><span class="nav-icon">📖</span> Gramatika</button>
     <button class="nav-btn" onclick="showSec('kviz',this)"><span class="nav-icon">🎯</span> Kviz</button>
     <button class="nav-btn" onclick="showSec('citanje',this)"><span class="nav-icon">📰</span> Čitanje</button>
+    <button class="nav-btn" id="nav-biblioteka" onclick="showSec('biblioteka',this)"><span class="nav-icon">📕</span> Biblioteka</button>
   </div>
 </nav>
 
@@ -757,6 +761,29 @@
   </div>
 </div>
 
+<!-- ═══════════════════════════════ BIBLIOTEKA ═══════════════════════════════ -->
+<div class="situation" id="biblioteka">
+  <div class="sit-header">
+    <div class="sit-icon">📕</div>
+    <div>
+      <h2>Biblioteka — Livres du domaine public</h2>
+      <p>Kratke francuske knjige u javnom vlasništvu, po poglavljima, sa prevodom reči na klik.</p>
+    </div>
+  </div>
+
+  <!-- kartice knjiga crta js/portal.js iz data/knjige/katalog.js -->
+  <div class="topic-grid" id="biblioteka-grid" style="margin-bottom:1.5rem"></div>
+
+  <div class="card-full">
+    <h3>💡 Napomena</h3>
+    <ul class="why-list">
+      <li>Nivo uz knjigu je <strong>procena</strong>: stare knjige koriste passé simple i reči kojih danas ima manje.</li>
+      <li>Mesto na kome si stao pamti se na ovom uređaju, pa „Nastavi čitanje“ otvara isto poglavlje.</li>
+      <li>Tekstovi su preuzeti sa Project Gutenberga; izvor i licenca stoje ispod svake knjige.</li>
+    </ul>
+  </div>
+</div>
+
 <div class="vmodal-overlay" id="vmodal" onclick="closeVMo(event)">
   <div class="vmodal">
     <div class="vmodal-head">
@@ -778,6 +805,7 @@
 </footer>
 
 <script src="data/podaci.js"></script>
+<script src="data/knjige/katalog.js"></script>
 <script src="js/portal.js"></script>
 </body>
 </html>

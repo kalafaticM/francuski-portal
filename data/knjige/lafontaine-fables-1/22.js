@@ -1,0 +1,2 @@
+// GENERISANO pomoću tools/knjige.js — ne menjati ručno. Tekst je u javnom vlasništvu.
+window.__poglavlje({"knjiga":"lafontaine-fables-1","br":22,"naslov":"Le coq et la perle","pasusi":["Un jour un coq détourna\nUne perle qu'il donna\nAu beau premier lapidaire.\n«Je la crois fine, dit-il;\nMais le moindre grain de mil\nSerait bien mieux mon affaire.»","Un ignorant hérita\nD'un manuscrit qu'il porta\nChez son voisin le libraire.\n«Je crois, dit-il qu'il est bon;\nMais le moindre ducaton\nSerait bien mieux mon affaire.»"]});

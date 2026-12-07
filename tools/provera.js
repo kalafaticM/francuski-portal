@@ -104,7 +104,59 @@ try {
   if (!sad.includes(ocekivano)) U('data/podaci.js nije ažuran: pokreni „node tools/build.js“');
 } catch (e) { U('data/podaci.js ne postoji: pokreni „node tools/build.js“'); }
 
+// ── BIBLIOTEKA: data/knjige/katalog.json i poglavlja ──
+const vm = require('vm');
+const KNJ = path.join(DATA, 'knjige');
+const NIVO_KNJIGE = /^(A1|A2|B1|B2)(–(A1|A2|B1|B2))?$/;
+const POLJA_KNJIGE = ['id', 'naslov', 'autor', 'autorZivot', 'nivo', 'nivoObrazlozenje', 'pg', 'napomena',
+  'izvor', 'licenca', 'poglavlja', 'naslovi', 'reci', 'velicinaKB'];
+let knjiga = 0, poglavlja = 0;
+if (fs.existsSync(path.join(KNJ, 'katalog.json'))) {
+  let katalog = [];
+  try { katalog = JSON.parse(fs.readFileSync(path.join(KNJ, 'katalog.json'), 'utf8')); }
+  catch (e) { G('knjige/katalog.json: ' + e.message); }
+  const ids = new Set();
+  for (const k of katalog) {
+    const gde = `knjige/katalog.json (${k.id || '?'})`;
+    knjiga++;
+    for (const p of POLJA_KNJIGE) if (k[p] === undefined || k[p] === null || k[p] === '') G(`${gde}: nedostaje „${p}“ (pokreni node tools/knjige.js)`);
+    if (ids.has(k.id)) G(`${gde}: id se ponavlja`);
+    ids.add(k.id);
+    if (k.nivo && !NIVO_KNJIGE.test(k.nivo)) G(`${gde}: nivo mora biti npr. A2 ili A2–B1`);
+    if (typeof k.stih !== 'boolean') G(`${gde}: „stih“ mora biti true/false`);
+    for (const tekst of [k.nivoObrazlozenje, k.napomena, k.licenca]) if (tekst && IJEKAVICA.test(tekst)) U(`${gde}: moguća ijekavica u „${tekst}“`);
+    if (!Number.isInteger(k.poglavlja)) continue;
+    if (!Array.isArray(k.naslovi) || k.naslovi.length !== k.poglavlja) G(`${gde}: broj naslova ≠ poglavlja`);
+
+    const dir = path.join(KNJ, k.id);
+    const fajlovi = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.js')).sort() : [];
+    const ocekivano = Array.from({ length: k.poglavlja }, (_, i) => String(i + 1).padStart(2, '0') + '.js');
+    if (JSON.stringify(fajlovi) !== JSON.stringify(ocekivano)) {
+      G(`${gde}: očekivano ${k.poglavlja} fajlova poglavlja (01.js…), nađeno ${fajlovi.length}`);
+      continue;
+    }
+    fajlovi.forEach((f, i) => {
+      poglavlja++;
+      const g = `knjige/${k.id}/${f}`;
+      let p = null;
+      try {
+        vm.runInNewContext(fs.readFileSync(path.join(dir, f), 'utf8'), { window: { __poglavlje: x => { p = x; } } }, { timeout: 1000 });
+      } catch (e) { G(`${g}: neispravan JS (${e.message})`); return; }
+      if (!p) { G(`${g}: ne poziva window.__poglavlje`); return; }
+      if (p.knjiga !== k.id || p.br !== i + 1) G(`${g}: knjiga/br ne odgovaraju (${p.knjiga}/${p.br})`);
+      if (p.naslov !== k.naslovi[i]) G(`${g}: naslov ne odgovara katalogu`);
+      if (!Array.isArray(p.pasusi) || !p.pasusi.length || p.pasusi.some(x => typeof x !== 'string' || !x.trim())) G(`${g}: „pasusi“ moraju biti neprazan niz teksta`);
+      if (/gutenberg/i.test(JSON.stringify(p))) G(`${g}: tekst pominje Project Gutenberg`);
+    });
+  }
+  try {
+    const sad = fs.readFileSync(path.join(KNJ, 'katalog.js'), 'utf8');
+    if (!sad.includes('window.KATALOG = ' + JSON.stringify(katalog) + ';')) U('data/knjige/katalog.js nije ažuran: pokreni „node tools/build.js“');
+  } catch (e) { U('data/knjige/katalog.js ne postoji: pokreni „node tools/build.js“'); }
+}
+
 console.log(`Stavki: ${ukupno}, označeno „proveri“: ${zaProveru}, iste reči u više tema: ${vise.length}`);
+console.log(`Knjiga: ${knjiga}, poglavlja: ${poglavlja}`);
 upozorenja.forEach(m => console.log('UPOZORENJE', m));
 greske.forEach(m => console.log('GREŠKA     ', m));
 console.log(greske.length ? `\n${greske.length} grešaka.` : '\nNema grešaka.');

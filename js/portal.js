@@ -175,3 +175,35 @@ function showRes(){
   document.getElementById('rnum').textContent=`${qScore}/${n}`;
 }
 restartQuiz();
+
+// ── BIBLIOTEKA ──────────────────────────────────────────
+// Kartice knjiga iz window.KATALOG (data/knjige/katalog.js); čitanje je u biblioteka.html.
+// „Nastavi čitanje“ čita poziciju koju biblioteka.html čuva u localStorage („biblioteka-stanje“).
+(function() {
+  const grid = document.getElementById('biblioteka-grid');
+  if (!grid) return;
+  const KATALOG = window.KATALOG || [];
+  if (!KATALOG.length) {
+    grid.innerHTML = '<p class="tc-sub">Katalog knjiga nije učitan (nedostaje data/knjige/katalog.js).</p>';
+    return;
+  }
+  let knjige = {};
+  try { knjige = (JSON.parse(localStorage.getItem('biblioteka-stanje')) || {}).knjige || {}; } catch (e) { /* nema */ }
+  KATALOG.forEach(k => {
+    const s = knjige[k.id];
+    const nastavi = s && Number.isInteger(s.p) && s.p >= 1 && s.p <= k.poglavlja;
+    const a = document.createElement('a');
+    a.className = 'topic-card';
+    a.href = `biblioteka.html#${encodeURIComponent(k.id)}${nastavi ? '/' + s.p : ''}`;
+    a.innerHTML = `<div class="tc-icon">📖</div><h3>${esc(k.naslov)}</h3>` +
+      `<div class="tc-sub">${esc(k.autor)} &nbsp;·&nbsp; ${esc(k.nivo)} &nbsp;·&nbsp; ${esc(k.poglavlja)} pogl.</div>` +
+      (nastavi ? `<div class="tc-nastavi">▶ Nastavi čitanje: ${esc(k.naslovi[s.p - 1])}</div>` : '');
+    grid.appendChild(a);
+  });
+})();
+
+// index.html#biblioteka (povratak iz biblioteka.html) otvara tab Biblioteka
+if (location.hash === '#biblioteka') {
+  const b = document.getElementById('nav-biblioteka');
+  if (b) show('biblioteka', b);
+}
