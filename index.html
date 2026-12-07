@@ -386,7 +386,7 @@
   .vmodal-overlay {
     display: none; position: fixed; inset: 0;
     background: rgba(13,27,42,0.88);
-    z-index: 500; backdrop-filter: blur(6px);
+    z-index: 500; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
     align-items: flex-start; justify-content: center;
     padding: 2rem 1rem;
     overflow-y: auto;
@@ -470,7 +470,7 @@
   .gpanels > div.active { display: block; animation: fadeIn 0.3s ease; }
   .gram-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(320px,1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(320px,100%),1fr));
     gap: 1.2rem;
   }
   .gram-card {
@@ -598,6 +598,10 @@
     font-size: 3.5rem; color: var(--gold-light);
   }
   .rmsg { color: rgba(245,238,220,0.65); margin: 0.5rem 0 1.5rem; font-size: 0.95rem; }
+  /* ═══════════════ ČITANJE ═══════════════ */
+  #citanje a { color: var(--gold-light); }
+  #citanje a.topic-card { display: block; text-decoration: none; color: inherit; }
+
   .rbtn {
     padding: 0.72rem 1.8rem;
     background: rgba(201,168,76,0.15);
@@ -641,6 +645,7 @@
     <button class="nav-btn" onclick="showSec('vokabular',this)"><span class="nav-icon">📚</span> Vokabular</button>
     <button class="nav-btn" onclick="showSec('gramatika',this)"><span class="nav-icon">📖</span> Gramatika</button>
     <button class="nav-btn" onclick="showSec('kviz',this)"><span class="nav-icon">🎯</span> Kviz</button>
+    <button class="nav-btn" onclick="showSec('citanje',this)"><span class="nav-icon">📰</span> Čitanje</button>
   </div>
 </nav>
 
@@ -660,7 +665,7 @@
     <h3>🎭 Kompletan dijalog</h3>
     <div class="dialogue">
       <div class="dl-line"><span class="dl-who">KON</span><div class="dl-content"><div class="dl-fr">Bonjour ! Qu'est-ce que je vous sers ?</div><div class="dl-sr">Dobar dan! Šta vam poslužujem?</div></div></div>
-      <div class="dl-line"><span class="dl-who b">VI</span><div class="dl-content"><div class="dl-fr">Bonjour ! Je voudrais un café crème, s'il vous plaît.</div><div class="dl-sr">Dobar dan! Hteo/htela bih kафé krem, molim vas.</div></div></div>
+      <div class="dl-line"><span class="dl-who b">VI</span><div class="dl-content"><div class="dl-fr">Bonjour ! Je voudrais un café crème, s'il vous plaît.</div><div class="dl-sr">Dobar dan! Hteo/htela bih kafé krem, molim vas.</div></div></div>
       <div class="dl-line"><span class="dl-who">KON</span><div class="dl-content"><div class="dl-fr">Très bien. Et avec ça ?</div><div class="dl-sr">Odlično. I uz to?</div></div></div>
       <div class="dl-line"><span class="dl-who b">VI</span><div class="dl-content"><div class="dl-fr">Un verre d'eau, s'il vous plaît. C'est combien ?</div><div class="dl-sr">Čašu vode, molim. Koliko košta?</div></div></div>
       <div class="dl-line"><span class="dl-who">KON</span><div class="dl-content"><div class="dl-fr">Deux euros cinquante. Vous payez comment ?</div><div class="dl-sr">Dva evra pedeset. Kako plaćate?</div></div></div>
@@ -685,7 +690,7 @@
     <div class="card">
       <h3>💡 Zašto se tako kaže</h3>
       <ul class="why-list">
-        <li><strong>„Je voudrais"</strong> (kondicionál) je mnogo uljudnije od <strong>„Je veux"</strong> (sadašnje) — kao razlika između „hteo bih" i „hoću".</li>
+        <li><strong>„Je voudrais"</strong> (kondicional) je mnogo uljudnije od <strong>„Je veux"</strong> (sadašnje) — kao razlika između „hteo bih" i „hoću".</li>
         <li><strong>„S'il vous plaît"</strong> — uvek dodaj! Francuzi cene formalnost čak i u kafiću.</li>
         <li><strong>„Un café"</strong> u Francuskoj podrazumeva espreso — ako hoćeš nešto drugo, precizno reci.</li>
         <li><strong>„Bonjour"</strong> pri ulasku je obavezno — ignorisati pozdrav smatra se nepristojnim.</li>
@@ -699,7 +704,7 @@
       <div class="error-item">
         <div class="error-wrong"><span class="tag-wrong">✗</span> Je veux un café.</div>
         <div class="error-right"><span class="tag-right">✓</span> Je voudrais un café.</div>
-        <div class="error-note">„Vouloir" u sadašnjem vremenu zvuči grubo — kondicionál je standard za narudžbine.</div>
+        <div class="error-note">„Vouloir" u sadašnjem vremenu zvuči grubo — kondicional je standard za narudžbine.</div>
       </div>
       <div class="error-item">
         <div class="error-wrong"><span class="tag-wrong">✗</span> Un café avec lait.</div>
@@ -1321,7 +1326,7 @@
     <div class="sit-icon">🎯</div>
     <div>
       <h2>Kviz — Testiraj znanje</h2>
-      <p>4 kategorije · 40 pitanja po setu · nasumičan redosled svaki put.</p>
+      <p>4 kategorije · 20 nasumičnih pitanja iz seta od 40 · nov izbor svaki put.</p>
     </div>
   </div>
   <div class="quiz-wrap">
@@ -1349,6 +1354,41 @@
         <button class="rbtn" onclick="restartQuiz()">Pokušaj ponovo</button>
       </div>
     </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ ČITANJE ═══════════════════════════════ -->
+<div class="situation" id="citanje">
+  <div class="sit-header">
+    <div class="sit-icon">📰</div>
+    <div>
+      <h2>Čitanje — Lire en français</h2>
+      <p>Kratki tekstovi za početnike i Čitač francuskog u kome ih možeš otvoriti i čitati.</p>
+    </div>
+  </div>
+
+  <div class="topic-grid" style="margin-bottom:1.5rem">
+    <a class="topic-card" href="citac.html">
+      <div class="tc-icon">📖</div>
+      <h3>Čitač francuskog</h3>
+      <div class="tc-sub">Otvori tekst ili PDF i čitaj</div>
+    </a>
+  </div>
+
+  <div class="card-full">
+    <h3>📚 Besplatni tekstovi za početnike</h3>
+    <table class="phrase-table">
+      <tr><td class="fr-cell"><a href="https://lingua.com/french/reading/" target="_blank" rel="noopener">Lingua.com — tekstovi A1 i A2</a></td><td class="sr-cell">Kratki tekstovi sa pitanjima, npr. <a href="https://lingua.com/pdf/francais-texte-jessica.pdf" target="_blank" rel="noopener">„Je m'appelle Jessica“ (PDF)</a></td></tr>
+      <tr><td class="fr-cell"><a href="https://infobooks.org/free-pdf-books/french-books/french-for-beginners/" target="_blank" rel="noopener">InfoBooks — francuski za početnike</a></td><td class="sr-cell">Besplatne knjige u PDF-u: priče, basne, kratki romani</td></tr>
+      <tr><td class="fr-cell"><a href="https://www.gutenberg.org/ebooks/48011" target="_blank" rel="noopener">Project Gutenberg — Le Premier Livre</a></td><td class="sr-cell">Udžbenik za početnike: 60 lekcija s pričom i gramatikom</td></tr>
+    </table>
+  </div>
+
+  <div class="card-full">
+    <h3>💡 Napomena</h3>
+    <ul class="why-list">
+      <li>PDF sa ovih sajtova preuzmi na svoj uređaj, pa ga otvori u <strong>Čitaču francuskog</strong>.</li>
+    </ul>
   </div>
 </div>
 
@@ -1785,7 +1825,7 @@ const TOPIC_ICONS = {kafic:'☕',kupovina:'🛍️',posao:'💼',zdravlje:'🏥'
     const d = document.createElement('div');
     d.className = 'topic-card';
     d.onclick = () => openVocab(id);
-    d.innerHTML = `<div class="tc-icon">${TOPIC_ICONS[id]||'📚'}</div><h3>${v.title.substring(2)}</h3><div class="tc-sub">${v.sub} &nbsp;·&nbsp; 30 reči</div>`;
+    d.innerHTML = `<div class="tc-icon">${TOPIC_ICONS[id]||'📚'}</div><h3>${v.title.replace(/^\S+\s+/, '')}</h3><div class="tc-sub">${v.sub} &nbsp;·&nbsp; 30 reči</div>`;
     grid.appendChild(d);
   });
 })();
@@ -1830,7 +1870,7 @@ const GRAM = [
      ex:[["Il lisait quand le téléphone a sonné.","Čitao je kada je telefon zazvonio."],["Quand j'étais enfant, je jouais au foot chaque jour.","Kada sam bio dete, igrao sam fudbal svaki dan."]]},
     {h:'Plus-que-parfait',s:'Prošlost PRE prošlosti',
      body:`<table class="gram-table"><tr><td>j'avais parlé</td><td>bio sam govorio (ranije)</td></tr><tr><td>il était parti</td><td>bio je otišao (ranije)</td></tr><tr><td>nous avions fini</td><td>bili smo završili (ranije)</td></tr></table>`,
-     ex:[["Quand je suis arrivé, il était déjà parti.","Kada sam stigao, već je bio otišao."],["Elle avait oublié qu'il y avait une réunion.","Zaboravila je da je bio zakazao sastanak."]]},
+     ex:[["Quand je suis arrivé, il était déjà parti.","Kada sam stigao, već je bio otišao."],["Elle avait oublié qu'il y avait une réunion.","Zaboravila je da je bio sastanak."]]},
     {h:'Futur simple vs Futur proche vs Passé récent',s:'Daleka · bliska · upravo završena',
      body:`<table class="gram-table"><tr><td><em>Futur simple</em></td><td>daleka budućnost — infinitif + -ai/-as/-a/-ons/-ez/-ont</td></tr><tr><td><em>Futur proche</em></td><td>bliska, planirana — aller (présent) + infinitif</td></tr><tr><td><em>Passé récent</em></td><td>upravo završena — venir de + infinitif</td></tr></table>`,
      ex:[["Demain, il parlera au directeur.","Sutra će razgovarati sa direktorom."],["Je vais manger. / Je viens de manger.","Sada ću da jedem. / Upravo sam pojeo."]]}
@@ -1879,7 +1919,7 @@ const GRAM = [
      ex:[["J'habite en France mais je vais à Lyon.","Živim u Francuskoj ali idem u Lion."],["J'ai mal au dos. / Il vient de Paris.","Boli me leđa. / Dolazi iz Pariza."]]},
     {h:'Gérondif — tvorba i upotreba',s:'en + participe présent',
      body:`<table class="gram-table"><tr><td>Istovremenost</td><td>Il chante <em>en travaillant</em>.</td></tr><tr><td>Uslov</td><td><em>En travaillant</em> plus, tu réussiras.</td></tr><tr><td>Način</td><td>Elle répond <em>en souriant</em>.</td></tr></table><div class="gram-note">Tvorba: en + osnova iz 1. l. mn. + -ant<br>Nepravilan: être→étant · avoir→ayant · savoir→sachant</div>`,
-     ex:[["Il a appris le français en regardant des films.","Naučio je gledajući filmove."],["Après avoir mangé, il s'est reposé.","Nakon što je pojeo, odmorio se."]]}
+     ex:[["Il a appris le français en regardant des films.","Naučio je gledajući filmove."],["Elle est tombée en courant.","Pala je dok je trčala."]]}
   ]},
   {id:'depuis',tab:'Depuis / Pendant',cards:[
     {h:'Depuis vs Pendant vs Pour vs Il y a',s:'Četiri načina za izražavanje vremena',
