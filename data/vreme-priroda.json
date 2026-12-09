@@ -393,6 +393,400 @@
       "izvor": [
         "portal"
       ]
+    },
+    {
+      "fr": "Quel temps fait-il ?",
+      "sr": "kakvo je vreme?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il fait beau.",
+      "sr": "lepo je vreme.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Za vreme se koristi „il fait“, ne „il est“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il fait mauvais.",
+      "sr": "ružno je vreme.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il fait chaud.",
+      "sr": "vruće je.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "„J'ai chaud“ = vruće mi je.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il fait froid.",
+      "sr": "hladno je.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "„J'ai froid“ = hladno mi je.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il fait vingt degrés.",
+      "sr": "dvadeset stepeni je.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il pleut.",
+      "sr": "pada kiša.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Glagol „pleuvoir“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il neige.",
+      "sr": "pada sneg.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a du vent.",
+      "sr": "duva vetar.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a du soleil.",
+      "sr": "sunčano je.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a des nuages.",
+      "sr": "oblačno je.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il va pleuvoir demain.",
+      "sr": "sutra će padati kiša.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Prends un parapluie.",
+      "sr": "uzmi kišobran.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la météo",
+      "sr": "vremenska prognoza",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Ženskog je roda; skraćeno od „météorologie“.",
+      "primer": {
+        "fr": "La météo annonce de la pluie.",
+        "sr": "Prognoza najavljuje kišu."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la température",
+      "sr": "temperatura",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le degré",
+      "sr": "stepen",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la pluie",
+      "sr": "kiša",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le soleil",
+      "sr": "sunce",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le vent",
+      "sr": "vetar",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la neige",
+      "sr": "sneg",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le nuage",
+      "sr": "oblak",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'orage",
+      "sr": "oluja sa grmljavinom",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "Muškog je roda.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le brouillard",
+      "sr": "magla",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le ciel",
+      "sr": "nebo",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le parapluie",
+      "sr": "kišobran",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "nuageux",
+      "sr": "oblačan",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Ženski: „nuageuse“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "ensoleillé",
+      "sr": "sunčan",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "humide",
+      "sr": "vlažan",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "sec",
+      "sr": "suv",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Ženski: „sèche“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la mer",
+      "sr": "more",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la montagne",
+      "sr": "planina",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la forêt",
+      "sr": "šuma",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la plage",
+      "sr": "plaža",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la rivière",
+      "sr": "reka (manja)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Velika reka koja se uliva u more je „le fleuve“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le lac",
+      "sr": "jezero",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'arbre",
+      "sr": "drvo",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Muškog je roda.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la fleur",
+      "sr": "cvet",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'animal",
+      "sr": "životinja",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Množina: „les animaux“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'oiseau",
+      "sr": "ptica",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Množina: „les oiseaux“.",
+      "izvor": [
+        "autor"
+      ]
     }
   ]
 }

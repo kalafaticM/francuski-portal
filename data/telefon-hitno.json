@@ -276,6 +276,468 @@
       "izvor": [
         "portal"
       ]
+    },
+    {
+      "fr": "Allô ?",
+      "sr": "halo?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Kaže se samo pri javljanju na telefon.",
+      "primer": {
+        "fr": "Allô ? Qui est à l'appareil ?",
+        "sr": "Halo? Ko je na vezi?"
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vous entends mal.",
+      "sr": "slabo vas čujem.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je vous entends mal, vous pouvez répéter ?",
+        "sr": "Slabo vas čujem, možete li da ponovite?"
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "La ligne est mauvaise.",
+      "sr": "veza je loša.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je n'ai pas de réseau.",
+      "sr": "nemam signal.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je n'ai plus de batterie.",
+      "sr": "ostao sam bez baterije.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vous rappelle.",
+      "sr": "pozvaću vas ponovo.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pouvez-vous me rappeler ?",
+      "sr": "možete li da me pozovete ponovo?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quel est votre numéro de téléphone ?",
+      "sr": "koji je vaš broj telefona?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Mon numéro est le zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit.",
+      "sr": "moj broj je 06 12 34 56 78.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Brojevi telefona čitaju se u parovima.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Envoyez-moi un message.",
+      "sr": "pošaljite mi poruku.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vous envoie un SMS.",
+      "sr": "šaljem vam SMS.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le téléphone portable",
+      "sr": "mobilni telefon",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Skraćeno: „le portable“.",
+      "primer": {
+        "fr": "J'ai oublié mon portable.",
+        "sr": "Zaboravio sam telefon."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le chargeur",
+      "sr": "punjač",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Vous avez un chargeur ?",
+        "sr": "Imate li punjač?"
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la batterie",
+      "sr": "baterija",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'écran",
+      "sr": "ekran",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Muškog je roda.",
+      "primer": {
+        "fr": "L'écran est cassé.",
+        "sr": "Ekran je razbijen."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le wifi",
+      "sr": "wifi",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Izgovor „uifi“.",
+      "primer": {
+        "fr": "Il y a du wifi ici ?",
+        "sr": "Ima li wifi-ja ovde?"
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "se connecter",
+      "sr": "povezati se, prijaviti se",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je n'arrive pas à me connecter.",
+        "sr": "Ne uspevam da se povežem."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Mon téléphone est cassé.",
+      "sr": "telefon mi je pokvaren.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "J'ai perdu mon téléphone.",
+      "sr": "izgubio sam telefon.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On m'a volé mon téléphone.",
+      "sr": "ukrali su mi telefon.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Au secours !",
+      "sr": "upomoć!",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "J'ai besoin d'aide.",
+      "sr": "treba mi pomoć.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est une urgence.",
+      "sr": "hitno je.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Appelez une ambulance !",
+      "sr": "pozovite hitnu pomoć!",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Appelez la police !",
+      "sr": "pozovite policiju!",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Appelez un médecin !",
+      "sr": "pozovite lekara!",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a eu un accident.",
+      "sr": "desila se nesreća.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a le feu !",
+      "sr": "gori!",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a un blessé.",
+      "sr": "ima jedan povređeni.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„Un blessé“ je povređeni muškarac, „une blessée“ žena.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je veux porter plainte.",
+      "sr": "želim da podnesem prijavu.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "Kaže se u policiji.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On m'a volé mon sac.",
+      "sr": "ukrali su mi torbu.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "J'ai perdu mon passeport.",
+      "sr": "izgubio sam pasoš.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Où est le commissariat le plus proche ?",
+      "sr": "gde je najbliža policijska stanica?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le 112",
+      "sr": "112 (evropski broj za hitne slučajeve)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Radi u celoj Evropskoj uniji.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le 15 (SAMU)",
+      "sr": "15 (hitna medicinska pomoć)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Poziva se za medicinske hitne slučajeve u Francuskoj.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le 17 (police secours)",
+      "sr": "17 (policija)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le 18 (les pompiers)",
+      "sr": "18 (vatrogasci)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Vatrogasci pomažu i kod nesreća i povreda.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "les pompiers",
+      "sr": "vatrogasci",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Les pompiers arrivent.",
+        "sr": "Vatrogasci stižu."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'ambulance",
+      "sr": "hitna pomoć (vozilo)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "un voleur",
+      "sr": "lopov",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "un incendie",
+      "sr": "požar",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je me suis perdu(e).",
+      "sr": "izgubio/izgubila sam se.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Kaže se i „Je suis perdu(e)“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pouvez-vous appeler un taxi ?",
+      "sr": "možete li da pozovete taksi?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
     }
   ]
 }

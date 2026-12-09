@@ -3,6 +3,7 @@
  "licenca": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/",
  "napomena": "GENERISANO pomoću tools/oblici.js — ne menjati ručno.",
  "reci": [
+  "112",
   "abonnement",
   "actualité",
   "addition",
@@ -11,7 +12,10 @@
   "aller-retour",
   "allergie",
   "allongé",
+  "allô",
+  "ambulance",
   "ami",
+  "animal",
   "annulation",
   "année",
   "antidouleurs",
@@ -20,6 +24,7 @@
   "application",
   "après-midi",
   "apéritif",
+  "arbre",
   "article",
   "ascenseur",
   "assurance-vie",
@@ -31,6 +36,7 @@
   "baguette",
   "banlieue",
   "basilic",
+  "batterie",
   "beau",
   "beaucoup",
   "belle",
@@ -53,6 +59,7 @@
   "boulangerie",
   "boutique",
   "bras",
+  "brouillard",
   "bug",
   "bureau",
   "bébé",
@@ -69,6 +76,7 @@
   "chaise",
   "chambre",
   "chaque",
+  "chargeur",
   "chat",
   "chauffage",
   "chaîne",
@@ -80,6 +88,7 @@
   "chirurgien",
   "chèque",
   "chômage",
+  "ciel",
   "cinq",
   "cinquante",
   "cinéma",
@@ -98,6 +107,7 @@
   "comptoir",
   "concert",
   "confiture",
+  "connecter",
   "conserves",
   "consulter",
   "contrat",
@@ -115,6 +125,7 @@
   "cybersécurité",
   "cœur",
   "danse",
+  "degré",
   "demain",
   "demander",
   "demi-pension",
@@ -154,6 +165,7 @@
   "encore",
   "enfant",
   "enregistrement",
+  "ensoleillé",
   "entreprise",
   "entrer",
   "entrée",
@@ -171,8 +183,10 @@
   "fils",
   "finir",
   "fièvre",
+  "fleur",
   "flore",
   "formation",
+  "forêt",
   "fracture",
   "frais",
   "français",
@@ -201,9 +215,11 @@
   "hiver",
   "homme",
   "huit",
+  "humide",
   "hôpital",
   "iban",
   "immeuble",
+  "incendie",
   "indépendant",
   "indépendante",
   "ingrédients",
@@ -222,6 +238,7 @@
   "juillet",
   "juin",
   "jusqu'à",
+  "lac",
   "leur",
   "leurs",
   "lever",
@@ -250,6 +267,7 @@
   "match",
   "matin",
   "menu",
+  "mer",
   "mercredi",
   "mes",
   "midi",
@@ -263,14 +281,17 @@
   "mon",
   "monde",
   "monsieur",
+  "montagne",
   "musée",
   "mère",
   "médaille",
   "médecin",
   "médicament",
+  "météo",
   "même",
   "nausée",
   "navette",
+  "neige",
   "neuf",
   "neveu",
   "noir",
@@ -279,19 +300,24 @@
   "nouveau",
   "nouvelle",
   "novembre",
+  "nuage",
+  "nuageux",
   "nuit",
   "nuitée",
   "numérique",
   "octobre",
+  "oiseau",
   "oncle",
   "ong",
   "onze",
   "opéra",
+  "orage",
   "orange",
   "ordonnance",
   "oreille",
   "ouvrir",
   "panier",
+  "parapluie",
   "parc",
   "pardon",
   "parents",
@@ -310,12 +336,15 @@
   "pied",
   "piscine",
   "plafond",
+  "plage",
+  "pluie",
   "podcast",
   "pointure",
   "poisson",
   "poitrine",
   "pollution",
   "pommade",
+  "pompiers",
   "porte",
   "posologie",
   "poste",
@@ -362,6 +391,7 @@
   "rhume",
   "rib",
   "rien",
+  "rivière",
   "robot",
   "roman",
   "rose",
@@ -378,6 +408,7 @@
   "salut",
   "samedi",
   "santé",
+  "sec",
   "seconde",
   "secteur",
   "seize",
@@ -394,6 +425,7 @@
   "soixante-dix",
   "solde",
   "soldes",
+  "soleil",
   "son",
   "sondage",
   "sortir",
@@ -420,6 +452,7 @@
   "tard",
   "tarif",
   "temps",
+  "température",
   "terminus",
   "terrasse",
   "tes",
@@ -445,6 +478,7 @@
   "vendeur",
   "vendredi",
   "venir",
+  "vent",
   "ventre",
   "vernissage",
   "vers",
@@ -465,17 +499,20 @@
   "voisin",
   "voiture",
   "vol",
+  "voleur",
   "vos",
   "votre",
   "vtc",
   "végétarien",
   "végétarienne",
   "week-end",
+  "wifi",
   "yeux",
   "zéro",
   "échanger",
   "école",
   "écologie",
+  "écran",
   "écrire",
   "émission",
   "éolienne",
@@ -618,6 +655,9 @@
   "allongés": [
    "allongé"
   ],
+  "ambulances": [
+   "ambulance"
+  ],
   "amie": [
    "ami"
   ],
@@ -626,6 +666,15 @@
   ],
   "amis": [
    "ami"
+  ],
+  "animale": [
+   "animal"
+  ],
+  "animales": [
+   "animal"
+  ],
+  "animaux": [
+   "animal"
   ],
   "annulations": [
    "annulation"
@@ -647,6 +696,9 @@
   ],
   "apéritives": [
    "apéritif"
+  ],
+  "arbres": [
+   "arbre"
   ],
   "articles": [
    "article"
@@ -774,6 +826,9 @@
   "banlieues": [
    "banlieue"
   ],
+  "batteries": [
+   "batterie"
+  ],
   "beau": [
    "belle"
   ],
@@ -849,6 +904,9 @@
   "boutiques": [
    "boutique"
   ],
+  "brouillards": [
+   "brouillard"
+  ],
   "bugs": [
    "bug"
   ],
@@ -885,6 +943,9 @@
   "chambres": [
    "chambre"
   ],
+  "chargeurs": [
+   "chargeur"
+  ],
   "chats": [
    "chat"
   ],
@@ -914,6 +975,9 @@
   ],
   "chèques": [
    "chèque"
+  ],
+  "ciels": [
+   "ciel"
   ],
   "cinémas": [
    "cinéma"
@@ -1034,6 +1098,42 @@
   ],
   "confitures": [
    "confiture"
+  ],
+  "connectant": [
+   "connecter"
+  ],
+  "connecte": [
+   "connecter"
+  ],
+  "connectent": [
+   "connecter"
+  ],
+  "connectera": [
+   "connecter"
+  ],
+  "connectez": [
+   "connecter"
+  ],
+  "connectiez": [
+   "connecter"
+  ],
+  "connections": [
+   "connecter"
+  ],
+  "connectons": [
+   "connecter"
+  ],
+  "connecté": [
+   "connecter"
+  ],
+  "connectée": [
+   "connecter"
+  ],
+  "connectées": [
+   "connecter"
+  ],
+  "connectés": [
+   "connecter"
   ],
   "conserva": [
    "conserves"
@@ -1232,6 +1332,9 @@
   ],
   "danses": [
    "danse"
+  ],
+  "degrés": [
+   "degré"
   ],
   "demains": [
    "demain"
@@ -1682,6 +1785,15 @@
   "enregistrements": [
    "enregistrement"
   ],
+  "ensoleillée": [
+   "ensoleillé"
+  ],
+  "ensoleillées": [
+   "ensoleillé"
+  ],
+  "ensoleillés": [
+   "ensoleillé"
+  ],
   "entra": [
    "entrer"
   ],
@@ -1986,11 +2098,17 @@
   "fièvres": [
    "fièvre"
   ],
+  "fleurs": [
+   "fleur"
+  ],
   "flores": [
    "flore"
   ],
   "formations": [
    "formation"
+  ],
+  "forêts": [
+   "forêt"
   ],
   "fractures": [
    "fracture"
@@ -2167,11 +2285,17 @@
   "hommes": [
    "homme"
   ],
+  "humides": [
+   "humide"
+  ],
   "hôpitaux": [
    "hôpital"
   ],
   "immeubles": [
    "immeuble"
+  ],
+  "incendies": [
+   "incendie"
   ],
   "indépendant": [
    "indépendante"
@@ -2472,6 +2596,9 @@
   "mercredis": [
    "mercredi"
   ],
+  "mers": [
+   "mer"
+  ],
   "messieurs": [
    "monsieur"
   ],
@@ -2496,6 +2623,9 @@
   "mondes": [
    "monde"
   ],
+  "montagnes": [
+   "montagne"
+  ],
   "musées": [
    "musée"
   ],
@@ -2519,6 +2649,9 @@
   ],
   "navettes": [
    "navette"
+  ],
+  "neiges": [
+   "neige"
   ],
   "neufs": [
    "neuf"
@@ -2548,6 +2681,15 @@
    "nouveau",
    "nouvelle"
   ],
+  "nuages": [
+   "nuage"
+  ],
+  "nuageuse": [
+   "nuageux"
+  ],
+  "nuageuses": [
+   "nuageux"
+  ],
   "nuits": [
    "nuit"
   ],
@@ -2563,11 +2705,17 @@
   "oeils": [
    "yeux"
   ],
+  "oiseaux": [
+   "oiseau"
+  ],
   "oncles": [
    "oncle"
   ],
   "opéras": [
    "opéra"
+  ],
+  "orages": [
+   "orage"
   ],
   "oranges": [
    "orange"
@@ -2676,6 +2824,9 @@
   ],
   "paniers": [
    "panier"
+  ],
+  "parapluies": [
+   "parapluie"
   ],
   "parcs": [
    "parc"
@@ -2923,6 +3074,12 @@
   "plafonds": [
    "plafond"
   ],
+  "plages": [
+   "plage"
+  ],
+  "pluies": [
+   "pluie"
+  ],
   "pointures": [
    "pointure"
   ],
@@ -2937,6 +3094,9 @@
   ],
   "pommades": [
    "pommade"
+  ],
+  "pompier": [
+   "pompiers"
   ],
   "portes": [
    "porte"
@@ -3387,6 +3547,9 @@
   "riens": [
    "rien"
   ],
+  "rivières": [
+   "rivière"
+  ],
   "robots": [
    "robot"
   ],
@@ -3534,6 +3697,9 @@
   "secondes": [
    "seconde"
   ],
+  "secs": [
+   "sec"
+  ],
   "secteurs": [
    "secteur"
   ],
@@ -3569,6 +3735,9 @@
   ],
   "soldes": [
    "solde"
+  ],
+  "soleils": [
+   "soleil"
   ],
   "sondages": [
    "sondage"
@@ -3708,6 +3877,12 @@
   "syndicats": [
    "syndicat"
   ],
+  "sèche": [
+   "sec"
+  ],
+  "sèches": [
+   "sec"
+  ],
   "sécheresses": [
    "sécheresse"
   ],
@@ -3728,6 +3903,9 @@
   ],
   "tarifs": [
    "tarif"
+  ],
+  "températures": [
+   "température"
   ],
   "terrasses": [
    "terrasse"
@@ -3797,6 +3975,9 @@
   ],
   "ventres": [
    "ventre"
+  ],
+  "vents": [
+   "vent"
   ],
   "venu": [
    "venir"
@@ -4004,6 +4185,15 @@
   "voitures": [
    "voiture"
   ],
+  "voleurs": [
+   "voleur"
+  ],
+  "voleuse": [
+   "voleur"
+  ],
+  "voleuses": [
+   "voleur"
+  ],
   "vols": [
    "vol"
   ],
@@ -4152,6 +4342,9 @@
   ],
   "écoles": [
    "école"
+  ],
+  "écrans": [
+   "écran"
   ],
   "écrira": [
    "écrire"
