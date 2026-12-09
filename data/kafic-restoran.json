@@ -764,7 +764,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -776,7 +776,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -788,7 +788,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -800,7 +800,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -812,7 +812,7 @@
       "nivo": "A2",
       "napomena": "„Le menu“ je fiksni meni sa više jela po jednoj ceni, a ne jelovnik („la carte“).",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -824,7 +824,7 @@
       "nivo": "A1",
       "napomena": "„Entrée“ znači predjelo, ne glavno jelo.",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -836,7 +836,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -848,7 +848,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -860,7 +860,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -872,7 +872,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -884,7 +884,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -896,7 +896,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -908,7 +908,7 @@
       "nivo": "A1",
       "napomena": "Negazirana voda je „eau plate“.",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -920,7 +920,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -932,7 +932,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -944,7 +944,7 @@
       "nivo": "A2",
       "napomena": "„Tickets-restaurant“ su bonovi za ručak koje zaposleni dobijaju od poslodavca.",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -956,7 +956,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -968,7 +968,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -980,7 +980,7 @@
       "nivo": "A1",
       "napomena": "Pitanje konobara.",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -992,7 +992,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -1004,7 +1004,7 @@
       "nivo": "A1",
       "napomena": "Odgovor: „Merci, vous aussi !“",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -1016,7 +1016,7 @@
       "nivo": "A2",
       "napomena": "Konobar pita tokom obroka.",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -1028,7 +1028,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -1040,7 +1040,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -1052,7 +1052,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -1064,7 +1064,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -1076,7 +1076,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -1088,7 +1088,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -1100,7 +1100,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -1112,7 +1112,7 @@
       "nivo": "A2",
       "napomena": "U Francuskoj to nije uobičajeno kao u Americi, ali se sve češće traži.",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -1124,7 +1124,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -1136,7 +1136,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -1148,7 +1148,7 @@
       "nivo": "A2",
       "napomena": "Odgovor osoblja; „complet“ = popunjeno.",
       "situacija": "restoran",
-      "odeljak": "k6",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -1966,6 +1966,426 @@
       "izvor": [
         "autor"
       ]
+    },
+    {
+      "fr": "Je voudrais réserver une table pour deux.",
+      "sr": "želeo bih da rezervišem sto za dvoje.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Nous serons quatre.",
+      "sr": "bićemo četvoro.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Za broj osoba: „Nous serons trois / cinq...“.",
+      "situacija": "restoran",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "J'ai réservé au nom de Dupont.",
+      "sr": "rezervisao sam na ime Dupont.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous avez réservé ?",
+      "sr": "jeste li rezervisali?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Ovo pita konobar na ulazu.",
+      "situacija": "restoran",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Une table pour quatre, s'il vous plaît.",
+      "sr": "sto za četvoro, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On peut s'asseoir en terrasse ?",
+      "sr": "možemo li da sednemo na terasu?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„en terrasse“ bez člana.",
+      "situacija": "restoran",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux avoir une chaise haute ?",
+      "sr": "mogu li da dobijem stolicu za bebe?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Doslovno „visoka stolica“.",
+      "situacija": "restoran",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "La cuisine ferme à quelle heure ?",
+      "sr": "u koliko sati se zatvara kuhinja?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "U Francuskoj kuhinja često radi samo u određenim satima (ručak, večera).",
+      "situacija": "restoran",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "La carte, s'il vous plaît.",
+      "sr": "jelovnik, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "„la carte“ je jelovnik sa svim jelima; „le menu“ je fiksni paket po jednoj ceni.",
+      "situacija": "restoran",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On n'a pas encore choisi.",
+      "sr": "još nismo izabrali.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "U govoru „on“ često znači „mi“.",
+      "situacija": "restoran",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Qu'est-ce que vous me conseillez ?",
+      "sr": "šta mi preporučujete?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quel est le plat du jour ?",
+      "sr": "koje je jelo dana?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est quoi, exactement ?",
+      "sr": "šta je to tačno?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Korisno kad ne znaš naziv jela.",
+      "situacija": "restoran",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Et pour moi, le poulet.",
+      "sr": "a meni piletinu.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je suis allergique aux noix.",
+      "sr": "alergičan sam na orahe.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„aux“ = „à“ + „les“. Žena kaže „allergique“ isto (oblik se ne menja).",
+      "situacija": "restoran",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a du gluten dedans ?",
+      "sr": "ima li glutena u tome?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Sans oignons, s'il vous plaît.",
+      "sr": "bez luka, molim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais mon steak à point.",
+      "sr": "želeo bih biftek srednje pečen.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "Stepeni: „saignant“ (krvav), „à point“ (srednje), „bien cuit“ (dobro pečen).",
+      "situacija": "restoran",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous désirez boire quelque chose ?",
+      "sr": "želite li nešto da popijete?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Ovo pita konobar.",
+      "situacija": "restoran",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Une carafe d'eau, s'il vous plaît.",
+      "sr": "bokal vode, molim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "U Francuskoj je obična voda iz česme u bokalu besplatna.",
+      "situacija": "restoran",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Un verre de vin rouge.",
+      "sr": "čaša crvenog vina.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Qu'est-ce que vous avez comme desserts ?",
+      "sr": "šta imate od deserta?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pour moi, ce sera un café.",
+      "sr": "za mene će biti kafa.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„Un café“ je mali crni espreso.",
+      "situacija": "restoran",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Merci, vous aussi.",
+      "sr": "hvala, i vama.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Odgovor na „Bon appétit“.",
+      "situacija": "restoran",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pourriez-vous nous apporter du pain ?",
+      "sr": "možete li nam doneti hleba?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Mon plat n'est pas encore arrivé.",
+      "sr": "moje jelo još nije stiglo.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ce n'est pas ce que j'ai commandé.",
+      "sr": "to nije ono što sam naručio.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est trop salé.",
+      "sr": "previše je slano.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous avez terminé ?",
+      "sr": "jeste li završili?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Ovo pita konobar kad hoće da pokupi tanjire.",
+      "situacija": "restoran",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Tout était très bon, merci.",
+      "sr": "sve je bilo veoma dobro, hvala.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "L'addition, s'il vous plaît.",
+      "sr": "račun, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Račun se u Francuskoj obično traži; konobar ga sam ne donosi.",
+      "situacija": "restoran",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On peut payer séparément ?",
+      "sr": "možemo li da platimo odvojeno?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le service est compris ?",
+      "sr": "da li je usluga uračunata?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "U Francuskoj je usluga po pravilu već uračunata u cenu; napojnica nije obavezna.",
+      "situacija": "restoran",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Gardez la monnaie.",
+      "sr": "zadržite kusur.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux payer par carte ?",
+      "sr": "mogu li da platim karticom?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "restoran",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
     }
   ],
   "situacije": {
@@ -2088,13 +2508,27 @@
           "red": [
             {
               "vrsta": "fraze",
-              "naslov": "💬 Molbe i pitanja",
-              "odeljak": "k5"
+              "naslov": "🪑 Rezervacija i sto",
+              "odeljak": "k7"
             },
             {
               "vrsta": "fraze",
-              "naslov": "🗣️ Odgovori, reakcije i problemi",
-              "odeljak": "k6"
+              "naslov": "🍽️ Jelovnik i pitanja o jelu",
+              "odeljak": "k8"
+            }
+          ]
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "🥗 Posebni zahtevi i piće",
+              "odeljak": "k10"
+            },
+            {
+              "vrsta": "fraze",
+              "naslov": "🥂 Tokom obroka, račun i napojnica",
+              "odeljak": "k9"
             }
           ]
         },
