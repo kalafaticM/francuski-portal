@@ -23,6 +23,7 @@
   "article",
   "ascenseur",
   "assurance-vie",
+  "attendre",
   "aujourd'hui",
   "automne",
   "avril",
@@ -31,6 +32,7 @@
   "banlieue",
   "basilic",
   "beau",
+  "beaucoup",
   "belle",
   "bibliothèque",
   "bien-être",
@@ -66,12 +68,15 @@
   "centre-ville",
   "chaise",
   "chambre",
+  "chaque",
+  "chat",
   "chauffage",
   "chaîne",
   "check-in",
   "check-out",
   "chef-d'œuvre",
   "chez",
+  "chien",
   "chirurgien",
   "chèque",
   "chômage",
@@ -114,9 +119,11 @@
   "demander",
   "demi-pension",
   "dent",
+  "derrière",
   "dessert",
   "destination",
   "deux",
+  "devant",
   "diagnostic",
   "dimanche",
   "direct",
@@ -136,6 +143,7 @@
   "découvert",
   "déforestation",
   "déjeuner",
+  "déjà",
   "démission",
   "dépenser",
   "emballer",
@@ -143,9 +151,11 @@
   "emploi",
   "enchanté",
   "enchantée",
+  "encore",
   "enfant",
   "enregistrement",
   "entreprise",
+  "entrer",
   "entrée",
   "environnement",
   "excusez-moi",
@@ -155,9 +165,11 @@
   "faune",
   "femme",
   "fenêtre",
+  "fermer",
   "festival",
   "fille",
   "fils",
+  "finir",
   "fièvre",
   "flore",
   "formation",
@@ -196,17 +208,20 @@
   "indépendante",
   "ingrédients",
   "inondation",
+  "jamais",
   "jambe",
   "janvier",
   "jardin",
   "jaune",
   "jeudi",
+  "jeune",
   "jouer",
   "jour",
   "journal",
   "journaliste",
   "juillet",
   "juin",
+  "jusqu'à",
   "leur",
   "leurs",
   "lever",
@@ -218,6 +233,7 @@
   "logiciel",
   "loyer",
   "lundi",
+  "ma",
   "mai",
   "main",
   "maintenant",
@@ -235,6 +251,7 @@
   "matin",
   "menu",
   "mercredi",
+  "mes",
   "midi",
   "miel",
   "mille",
@@ -243,6 +260,8 @@
   "minute",
   "mode",
   "mois",
+  "mon",
+  "monde",
   "monsieur",
   "musée",
   "mère",
@@ -255,6 +274,10 @@
   "neuf",
   "neveu",
   "noir",
+  "nos",
+  "notre",
+  "nouveau",
+  "nouvelle",
   "novembre",
   "nuit",
   "nuitée",
@@ -267,6 +290,7 @@
   "orange",
   "ordonnance",
   "oreille",
+  "ouvrir",
   "panier",
   "parc",
   "pardon",
@@ -275,9 +299,11 @@
   "partir",
   "passe-temps",
   "passeport",
+  "pays",
   "peau",
   "penser",
   "persil",
+  "personne",
   "petit",
   "petit-déjeuner",
   "pharmacie",
@@ -296,6 +322,7 @@
   "poubelle",
   "poulet",
   "pourboire",
+  "pourquoi",
   "printemps",
   "prix",
   "programmation",
@@ -314,6 +341,7 @@
   "quatre",
   "quatre-vingt-dix",
   "quatre-vingts",
+  "quelques",
   "quinze",
   "quotidien",
   "quotidienne",
@@ -333,6 +361,7 @@
   "reçu",
   "rhume",
   "rib",
+  "rien",
   "robot",
   "roman",
   "rose",
@@ -357,6 +386,7 @@
   "septembre",
   "serveur",
   "ses",
+  "seul",
   "sirop",
   "six",
   "soir",
@@ -367,6 +397,7 @@
   "son",
   "sondage",
   "sortir",
+  "sous",
   "souvent",
   "spa",
   "spectacle",
@@ -381,27 +412,34 @@
   "sécheresse",
   "séjour",
   "sœur",
+  "ta",
   "table",
   "tableau",
   "taille",
   "tante",
   "tard",
   "tarif",
+  "temps",
   "terminus",
   "terrasse",
+  "tes",
   "tgv",
   "thé",
   "théâtre",
   "tomate",
+  "ton",
+  "toujours",
   "toux",
   "treize",
   "trente",
   "trois",
+  "très",
   "télétravail",
   "tête",
   "tôt",
   "un",
   "urgence",
+  "vacances",
   "vaccin",
   "valise",
   "vendeur",
@@ -413,14 +451,22 @@
   "vert",
   "viande",
   "victoire",
+  "vie",
+  "vieille",
+  "vieux",
+  "village",
+  "ville",
   "vin",
   "vingt",
   "virement",
   "vitrine",
   "vivre",
+  "voilà",
   "voisin",
   "voiture",
   "vol",
+  "vos",
+  "votre",
   "vtc",
   "végétarien",
   "végétarienne",
@@ -430,6 +476,7 @@
   "échanger",
   "école",
   "écologie",
+  "écrire",
   "émission",
   "éolienne",
   "épices",
@@ -610,6 +657,111 @@
   "assurances-vie": [
    "assurance-vie"
   ],
+  "attend": [
+   "attendre"
+  ],
+  "attendaient": [
+   "attendre"
+  ],
+  "attendais": [
+   "attendre"
+  ],
+  "attendait": [
+   "attendre"
+  ],
+  "attendant": [
+   "attendre"
+  ],
+  "attende": [
+   "attendre"
+  ],
+  "attendent": [
+   "attendre"
+  ],
+  "attendes": [
+   "attendre"
+  ],
+  "attendez": [
+   "attendre"
+  ],
+  "attendiez": [
+   "attendre"
+  ],
+  "attendions": [
+   "attendre"
+  ],
+  "attendirent": [
+   "attendre"
+  ],
+  "attendis": [
+   "attendre"
+  ],
+  "attendisse": [
+   "attendre"
+  ],
+  "attendissent": [
+   "attendre"
+  ],
+  "attendit": [
+   "attendre"
+  ],
+  "attendons": [
+   "attendre"
+  ],
+  "attendra": [
+   "attendre"
+  ],
+  "attendrai": [
+   "attendre"
+  ],
+  "attendraient": [
+   "attendre"
+  ],
+  "attendrais": [
+   "attendre"
+  ],
+  "attendrait": [
+   "attendre"
+  ],
+  "attendras": [
+   "attendre"
+  ],
+  "attendrez": [
+   "attendre"
+  ],
+  "attendriez": [
+   "attendre"
+  ],
+  "attendrions": [
+   "attendre"
+  ],
+  "attendrons": [
+   "attendre"
+  ],
+  "attendront": [
+   "attendre"
+  ],
+  "attends": [
+   "attendre"
+  ],
+  "attendu": [
+   "attendre"
+  ],
+  "attendue": [
+   "attendre"
+  ],
+  "attendues": [
+   "attendre"
+  ],
+  "attendus": [
+   "attendre"
+  ],
+  "attendîmes": [
+   "attendre"
+  ],
+  "attendît": [
+   "attendre"
+  ],
   "automnes": [
    "automne"
   ],
@@ -733,8 +885,26 @@
   "chambres": [
    "chambre"
   ],
+  "chats": [
+   "chat"
+  ],
+  "chatte": [
+   "chat"
+  ],
+  "chattes": [
+   "chat"
+  ],
   "chaînes": [
    "chaîne"
+  ],
+  "chienne": [
+   "chien"
+  ],
+  "chiennes": [
+   "chien"
+  ],
+  "chiens": [
+   "chien"
   ],
   "chirurgienne": [
    "chirurgien"
@@ -1159,11 +1329,17 @@
   "dents": [
    "dent"
   ],
+  "derrières": [
+   "derrière"
+  ],
   "desserts": [
    "dessert"
   ],
   "destinations": [
    "destination"
+  ],
+  "devants": [
+   "devant"
   ],
   "diagnostics": [
    "diagnostic"
@@ -1500,14 +1676,108 @@
   "enfants": [
    "enfant"
   ],
+  "engraisser": [
+   "entrer"
+  ],
   "enregistrements": [
    "enregistrement"
+  ],
+  "entra": [
+   "entrer"
+  ],
+  "entrai": [
+   "entrer"
+  ],
+  "entraient": [
+   "entrer"
+  ],
+  "entrais": [
+   "entrer"
+  ],
+  "entrait": [
+   "entrer"
+  ],
+  "entrant": [
+   "entrer"
+  ],
+  "entrassent": [
+   "entrer"
+  ],
+  "entre": [
+   "entrer"
+  ],
+  "entrent": [
+   "entrer"
   ],
   "entreprises": [
    "entreprise"
   ],
+  "entrera": [
+   "entrer"
+  ],
+  "entrerai": [
+   "entrer"
+  ],
+  "entreraient": [
+   "entrer"
+  ],
+  "entrerais": [
+   "entrer"
+  ],
+  "entrerait": [
+   "entrer"
+  ],
+  "entreras": [
+   "entrer"
+  ],
+  "entrerez": [
+   "entrer"
+  ],
+  "entrerions": [
+   "entrer"
+  ],
+  "entrerons": [
+   "entrer"
+  ],
+  "entreront": [
+   "entrer"
+  ],
+  "entres": [
+   "entrer"
+  ],
+  "entrez": [
+   "entrer"
+  ],
+  "entriez": [
+   "entrer"
+  ],
+  "entrions": [
+   "entrer"
+  ],
+  "entrons": [
+   "entrer"
+  ],
+  "entrâmes": [
+   "entrer"
+  ],
+  "entrât": [
+   "entrer"
+  ],
+  "entrèrent": [
+   "entrer"
+  ],
+  "entré": [
+   "entrer"
+  ],
+  "entrée": [
+   "entrer"
+  ],
   "entrées": [
+   "entrer",
    "entrée"
+  ],
+  "entrés": [
+   "entrer"
   ],
   "environnements": [
    "environnement"
@@ -1530,11 +1800,188 @@
   "fenêtres": [
    "fenêtre"
   ],
+  "ferma": [
+   "fermer"
+  ],
+  "fermai": [
+   "fermer"
+  ],
+  "fermaient": [
+   "fermer"
+  ],
+  "fermais": [
+   "fermer"
+  ],
+  "fermait": [
+   "fermer"
+  ],
+  "fermant": [
+   "fermer"
+  ],
+  "ferme": [
+   "fermer"
+  ],
+  "ferment": [
+   "fermer"
+  ],
+  "fermera": [
+   "fermer"
+  ],
+  "fermerai": [
+   "fermer"
+  ],
+  "fermeraient": [
+   "fermer"
+  ],
+  "fermerais": [
+   "fermer"
+  ],
+  "fermerait": [
+   "fermer"
+  ],
+  "fermeras": [
+   "fermer"
+  ],
+  "fermerez": [
+   "fermer"
+  ],
+  "fermeriez": [
+   "fermer"
+  ],
+  "fermerons": [
+   "fermer"
+  ],
+  "fermeront": [
+   "fermer"
+  ],
+  "fermes": [
+   "fermer"
+  ],
+  "fermez": [
+   "fermer"
+  ],
+  "fermiez": [
+   "fermer"
+  ],
+  "fermions": [
+   "fermer"
+  ],
+  "fermons": [
+   "fermer"
+  ],
+  "fermât": [
+   "fermer"
+  ],
+  "fermèrent": [
+   "fermer"
+  ],
+  "fermé": [
+   "fermer"
+  ],
+  "fermée": [
+   "fermer"
+  ],
+  "fermées": [
+   "fermer"
+  ],
+  "fermés": [
+   "fermer"
+  ],
   "festivals": [
    "festival"
   ],
   "filles": [
    "fille"
+  ],
+  "fini": [
+   "finir"
+  ],
+  "finie": [
+   "finir"
+  ],
+  "finies": [
+   "finir"
+  ],
+  "finira": [
+   "finir"
+  ],
+  "finirai": [
+   "finir"
+  ],
+  "finiraient": [
+   "finir"
+  ],
+  "finirais": [
+   "finir"
+  ],
+  "finirait": [
+   "finir"
+  ],
+  "finiras": [
+   "finir"
+  ],
+  "finirent": [
+   "finir"
+  ],
+  "finirez": [
+   "finir"
+  ],
+  "finiriez": [
+   "finir"
+  ],
+  "finirions": [
+   "finir"
+  ],
+  "finirons": [
+   "finir"
+  ],
+  "finiront": [
+   "finir"
+  ],
+  "finis": [
+   "finir"
+  ],
+  "finissaient": [
+   "finir"
+  ],
+  "finissais": [
+   "finir"
+  ],
+  "finissait": [
+   "finir"
+  ],
+  "finissant": [
+   "finir"
+  ],
+  "finisse": [
+   "finir"
+  ],
+  "finissent": [
+   "finir"
+  ],
+  "finisses": [
+   "finir"
+  ],
+  "finissez": [
+   "finir"
+  ],
+  "finissiez": [
+   "finir"
+  ],
+  "finissions": [
+   "finir"
+  ],
+  "finissons": [
+   "finir"
+  ],
+  "finit": [
+   "finir"
+  ],
+  "finîmes": [
+   "finir"
+  ],
+  "finît": [
+   "finir"
   ],
   "fièvres": [
    "fièvre"
@@ -1757,6 +2204,9 @@
   ],
   "jeudis": [
    "jeudi"
+  ],
+  "jeunes": [
+   "jeune"
   ],
   "joua": [
    "jouer"
@@ -2043,6 +2493,9 @@
   "modes": [
    "mode"
   ],
+  "mondes": [
+   "monde"
+  ],
   "musées": [
    "musée"
   ],
@@ -2085,6 +2538,16 @@
   "noirs": [
    "noir"
   ],
+  "nouveaux": [
+   "nouveau"
+  ],
+  "nouvelle": [
+   "nouveau"
+  ],
+  "nouvelles": [
+   "nouveau",
+   "nouvelle"
+  ],
   "nuits": [
    "nuit"
   ],
@@ -2114,6 +2577,102 @@
   ],
   "oreilles": [
    "oreille"
+  ],
+  "ouvert": [
+   "ouvrir"
+  ],
+  "ouverte": [
+   "ouvrir"
+  ],
+  "ouvertes": [
+   "ouvrir"
+  ],
+  "ouverts": [
+   "ouvrir"
+  ],
+  "ouvraient": [
+   "ouvrir"
+  ],
+  "ouvrais": [
+   "ouvrir"
+  ],
+  "ouvrait": [
+   "ouvrir"
+  ],
+  "ouvrant": [
+   "ouvrir"
+  ],
+  "ouvre": [
+   "ouvrir"
+  ],
+  "ouvrent": [
+   "ouvrir"
+  ],
+  "ouvres": [
+   "ouvrir"
+  ],
+  "ouvrez": [
+   "ouvrir"
+  ],
+  "ouvriez": [
+   "ouvrir"
+  ],
+  "ouvrions": [
+   "ouvrir"
+  ],
+  "ouvrira": [
+   "ouvrir"
+  ],
+  "ouvrirai": [
+   "ouvrir"
+  ],
+  "ouvriraient": [
+   "ouvrir"
+  ],
+  "ouvrirais": [
+   "ouvrir"
+  ],
+  "ouvrirait": [
+   "ouvrir"
+  ],
+  "ouvriras": [
+   "ouvrir"
+  ],
+  "ouvrirent": [
+   "ouvrir"
+  ],
+  "ouvrirez": [
+   "ouvrir"
+  ],
+  "ouvririez": [
+   "ouvrir"
+  ],
+  "ouvririons": [
+   "ouvrir"
+  ],
+  "ouvrirons": [
+   "ouvrir"
+  ],
+  "ouvriront": [
+   "ouvrir"
+  ],
+  "ouvris": [
+   "ouvrir"
+  ],
+  "ouvrissent": [
+   "ouvrir"
+  ],
+  "ouvrit": [
+   "ouvrir"
+  ],
+  "ouvrons": [
+   "ouvrir"
+  ],
+  "ouvrîmes": [
+   "ouvrir"
+  ],
+  "ouvrît": [
+   "ouvrir"
   ],
   "paniers": [
    "panier"
@@ -2336,6 +2895,9 @@
   ],
   "pensés": [
    "penser"
+  ],
+  "personnes": [
+   "personne"
   ],
   "petite": [
    "petit"
@@ -2822,6 +3384,9 @@
   "rhumes": [
    "rhume"
   ],
+  "riens": [
+   "rien"
+  ],
   "robots": [
    "robot"
   ],
@@ -2983,6 +3548,15 @@
   ],
   "serveuses": [
    "serveur"
+  ],
+  "seule": [
+   "seul"
+  ],
+  "seules": [
+   "seul"
+  ],
+  "seuls": [
+   "seul"
   ],
   "sirops": [
    "sirop"
@@ -3167,11 +3741,17 @@
   "tomates": [
    "tomate"
   ],
+  "tons": [
+   "ton"
+  ],
   "têtes": [
    "tête"
   ],
   "urgences": [
    "urgence"
+  ],
+  "vacance": [
+   "vacances"
   ],
   "vaccins": [
    "vaccin"
@@ -3248,6 +3828,13 @@
   "victoires": [
    "victoire"
   ],
+  "vieille": [
+   "vieux"
+  ],
+  "vieilles": [
+   "vieille",
+   "vieux"
+  ],
   "viendra": [
    "venir"
   ],
@@ -3295,6 +3882,18 @@
   ],
   "vient": [
    "venir"
+  ],
+  "vies": [
+   "vie"
+  ],
+  "vieux": [
+   "vieille"
+  ],
+  "villages": [
+   "village"
+  ],
+  "villes": [
+   "ville"
   ],
   "vinrent": [
    "venir"
@@ -3553,6 +4152,102 @@
   ],
   "écoles": [
    "école"
+  ],
+  "écrira": [
+   "écrire"
+  ],
+  "écrirai": [
+   "écrire"
+  ],
+  "écriraient": [
+   "écrire"
+  ],
+  "écrirais": [
+   "écrire"
+  ],
+  "écrirait": [
+   "écrire"
+  ],
+  "écriras": [
+   "écrire"
+  ],
+  "écrirez": [
+   "écrire"
+  ],
+  "écririez": [
+   "écrire"
+  ],
+  "écrirons": [
+   "écrire"
+  ],
+  "écriront": [
+   "écrire"
+  ],
+  "écris": [
+   "écrire"
+  ],
+  "écrit": [
+   "écrire"
+  ],
+  "écrite": [
+   "écrire"
+  ],
+  "écrites": [
+   "écrire"
+  ],
+  "écrits": [
+   "écrire"
+  ],
+  "écrivaient": [
+   "écrire"
+  ],
+  "écrivais": [
+   "écrire"
+  ],
+  "écrivait": [
+   "écrire"
+  ],
+  "écrivant": [
+   "écrire"
+  ],
+  "écrive": [
+   "écrire"
+  ],
+  "écrivent": [
+   "écrire"
+  ],
+  "écrives": [
+   "écrire"
+  ],
+  "écrivez": [
+   "écrire"
+  ],
+  "écriviez": [
+   "écrire"
+  ],
+  "écrivions": [
+   "écrire"
+  ],
+  "écrivirent": [
+   "écrire"
+  ],
+  "écrivis": [
+   "écrire"
+  ],
+  "écrivisse": [
+   "écrire"
+  ],
+  "écrivit": [
+   "écrire"
+  ],
+  "écrivons": [
+   "écrire"
+  ],
+  "écrivîmes": [
+   "écrire"
+  ],
+  "écrivît": [
+   "écrire"
   ],
   "émissions": [
    "émission"
