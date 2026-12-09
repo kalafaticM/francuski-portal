@@ -260,7 +260,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -272,7 +272,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -284,7 +284,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -296,7 +296,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -308,7 +308,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -320,7 +320,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -332,7 +332,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -344,7 +344,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -356,7 +356,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k5",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -368,7 +368,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k5",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -380,7 +380,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -392,7 +392,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -404,7 +404,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -416,7 +416,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k6",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -428,7 +428,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k6",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -440,7 +440,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k6",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -452,7 +452,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k6",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -464,7 +464,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k6",
+      "odeljak": "k10",
       "proveri": true,
       "izvor": [
         "autor"
@@ -477,7 +477,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k6",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -489,7 +489,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k6",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -501,7 +501,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k6",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -513,7 +513,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k6",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -525,7 +525,7 @@
       "nivo": "A2",
       "napomena": "„La note“ je hotelski račun; u restoranu se kaže „l'addition“.",
       "situacija": "hotel",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -537,7 +537,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "hotel",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -931,6 +931,414 @@
       "izvor": [
         "portal"
       ]
+    },
+    {
+      "fr": "J'ai une réservation au nom de Dupont.",
+      "sr": "imam rezervaciju na ime Dupont.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous avez une chambre de libre ?",
+      "sr": "imate li slobodnu sobu?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais une chambre pour deux nuits.",
+      "sr": "želeo bih sobu za dve noći.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Hotel se računa po noćima: „une nuit“, „deux nuits“.",
+      "situacija": "hotel",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais une chambre double.",
+      "sr": "želeo bih dvokrevetnu sobu.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "„Une chambre simple“ je jednokrevetna; „une chambre double“ ima jedan veliki krevet; „une chambre twin“ ima dva odvojena kreveta.",
+      "situacija": "hotel",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le petit-déjeuner est compris ?",
+      "sr": "da li je doručak uračunat?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux voir la chambre ?",
+      "sr": "mogu li da vidim sobu?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pouvez-vous remplir cette fiche ?",
+      "sr": "možete li da popunite ovaj formular?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "Ovo kaže recepcioner pri prijavi.",
+      "situacija": "hotel",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous avez besoin de mon passeport ?",
+      "sr": "treba li vam moj pasoš?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On peut arriver à partir de quelle heure ?",
+      "sr": "od kog sata možemo da stignemo?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux laisser mes bagages ?",
+      "sr": "mogu li da ostavim prtljag?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„Les bagages“ je uvek u množini.",
+      "situacija": "hotel",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Votre chambre est au deuxième étage.",
+      "sr": "vaša soba je na drugom spratu.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„Le rez-de-chaussée“ je prizemlje; „le premier étage“ je prvi sprat iznad njega.",
+      "situacija": "hotel",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "L'ascenseur est au fond du couloir.",
+      "sr": "lift je na kraju hodnika.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le chauffage ne marche pas.",
+      "sr": "grejanje ne radi.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "La télé ne marche pas.",
+      "sr": "televizor ne radi.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le wifi ne marche pas.",
+      "sr": "wifi ne radi.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "La chambre n'a pas été nettoyée.",
+      "sr": "soba nije očišćena.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il manque des serviettes.",
+      "sr": "fale peškiri.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pouvez-vous changer les draps ?",
+      "sr": "možete li da promenite posteljinu?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„Les draps“ su čaršavi.",
+      "situacija": "hotel",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pouvez-vous m'apporter un oreiller en plus ?",
+      "sr": "možete li da mi donesete još jedan jastuk?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a trop de bruit.",
+      "sr": "ima previše buke.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais une chambre plus calme.",
+      "sr": "želeo bih mirniju sobu.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais changer de chambre.",
+      "sr": "želeo bih da promenim sobu.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„Changer de“ + imenica bez člana.",
+      "situacija": "hotel",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On peut avoir une chambre avec vue sur la mer ?",
+      "sr": "možemo li da dobijemo sobu sa pogledom na more?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ma clé ne marche pas.",
+      "sr": "moj ključ ne radi.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pouvez-vous envoyer quelqu'un pour réparer ça ?",
+      "sr": "možete li da pošaljete nekoga da to popravi?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le petit-déjeuner est servi jusqu'à quelle heure ?",
+      "sr": "do kada se služi doručak?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le bar est ouvert jusqu'à quelle heure ?",
+      "sr": "do kada radi bar?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a une piscine ?",
+      "sr": "ima li bazen?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez garder mes bagages jusqu'à ce soir ?",
+      "sr": "možete li da čuvate moj prtljag do večeras?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "La chambre doit être libérée avant midi.",
+      "sr": "sobu treba osloboditi pre podne.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„Libérer la chambre“ = napustiti sobu pri odjavi.",
+      "situacija": "hotel",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je pars demain matin.",
+      "sr": "odlazim sutra ujutru.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais une facture, s'il vous plaît.",
+      "sr": "želeo bih račun (fakturu), molim.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a une erreur sur la note.",
+      "sr": "ima greška na računu.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "hotel",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "La taxe de séjour est en supplément.",
+      "sr": "boravišna taksa se plaća dodatno.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "U Francuskoj se „taxe de séjour“ često naplaćuje posebno, po osobi i noći.",
+      "situacija": "hotel",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
     }
   ],
   "situacije": {
@@ -962,13 +1370,27 @@
           "red": [
             {
               "vrsta": "fraze",
-              "naslov": "💬 Molbe i pitanja",
-              "odeljak": "k5"
+              "naslov": "🛎️ Dolazak i prijava",
+              "odeljak": "k7"
             },
             {
               "vrsta": "fraze",
-              "naslov": "🗣️ Odgovori, reakcije i problemi",
-              "odeljak": "k6"
+              "naslov": "🛏️ Soba i zahtevi",
+              "odeljak": "k8"
+            }
+          ]
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "🔧 Kvarovi i problemi",
+              "odeljak": "k10"
+            },
+            {
+              "vrsta": "fraze",
+              "naslov": "🧾 Usluge, odjava i račun",
+              "odeljak": "k9"
             }
           ]
         },
