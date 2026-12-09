@@ -349,11 +349,21 @@ const GRAM = PODACI.gramatika;
 
 // ── QUIZ ────────────────────────────────────────────────
 const QD = PODACI.kviz;
+const KVIZ_RUNDA = 20;
+// Opis kviza računa se iz podataka: broj kategorija, veličina runde i seta pitanja.
+(function() {
+  const el = document.getElementById('q-opis');
+  if (!el) return;
+  const kat = Object.keys(QD).length, d = kat % 10, s = kat % 100;
+  const duz = Object.values(QD).map(l => l.length), min = Math.min(...duz), max = Math.max(...duz);
+  el.textContent = kat + (d >= 2 && d <= 4 && (s < 12 || s > 14) ? ' kategorije' : ' kategorija') +
+    ' · ' + Math.min(KVIZ_RUNDA, min) + ' nasumičnih pitanja iz seta od ' + (min === max ? min : min + '–' + max) + ' · nov izbor svaki put.';
+})();
 
 let qCat='vocab', qIdx=0, qScore=0, qAnswered=false, qShuf=[];
 function shuffle(a){const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
 function setQuiz(cat,el){qCat=cat;document.querySelectorAll('.qcat').forEach(b=>b.classList.remove('active'));el.classList.add('active');restartQuiz();}
-function restartQuiz(){qIdx=0;qScore=0;qAnswered=false;qShuf=shuffle(QD[qCat]).slice(0,20);document.getElementById('quiz-main').style.display='block';document.getElementById('qresult').classList.remove('show');renderQ();}
+function restartQuiz(){qIdx=0;qScore=0;qAnswered=false;qShuf=shuffle(QD[qCat]).slice(0,KVIZ_RUNDA);document.getElementById('quiz-main').style.display='block';document.getElementById('qresult').classList.remove('show');renderQ();}
 function renderQ(){
   const q=qShuf[qIdx],n=qShuf.length;qAnswered=false;
   document.getElementById('qnum').textContent=`Pitanje ${qIdx+1}/${n}`;
