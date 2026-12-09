@@ -9,29 +9,29 @@ IZVORI
   infobooks   18 tekstova,  930152 reči, prepoznato  99.1%, 13235 različitih lema
              InfoBooks, „French for beginners“, knjige čiji PDF može da se preuzme, https://infobooks.org/free-pdf-books/french-books/french-for-beginners/
 
-REČNIK PORTALA: 1341 stavki (izraz 725, reč 547, dijalog 69)
-  pokrivenih lema: 1113 (kao glavna reč stavke: 513, samo u izrazu ili dijalogu: 600)
+REČNIK PORTALA: 1377 stavki (izraz 761, reč 547, dijalog 69)
+  pokrivenih lema: 1126 (kao glavna reč stavke: 513, samo u izrazu ili dijalogu: 613)
 
 1) POKRIVENOST LEMA PO IZVORU
    izvor       |  sve leme: pokriveno       | bez funkcijskih: pokriveno | udeo pokrivenih reči u tekstu
-   lingua      |   462 /   841  54.9% |   398 /   762  52.2% |  88.2%
-   gutenberg   |   514 /  1554  33.1% |   441 /  1443  30.6% |  77.5%
-   infobooks   |   950 / 13235   7.2% |   876 / 13041   6.7% |  75.2%
-   ukupno      |   973 / 13387   7.3% |   899 / 13193   6.8% |  75.3%
+   lingua      |   465 /   841  55.3% |   401 /   762  52.6% |  88.3%
+   gutenberg   |   517 /  1554  33.3% |   444 /  1443  30.8% |  77.5%
+   infobooks   |   962 / 13235   7.3% |   888 / 13041   6.8% |  75.2%
+   ukupno      |   985 / 13387   7.4% |   911 / 13193   6.9% |  75.4%
    (udeo pokrivenih reči u tekstu: koliki deo svih reči u tekstu ima lemu koja je u rečniku portala)
 
 2) NAJČEŠĆE LEME (po zbirnoj učestalosti)
    sve leme         prvih  100: pokriveno   98  98.0%
-   sve leme         prvih  500: pokriveno  361  72.2%
-   sve leme         prvih 1000: pokriveno  521  52.1%
+   sve leme         prvih  500: pokriveno  363  72.6%
+   sve leme         prvih 1000: pokriveno  524  52.4%
    bez funkcijskih  prvih  100: pokriveno   91  91.0%
-   bez funkcijskih  prvih  500: pokriveno  331  66.2%
-   bez funkcijskih  prvih 1000: pokriveno  477  47.7%
-   lingua           prvih  500 punoznačnih u tom izvoru: pokriveno  324  64.8%
-   gutenberg        prvih  500 punoznačnih u tom izvoru: pokriveno  277  55.4%
-   infobooks        prvih  500 punoznačnih u tom izvoru: pokriveno  270  54.0%
+   bez funkcijskih  prvih  500: pokriveno  333  66.6%
+   bez funkcijskih  prvih 1000: pokriveno  480  48.0%
+   lingua           prvih  500 punoznačnih u tom izvoru: pokriveno  326  65.2%
+   gutenberg        prvih  500 punoznačnih u tom izvoru: pokriveno  278  55.6%
+   infobooks        prvih  500 punoznačnih u tom izvoru: pokriveno  271  54.2%
 
-3) PUNOZNAČNE LEME KOJE NEDOSTAJU, po zbirnoj učestalosti (prvih 300 od 12294)
+3) PUNOZNAČNE LEME KOJE NEDOSTAJU, po zbirnoj učestalosti (prvih 300 od 12282)
    rang  lema                   vrsta        lingua  gutenberg  infobooks
       1. verbe                  NOM                        115          3
       2. apercevoir             VER                         91        436
@@ -134,205 +134,205 @@ REČNIK PORTALA: 1341 stavki (izraz 725, reč 547, dijalog 69)
      99. installer              VER               3          4         73
     100. ressembler             VER               2          6        140
     101. vrai                   ADJ                          7        421
-    102. dur                    ADJ               3          3        105
-    103. suivant                ADJ                         12        161
-    104. amuser                 VER               3          3         99
-    105. doute                  NOM               1          5        336
-    106. campagne               NOM               4                    72
-    107. peine                  NOM               1                   575
-    108. gentil                 ADJ               4                    64
-    109. reprendre              VER                          4        543
-    110. étudier                VER               3          4         32
-    111. corde                  NOM                         13         90
-    112. éclater                VER                         13         85
-    113. futur                  NOM                         14         35
-    114. espérer                VER               2          4        188
-    115. parole                 NOM                          7        375
-    116. hâte                   NOM               3          3         65
-    117. arrivée                NOM               2          5        135
-    118. obliger                VER                         11        176
-    119. soulier                NOM                         13         70
-    120. visage                 NOM               1          4        347
-    121. apprendre              VER                          7        366
-    122. auberge                NOM                         13         65
-    123. ancien                 ADJ               3          1        138
-    124. parce                  ADV               1          4        327
-    125. eh                     ONO                         11        148
-    126. peut-être              ADV                          6        392
-    127. piano                  NOM               4                     9
-    128. tant                   ADV                          3        537
-    129. plaisir                NOM                          7        337
-    130. allemand               NOM               4                     5
-    131. lorrain                ADJ               4                      
-    132. quiche                 NOM               4                      
-    133. tirer                  VER                          4        477
-    134. accompagner            VER               1          7        152
-    135. important              ADJ               3          1        108
-    136. idée                   NOM               1          2        394
-    137. langue                 NOM               2          3        167
-    138. complément             NOM                         13          2
-    139. ais                    NOM                         13           
-    140. presque                ADV               1          2        373
-    141. surtout                ADV               2          3        144
-    142. histoire               NOM               1          3        313
-    143. tendre                 VER                          9        184
-    144. franc                  ADJ                         12         30
-    145. promettre              VER               1          6        157
-    146. louer                  VER               1          8         45
-    147. chemin                 NOM                          6        310
-    148. joie                   NOM                          7        259
-    149. durer                  VER               2          4         64
-    150. instant                NOM                          1        550
-    151. centre                 NOM               3          1         41
-    152. bête                   NOM                          9        152
-    153. harpe                  NOM                         12          3
-    154. signor                 NOM                         12          2
-    155. parfois                ADV               3                    86
-    156. autant                 ADV                          6        289
-    157. chanter                VER               1          6        117
-    158. glace                  NOM               3                    75
-    159. costume                NOM               2          4         43
-    160. également              ADV               3                    72
-    161. devenir                VER                                   580
-    162. jeter                  VER                          1        529
-    163. différent              ADJ               2          2        133
-    164. vendre                 VER                         10         74
-    165. ordre                  NOM               2                   230
-    166. cheveu                 NOM               1          4        200
-    167. vieillard              NOM                          9        121
-    168. saluer                 VER                         10         63
-    169. canal                  NOM                         11         12
-    170. gâteau                 NOM               3                    48
-    171. aussitôt               ADV                          4        357
-    172. prince                 NOM                                   555
-    173. raison                 NOM               1          1        335
-    174. craindre               VER               1          3        234
-    175. habitude               NOM               2          2        114
-    176. élève                  NOM               2          3         63
-    177. société                NOM                          9        103
-    178. roi                    NOM                                   549
-    179. accueillir             VER               3                    39
-    180. patte                  NOM                          9         99
-    181. décider                VER               2          1        153
-    182. général                NOM                          8        143
-    183. baigner                VER               3                    31
-    184. conduire               VER               1          3        220
-    185. attacher               VER                          7        188
-    186. secrétaire             NOM               3                    25
-    187. prompt                 ADJ                         10         34
-    188. écrier                 VER                                   527
-    189. épaule                 NOM                          7        178
-    190. comparaison            NOM                         10         29
-    191. raconter               VER                          6        225
-    192. bas                    ADJ                          2        422
-    193. second                 ADJ               1          5        103
-    194. milieu                 NOM                          4        322
-    195. affaire                NOM                          3        368
-    196. monument               NOM               3                     8
-    197. situer                 VER               2          2         78
-    198. adorable               ADJ               3                     7
-    199. larme                  NOM                          6        217
-    200. nourriture             NOM               2          2         76
-    201. sympathique            ADJ               3                     5
-    202. manière                NOM                          2        413
-    203. carotte                NOM               3                     3
-    204. déménager              VER               3                     3
-    205. salade                 NOM               3                     3
-    206. balader                VER               3                     2
-    207. fleuriste              NOM               3                     1
-    208. abricot                NOM               3                      
-    209. short                  NOM               3                      
-    210. télévision             NOM               3                      
-    211. sorte                  NOM                          4        305
-    212. impératif              ADJ                         10          4
-    213. obéir                  VER                          8        103
-    214. voyageur               NOM                          7        152
-    215. figure                 NOM                          4        296
-    216. pousser                VER                          3        343
-    217. force                  NOM                          2        391
-    218. artiste                NOM               1          6         22
-    219. endroit                NOM               1          1        270
-    220. malade                 ADJ                          7        136
-    221. hutte                  NOM                          9         34
-    222. rôle                   NOM                          9         33
-    223. prison                 NOM                          8         82
-    224. d'abord                ADV                          2        379
-    225. nombre                 NOM               1          3        158
-    226. riche                  ADJ                          7        128
-    227. demeure                NOM                          8         77
-    228. cependant              ADV               1                   304
-    229. peur                   NOM                          3        322
-    230. approcher              VER                          3        320
-    231. posséder               VER               2                   129
-    232. capitaine              NOM                                   466
-    233. bois                   NOM                          3        316
-    234. sonner                 VER               2                   125
-    235. doigt                  NOM               1          2        191
-    236. admirer                VER               2          1         69
-    237. soin                   NOM                          5        208
-    238. juif                   NOM                                   456
-    239. difficulté             NOM               2          1         67
-    240. disparaître            VER                          5        207
-    241. exprimer               VER                          7        105
-    242. membre                 NOM               2                   112
-    243. quantité               NOM                          8         53
-    244. expliquer              VER                          6        150
-    245. aise                   NOM               2                   108
-    246. conditionnel           ADJ                          9           
-    247. possessif              ADJ                          9           
-    248. lecture                NOM                          8         48
-    249. comte                  NOM                                   445
-    250. laine                  NOM               2          2          5
-    251. ah                     ONO                          6        144
-    252. or                     NOM                          2        338
-    253. poche                  NOM                          4        237
-    254. courage                NOM               1          2        159
-    255. pratique               ADJ               2          1         35
-    256. regard                 NOM                          2        324
-    257. vivement               ADV               1          2        153
-    258. cravate                NOM               2          1         33
-    259. demeurer               VER                          6        120
-    260. tranquille             ADJ                          6        120
-    261. kilomètre              NOM               2          1         29
-    262. rejoindre              VER               2                    71
-    263. province               NOM               2          1         21
-    264. moyen                  NOM               1                   239
-    265. commissaire            NOM                          8          8
-    266. maman                  NOM               1          3         84
-    267. pensée                 NOM                          2        302
-    268. négatif                ADJ                          8          2
-    269. couvrir                VER                          3        249
-    270. terminaison            NOM                          8           
-    271. métier                 NOM               2                    56
-    272. étude                  NOM               2                    55
-    273. lors                   ADV               2                    53
-    274. lunette                NOM               2                    52
-    275. bonheur                NOM                          3        242
-    276. corps                  NOM                          2        289
-    277. murmurer               VER                          5        140
-    278. station                NOM               2                    49
-    279. cour                   NOM                          4        187
-    280. travers                NOM                          2        286
-    281. lampe                  NOM               2                    46
-    282. préparer               VER                          5        135
-    283. nouvel                 ADJ               2                    44
-    284. fuite                  NOM                          7         35
-    285. état                   NOM                          2        283
-    286. condamner              VER                          6         84
-    287. brun                   ADJ               2                    42
-    288. étranger               NOM                          4        182
-    289. région                 NOM               2                    39
-    290. tantôt                 ADV                          4        179
-    291. pleurer                VER                          3        226
-    292. mur                    NOM               1                   204
-    293. rêve                   NOM                          5        125
-    294. intérieur              NOM               1          2        101
-    295. vêtement               NOM               1          2        100
-    296. scène                  NOM                          5        120
-    297. type                   NOM               2                    29
-    298. mécanicien             NOM               2                    27
-    299. vive                   ONO               1          2         96
-    300. linge                  NOM                          7         17
+    102. suivant                ADJ                         12        161
+    103. amuser                 VER               3          3         99
+    104. doute                  NOM               1          5        336
+    105. campagne               NOM               4                    72
+    106. peine                  NOM               1                   575
+    107. gentil                 ADJ               4                    64
+    108. reprendre              VER                          4        543
+    109. étudier                VER               3          4         32
+    110. corde                  NOM                         13         90
+    111. éclater                VER                         13         85
+    112. futur                  NOM                         14         35
+    113. espérer                VER               2          4        188
+    114. parole                 NOM                          7        375
+    115. hâte                   NOM               3          3         65
+    116. obliger                VER                         11        176
+    117. soulier                NOM                         13         70
+    118. visage                 NOM               1          4        347
+    119. apprendre              VER                          7        366
+    120. auberge                NOM                         13         65
+    121. ancien                 ADJ               3          1        138
+    122. parce                  ADV               1          4        327
+    123. eh                     ONO                         11        148
+    124. peut-être              ADV                          6        392
+    125. piano                  NOM               4                     9
+    126. tant                   ADV                          3        537
+    127. plaisir                NOM                          7        337
+    128. allemand               NOM               4                     5
+    129. lorrain                ADJ               4                      
+    130. quiche                 NOM               4                      
+    131. tirer                  VER                          4        477
+    132. accompagner            VER               1          7        152
+    133. important              ADJ               3          1        108
+    134. idée                   NOM               1          2        394
+    135. langue                 NOM               2          3        167
+    136. complément             NOM                         13          2
+    137. ais                    NOM                         13           
+    138. presque                ADV               1          2        373
+    139. surtout                ADV               2          3        144
+    140. histoire               NOM               1          3        313
+    141. tendre                 VER                          9        184
+    142. franc                  ADJ                         12         30
+    143. promettre              VER               1          6        157
+    144. louer                  VER               1          8         45
+    145. chemin                 NOM                          6        310
+    146. joie                   NOM                          7        259
+    147. durer                  VER               2          4         64
+    148. instant                NOM                          1        550
+    149. centre                 NOM               3          1         41
+    150. bête                   NOM                          9        152
+    151. harpe                  NOM                         12          3
+    152. signor                 NOM                         12          2
+    153. parfois                ADV               3                    86
+    154. autant                 ADV                          6        289
+    155. chanter                VER               1          6        117
+    156. glace                  NOM               3                    75
+    157. costume                NOM               2          4         43
+    158. également              ADV               3                    72
+    159. devenir                VER                                   580
+    160. jeter                  VER                          1        529
+    161. différent              ADJ               2          2        133
+    162. vendre                 VER                         10         74
+    163. ordre                  NOM               2                   230
+    164. cheveu                 NOM               1          4        200
+    165. vieillard              NOM                          9        121
+    166. saluer                 VER                         10         63
+    167. canal                  NOM                         11         12
+    168. gâteau                 NOM               3                    48
+    169. aussitôt               ADV                          4        357
+    170. prince                 NOM                                   555
+    171. raison                 NOM               1          1        335
+    172. craindre               VER               1          3        234
+    173. habitude               NOM               2          2        114
+    174. élève                  NOM               2          3         63
+    175. société                NOM                          9        103
+    176. roi                    NOM                                   549
+    177. accueillir             VER               3                    39
+    178. patte                  NOM                          9         99
+    179. décider                VER               2          1        153
+    180. général                NOM                          8        143
+    181. baigner                VER               3                    31
+    182. conduire               VER               1          3        220
+    183. attacher               VER                          7        188
+    184. secrétaire             NOM               3                    25
+    185. prompt                 ADJ                         10         34
+    186. écrier                 VER                                   527
+    187. épaule                 NOM                          7        178
+    188. comparaison            NOM                         10         29
+    189. raconter               VER                          6        225
+    190. bas                    ADJ                          2        422
+    191. second                 ADJ               1          5        103
+    192. milieu                 NOM                          4        322
+    193. affaire                NOM                          3        368
+    194. monument               NOM               3                     8
+    195. situer                 VER               2          2         78
+    196. adorable               ADJ               3                     7
+    197. larme                  NOM                          6        217
+    198. nourriture             NOM               2          2         76
+    199. sympathique            ADJ               3                     5
+    200. manière                NOM                          2        413
+    201. carotte                NOM               3                     3
+    202. déménager              VER               3                     3
+    203. salade                 NOM               3                     3
+    204. balader                VER               3                     2
+    205. fleuriste              NOM               3                     1
+    206. abricot                NOM               3                      
+    207. short                  NOM               3                      
+    208. télévision             NOM               3                      
+    209. sorte                  NOM                          4        305
+    210. impératif              ADJ                         10          4
+    211. obéir                  VER                          8        103
+    212. voyageur               NOM                          7        152
+    213. figure                 NOM                          4        296
+    214. pousser                VER                          3        343
+    215. force                  NOM                          2        391
+    216. artiste                NOM               1          6         22
+    217. endroit                NOM               1          1        270
+    218. malade                 ADJ                          7        136
+    219. hutte                  NOM                          9         34
+    220. rôle                   NOM                          9         33
+    221. prison                 NOM                          8         82
+    222. d'abord                ADV                          2        379
+    223. nombre                 NOM               1          3        158
+    224. riche                  ADJ                          7        128
+    225. demeure                NOM                          8         77
+    226. cependant              ADV               1                   304
+    227. peur                   NOM                          3        322
+    228. approcher              VER                          3        320
+    229. posséder               VER               2                   129
+    230. capitaine              NOM                                   466
+    231. bois                   NOM                          3        316
+    232. sonner                 VER               2                   125
+    233. doigt                  NOM               1          2        191
+    234. admirer                VER               2          1         69
+    235. soin                   NOM                          5        208
+    236. juif                   NOM                                   456
+    237. difficulté             NOM               2          1         67
+    238. disparaître            VER                          5        207
+    239. exprimer               VER                          7        105
+    240. membre                 NOM               2                   112
+    241. quantité               NOM                          8         53
+    242. expliquer              VER                          6        150
+    243. aise                   NOM               2                   108
+    244. conditionnel           ADJ                          9           
+    245. possessif              ADJ                          9           
+    246. lecture                NOM                          8         48
+    247. comte                  NOM                                   445
+    248. laine                  NOM               2          2          5
+    249. ah                     ONO                          6        144
+    250. or                     NOM                          2        338
+    251. poche                  NOM                          4        237
+    252. courage                NOM               1          2        159
+    253. pratique               ADJ               2          1         35
+    254. regard                 NOM                          2        324
+    255. vivement               ADV               1          2        153
+    256. cravate                NOM               2          1         33
+    257. demeurer               VER                          6        120
+    258. tranquille             ADJ                          6        120
+    259. kilomètre              NOM               2          1         29
+    260. rejoindre              VER               2                    71
+    261. province               NOM               2          1         21
+    262. moyen                  NOM               1                   239
+    263. commissaire            NOM                          8          8
+    264. maman                  NOM               1          3         84
+    265. pensée                 NOM                          2        302
+    266. négatif                ADJ                          8          2
+    267. couvrir                VER                          3        249
+    268. terminaison            NOM                          8           
+    269. métier                 NOM               2                    56
+    270. étude                  NOM               2                    55
+    271. lors                   ADV               2                    53
+    272. lunette                NOM               2                    52
+    273. bonheur                NOM                          3        242
+    274. corps                  NOM                          2        289
+    275. murmurer               VER                          5        140
+    276. station                NOM               2                    49
+    277. cour                   NOM                          4        187
+    278. travers                NOM                          2        286
+    279. lampe                  NOM               2                    46
+    280. préparer               VER                          5        135
+    281. nouvel                 ADJ               2                    44
+    282. fuite                  NOM                          7         35
+    283. état                   NOM                          2        283
+    284. condamner              VER                          6         84
+    285. brun                   ADJ               2                    42
+    286. étranger               NOM                          4        182
+    287. région                 NOM               2                    39
+    288. tantôt                 ADV                          4        179
+    289. pleurer                VER                          3        226
+    290. mur                    NOM               1                   204
+    291. rêve                   NOM                          5        125
+    292. intérieur              NOM               1          2        101
+    293. vêtement               NOM               1          2        100
+    294. scène                  NOM                          5        120
+    295. type                   NOM               2                    29
+    296. mécanicien             NOM               2                    27
+    297. vive                   ONO               1          2         96
+    298. linge                  NOM                          7         17
+    299. cacher                 VER                          2        264
+    300. mathématique           NOM               2                    24
 
 4) FUNKCIJSKE LEME KOJE NEDOSTAJU (120), po zbirnoj učestalosti
    lorsque (CON), toi (PRO:per), cela (PRO:dem), autres (PRO:ind), eux (PRO:per), dont (PRO:rel), ni (CON), celle (PRO:dem), l'un (PRO:ind), ceux (PRO:dem), celui (PRO:dem), rez (PRE), d'autres (ADJ:ind), nôtre (PRO:pos), puisque (CON), malgré (PRE), auprès (PRE), parmi (PRE), aucun (ADJ:ind), chacun (PRO:ind), certains (ADJ:ind), l'une (PRO:ind), lui-même (PRO:per), laquelle (PRO:rel), grâce (PRE), quoique (CON), dès (PRE), sauf (PRE), quelles (ADJ:int), aucune (ADJ:ind), lequel (PRO:rel), certaines (ADJ:ind), tienne (PRO:pos), miennes (PRO:pos), selon (PRE), celui-ci (PRO:dem), tel (ADJ:ind), hors (PRE), telle (ADJ:ind), sienne (PRO:pos), celles (PRO:dem), vôtre (PRO:pos), moi-même (PRO:per), par-dessus (PRE), elle-même (PRO:per), mienne (PRO:pos), auquel (PRO:rel), mien (PRO:pos), uns (PRO:ind), ceci (PRO:dem), sien (PRO:pos), sinon (CON), siens (PRO:pos), celle-ci (PRO:dem), toi-même (PRO:per), nul (ADJ:ind), quelques-uns (PRO:ind), miens (PRO:pos), lesquels (PRO:rel), nôtres (PRO:pos), vôtres (PRO:pos), envers (PRE), durant (PRE), siennes (PRO:pos), tien (PRO:pos), tiennes (PRO:pos), eux-mêmes (PRO:per), excepté (PRE), lesquelles (PRO:rel), nulle (ADJ:ind), duquel (PRO:rel), chacune (PRO:ind), soi (PRO:per), telles (ADJ:ind), auxquelles (PRO:rel), vous-même (PRO:per), ceux-ci (PRO:dem), tels (ADJ:ind), celui-là (PRO:dem), auxquels (PRO:rel), …
