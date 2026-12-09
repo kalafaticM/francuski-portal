@@ -10,15 +10,25 @@ function esc(s) {
 
 // ── SITUACIJE ───────────────────────────────────────────
 // Polja opis, zasto i objasnjenje su HTML (sadrže <em>, <strong>); ostalo je običan tekst.
-function renderKartica(k, sit, stavke, cls) {
+// Kartice „fraze“ sa više od PRAG stavki prikazuju prvih VIDLJIVO (skriva se bar 3); ostale su u
+// stranici, ali sakrivene (klasa tr-vise) dok se ne klikne „Prikaži još (N)“. Do PRAG stavki: cela kartica.
+const VIDLJIVO = 8, PRAG = 10;
+
+function renderKartica(k, sit, stavke, cls, sid) {
   const st = stavke.filter(s => s.odeljak === k.odeljak);
   let body = '';
   if (k.vrsta === 'dijalog') {
     body = `<div class="dialogue">${st.map(s =>
       `<div class="dl-line"><span class="dl-who${s.strana === 'b' ? ' b' : ''}">${esc(s.govornik)}</span><div class="dl-content"><div class="dl-fr">${esc(s.fr)}</div><div class="dl-sr">${esc(s.sr)}</div></div></div>`).join('')}</div>`;
   } else if (k.vrsta === 'fraze') {
-    body = `<table class="phrase-table">${st.map(s =>
-      `<tr><td class="fr-cell">${esc(s.fr)}</td><td class="sr-cell">${esc(s.sr)}</td></tr>`).join('')}</table>`;
+    const skriveno = st.length > PRAG ? st.length - VIDLJIVO : 0;
+    const id = `fraze-${sid}-${k.odeljak}`;
+    body = `<table class="phrase-table"${skriveno ? ` id="${esc(id)}"` : ''}>${st.map((s, i) =>
+      `<tr${skriveno && i >= VIDLJIVO ? ' class="tr-vise"' : ''}><td class="fr-cell">${esc(s.fr)}</td><td class="sr-cell">${esc(s.sr)}</td></tr>`).join('')}</table>`;
+    if (skriveno) {
+      body += `<button type="button" class="vbtn vise-btn" aria-expanded="false" aria-controls="${esc(id)}" data-skriveno="${skriveno}">Prikaži još (${skriveno})</button>`;
+      cls += ' skraceno';
+    }
   } else if (k.vrsta === 'pojmovi') {
     body = `<div class="vocab-grid">${st.map(s =>
       `<div class="vocab-item"><div class="vocab-fr">${esc(s.fr)}</div><div class="vocab-sr">${esc(s.sr)}</div></div>`).join('')}</div>`;
@@ -37,8 +47,8 @@ function renderSituacije() {
     for (const [sid, sit] of Object.entries(t.situacije || {})) {
       const stavke = t.stavke.filter(s => s.situacija === sid);
       const delovi = sit.raspored.map(r => r.red
-        ? `<div class="grid-2">${r.red.map(k => renderKartica(k, sit, stavke, 'card')).join('')}</div>`
-        : renderKartica(r, sit, stavke, 'card-full')).join('');
+        ? `<div class="grid-2">${r.red.map(k => renderKartica(k, sit, stavke, 'card', sid)).join('')}</div>`
+        : renderKartica(r, sit, stavke, 'card-full', sid)).join('');
       html += `<div class="situation${prva ? ' active' : ''}" id="${esc(sid)}"><div class="sit-header"><div class="sit-icon">${esc(sit.ikona)}</div><div><h2>${esc(sit.naslov)}</h2><p>${sit.opis}</p></div></div>${delovi}</div>`;
       prva = false;
     }
@@ -46,6 +56,22 @@ function renderSituacije() {
   document.getElementById('vokabular').insertAdjacentHTML('beforebegin', html);
 }
 renderSituacije();
+
+// „Prikaži još (N)“ / „Prikaži manje“: isto za sve situacije
+document.addEventListener('click', e => {
+  const b = e.target.closest && e.target.closest('.vise-btn');
+  if (!b) return;
+  const kartica = b.closest('.skraceno');
+  const otvori = b.getAttribute('aria-expanded') !== 'true';
+  kartica.classList.toggle('prosireno', otvori);
+  b.setAttribute('aria-expanded', String(otvori));
+  b.textContent = otvori ? 'Prikaži manje' : `Prikaži još (${b.dataset.skriveno})`;
+  // u redu sa dve kartice: proširena raste, druga ostaje gore u svojoj visini
+  const red = kartica.parentElement;
+  if (red.classList.contains('grid-2')) red.classList.toggle('ima-prosireno', !!red.querySelector('.prosireno'));
+  // posle „Prikaži manje“ vrati pogled na karticu ako je njen vrh iznad ekrana
+  if (!otvori && kartica.getBoundingClientRect().top < 0 && kartica.scrollIntoView) kartica.scrollIntoView({ block: 'start' });
+});
 
 // ── NAVIGATION ──────────────────────────────────────────
 function show(id, btn) {

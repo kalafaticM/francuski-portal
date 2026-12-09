@@ -8,7 +8,7 @@
       "fr": "Bonjour ! Qu'est-ce que je vous sers ?",
       "sr": "Dobar dan! Šta vam poslužujem?",
       "tip": "dijalog",
-      "nivo": "B2",
+      "nivo": "A2",
       "napomena": "",
       "situacija": "kafic",
       "odeljak": "k1",
@@ -19,7 +19,7 @@
     },
     {
       "fr": "Bonjour ! Je voudrais un café crème, s'il vous plaît.",
-      "sr": "Dobar dan! Hteo/htela bih kafé krem, molim vas.",
+      "sr": "Dobar dan! Hteo/htela bih belu kafu (café crème), molim vas.",
       "tip": "dijalog",
       "nivo": "A2",
       "napomena": "",
@@ -174,7 +174,7 @@
       "fr": "Avez-vous du wifi ?",
       "sr": "Imate li wifi?",
       "tip": "izraz",
-      "nivo": "B2",
+      "nivo": "A2",
       "napomena": "",
       "situacija": "kafic",
       "odeljak": "k2",
@@ -1724,6 +1724,248 @@
       "izvor": [
         "portal"
       ]
+    },
+    {
+      "fr": "Un thé au citron, sans sucre, s'il vous plaît.",
+      "sr": "Čaj sa limunom, bez šećera, molim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Obrazac: piće + au/à la (ukus) ili sans (bez dodatka).",
+      "situacija": "kafic",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez me donner un peu plus de sucre ?",
+      "sr": "Možete li mi dati još malo šećera?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Avec un peu de lait, s'il vous plaît.",
+      "sr": "Sa malo mleka, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le lait à part, s'il vous plaît.",
+      "sr": "Mleko posebno, molim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Avec des glaçons, s'il vous plaît.",
+      "sr": "Sa ledom, molim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Sans glaçons, s'il vous plaît.",
+      "sr": "Bez leda, molim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Un double expresso, s'il vous plaît.",
+      "sr": "Dupli espreso, molim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous avez du lait végétal ?",
+      "sr": "Imate li biljno mleko?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pourriez-vous le réchauffer, s'il vous plaît ?",
+      "sr": "Možete li to da podgrejete, molim?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Učtiviji oblik od „Vous pouvez…“.",
+      "situacija": "kafic",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous avez des infusions ?",
+      "sr": "Imate li biljne čajeve?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„Infusion“ je biljni čaj, „thé“ je pravi čaj.",
+      "situacija": "kafic",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Qu'est-ce que vous me conseillez ?",
+      "sr": "Šta mi preporučujete?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Un croissant et un jus d'orange, s'il vous plaît.",
+      "sr": "Kroasan i sok od pomorandže, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je prends un sandwich jambon-fromage.",
+      "sr": "Uzeću sendvič sa šunkom i sirom.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Une bière pression, s'il vous plaît.",
+      "sr": "Točeno pivo, molim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„Un demi“ je malo točeno pivo (0,25 l).",
+      "proveri": true,
+      "situacija": "kafic",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Un verre de vin rouge, s'il vous plaît.",
+      "sr": "Čašu crnog vina, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a une prise pour recharger mon téléphone ?",
+      "sr": "Ima li utičnice za punjenje telefona?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux m'asseoir ici ?",
+      "sr": "Mogu li da sednem ovde?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kafic",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Au comptoir, c'est moins cher ?",
+      "sr": "Da li je za šankom jeftinije?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "U mnogim kafićima su cene različite za šank, salu i terasu.",
+      "proveri": true,
+      "situacija": "kafic",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je règle au comptoir ?",
+      "sr": "Plaćam za šankom?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„Régler“ znači platiti.",
+      "situacija": "kafic",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous fermez à quelle heure ?",
+      "sr": "Do kada radite?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Doslovno: u koliko sati zatvarate.",
+      "situacija": "kafic",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
     }
   ],
   "situacije": {
@@ -1766,6 +2008,25 @@
           ]
         },
         {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "🍋 Prilagodi porudžbinu",
+              "odeljak": "k7"
+            },
+            {
+              "vrsta": "fraze",
+              "naslov": "🥐 Piće i hrana",
+              "odeljak": "k8"
+            }
+          ]
+        },
+        {
+          "vrsta": "fraze",
+          "naslov": "🪑 Oko stola i plaćanje",
+          "odeljak": "k9"
+        },
+        {
           "vrsta": "greske",
           "naslov": "⚠️ Tipične greške",
           "odeljak": "k4"
@@ -1789,7 +2050,7 @@
           {
             "pogresno": "Un café avec lait.",
             "ispravno": "Un café au lait / Un café crème.",
-            "objasnjenje": "Upotreba predloga: „au lait\" (s mlekom), ne „avec lait\" bez člana."
+            "objasnjenje": "Kafa s mlekom se u kafiću obično naručuje kao „un café crème“ ili „un café au lait“. „Avec lait“ bez člana ne zvuči prirodno."
           },
           {
             "pogresno": "Donnez-moi l'addition.",
