@@ -562,6 +562,438 @@
       "izvor": [
         "portal"
       ]
+    },
+    {
+      "fr": "Qu'est-ce que tu fais le week-end ?",
+      "sr": "šta radiš vikendom?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Qu'est-ce que tu aimes faire ?",
+      "sr": "šta voliš da radiš?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "J'aime lire.",
+      "sr": "volim da čitam.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Posle „aimer“ ide infinitiv.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je fais du sport.",
+      "sr": "bavim se sportom.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Sport se kaže sa „faire du/de la/des“: faire du tennis, faire de la natation.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je joue au football.",
+      "sr": "igram fudbal.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Igra ili sport: „jouer au“; instrument: „jouer du“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je joue de la guitare.",
+      "sr": "sviram gitaru.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Instrument: „jouer du / de la“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je fais du vélo.",
+      "sr": "vozim bicikl.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vais courir.",
+      "sr": "idem da trčim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je sais nager.",
+      "sr": "znam da plivam.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On se promène ?",
+      "sr": "hoćemo li u šetnju?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Glagol „se promener“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Tu veux venir au cinéma ?",
+      "sr": "hoćeš li da dođeš u bioskop?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On se retrouve à quelle heure ?",
+      "sr": "u koliko sati se nalazimo?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On se retrouve devant le cinéma.",
+      "sr": "nalazimo se ispred bioskopa.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je suis libre samedi.",
+      "sr": "slobodan sam u subotu.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je ne suis pas libre ce soir.",
+      "sr": "nisam slobodan večeras.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ça te dit ?",
+      "sr": "da li ti se ide? da li ti se sviđa ideja?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "Neformalno; doslovno „da li ti to nešto govori?“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quel film passe ce soir ?",
+      "sr": "koji film se daje večeras?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le film commence à quelle heure ?",
+      "sr": "u koliko sati počinje film?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Deux places pour la séance de vingt heures, s'il vous plaît.",
+      "sr": "dve karte za projekciju u 20 časova, molim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„Une place“ je i mesto i ulaznica.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il y a un tarif réduit ?",
+      "sr": "ima li snižena cena (karte)?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "tarif étudiant",
+      "sr": "studentska cena",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Le tarif étudiant est de cinq euros.",
+        "sr": "Studentska cena je pet evra."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "L'entrée est gratuite ?",
+      "sr": "da li je ulaz besplatan?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est quel prix pour un enfant ?",
+      "sr": "koliko košta za dete?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la séance",
+      "sr": "projekcija, termin",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "Ženskog je roda; kaže se za bioskop i druge termine.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le film",
+      "sr": "film",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai vu un très bon film.",
+        "sr": "Gledao sam veoma dobar film."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la série",
+      "sr": "serija",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le livre",
+      "sr": "knjiga",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je lis un livre.",
+        "sr": "Čitam knjigu."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la musique",
+      "sr": "muzika",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la chanson",
+      "sr": "pesma",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le sport",
+      "sr": "sport",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le football",
+      "sr": "fudbal",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Skraćeno: „le foot“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le tennis",
+      "sr": "tenis",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la natation",
+      "sr": "plivanje",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le vélo",
+      "sr": "bicikl",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la promenade",
+      "sr": "šetnja",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "„Faire une promenade“ = prošetati.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la sortie",
+      "sr": "izlazak; izlaz",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "„Une sortie au cinéma“ = izlazak u bioskop.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "voyager",
+      "sr": "putovati",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "cuisiner",
+      "sr": "kuvati",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "se détendre",
+      "sr": "opustiti se",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "les jeux vidéo",
+      "sr": "video igre",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Jednina: „un jeu vidéo“; „vidéo“ se ne menja.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le jeu",
+      "sr": "igra",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Množina: „les jeux“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "se retrouver",
+      "sr": "naći se, sastati se",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
     }
   ]
 }

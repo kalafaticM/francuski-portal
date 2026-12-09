@@ -215,7 +215,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "kupovina",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -227,7 +227,7 @@
       "nivo": "A2",
       "napomena": "Manji broj je „la taille en dessous“.",
       "situacija": "kupovina",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -239,7 +239,7 @@
       "nivo": "A2",
       "napomena": "Za veličinu se koristi glagol „faire“: „Je fais du 38.“",
       "situacija": "kupovina",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -251,7 +251,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "kupovina",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -263,7 +263,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "kupovina",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -299,7 +299,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "kupovina",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -311,7 +311,7 @@
       "nivo": "A1",
       "napomena": "Kese se u Francuskoj uglavnom plaćaju.",
       "situacija": "kupovina",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -359,7 +359,7 @@
       "nivo": "A2",
       "napomena": "Sačuvaj ga: bez njega obično nema zamene ni povraćaja novca.",
       "situacija": "kupovina",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -383,7 +383,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "kupovina",
-      "odeljak": "k5",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -395,7 +395,7 @@
       "nivo": "A1",
       "napomena": "Na pijaci je uobičajeno pitati pre nego što probaš.",
       "situacija": "kupovina",
-      "odeljak": "k5",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -407,7 +407,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "kupovina",
-      "odeljak": "k6",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -419,7 +419,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "kupovina",
-      "odeljak": "k6",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -431,7 +431,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "kupovina",
-      "odeljak": "k6",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -443,7 +443,7 @@
       "nivo": "A1",
       "napomena": "Učtiv način da odbiješ kupovinu.",
       "situacija": "kupovina",
-      "odeljak": "k6",
+      "odeljak": "k5",
       "izvor": [
         "autor"
       ]
@@ -455,7 +455,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "kupovina",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -467,7 +467,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "kupovina",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -479,7 +479,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "kupovina",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -491,7 +491,7 @@
       "nivo": "A2",
       "napomena": "Prodavac će tada obično ponuditi da upakuje.",
       "situacija": "kupovina",
-      "odeljak": "k6",
+      "odeljak": "k5",
       "izvor": [
         "autor"
       ]
@@ -503,7 +503,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "kupovina",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -515,7 +515,7 @@
       "nivo": "A2",
       "napomena": "Cenjkanje je uobičajeno na buvljaku (marché aux puces), a u prodavnicama retko.",
       "situacija": "kupovina",
-      "odeljak": "k6",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -527,7 +527,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "kupovina",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -1155,6 +1155,510 @@
       "izvor": [
         "portal"
       ]
+    },
+    {
+      "fr": "la chemise",
+      "sr": "košulja",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le pantalon",
+      "sr": "pantalone",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Jednina u francuskom: „un pantalon“.",
+      "situacija": "kupovina",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la robe",
+      "sr": "haljina",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la jupe",
+      "sr": "suknja",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le pull",
+      "sr": "džemper, pulover",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le manteau",
+      "sr": "kaput",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le t-shirt",
+      "sr": "majica",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "les chaussures",
+      "sr": "cipele",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Obično u množini; jednina: „une chaussure“.",
+      "situacija": "kupovina",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "les chaussettes",
+      "sr": "čarape",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux l'essayer ?",
+      "sr": "mogu li da probam?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Uči se kao pristojan zahtev, umesto „Je veux essayer“.",
+      "situacija": "kupovina",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est trop long.",
+      "sr": "predugačko je.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est trop court.",
+      "sr": "prekratko je.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous avez la taille en dessous ?",
+      "sr": "imate li manji broj?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ça me va. Je le prends.",
+      "sr": "odgovara mi. Uzimam ga.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est à qui le tour ?",
+      "sr": "ko je na redu?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Kaže se kad čekaš u redu na pijaci ili u pekari.",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Une baguette, s'il vous plaît.",
+      "sr": "jedan baget, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Bageta je ženskog roda: „une baguette“.",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Un demi-kilo de fraises, s'il vous plaît.",
+      "sr": "pola kilograma jagoda, molim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Deux cents grammes de jambon, s'il vous plaît.",
+      "sr": "dvesta grama šunke, molim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Une douzaine d'œufs, s'il vous plaît.",
+      "sr": "tuce jaja, molim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est frais ?",
+      "sr": "je li sveže?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est bio ?",
+      "sr": "je li organsko?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ça vient d'où ?",
+      "sr": "odakle je to?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous en avez des plus mûrs ?",
+      "sr": "imate li zrelijih?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "Pitanje za voće; „mûr“ je zreo.",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Et avec ça ?",
+      "sr": "još nešto uz to?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Pitanje prodavca; odgovor: „Ce sera tout, merci.“",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ce sera tout, merci.",
+      "sr": "to je sve, hvala.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le fruit",
+      "sr": "voće (jedan plod)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Množina „les fruits“ je voće uopšte.",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le légume",
+      "sr": "povrće (jedna vrsta)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Množina „les légumes“ je povrće uopšte.",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la pomme de terre",
+      "sr": "krompir",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le pain",
+      "sr": "hleb",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le lait",
+      "sr": "mleko",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je peux payer par carte ?",
+      "sr": "mogu li da platim karticom?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous acceptez les cartes ?",
+      "sr": "primate li kartice?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous avez la monnaie sur 50 euros ?",
+      "sr": "imate li sitno za 50 evra?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je n'ai pas de monnaie.",
+      "sr": "nemam sitno.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Gardez la monnaie.",
+      "sr": "zadržite kusur.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le terminal ne marche pas.",
+      "sr": "terminal za kartice ne radi.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais un remboursement.",
+      "sr": "hteo bih povraćaj novca.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais l'échanger contre une autre taille.",
+      "sr": "hteo bih da ga zamenim za drugu veličinu.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "J'ai gardé le ticket.",
+      "sr": "sačuvao sam račun.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je l'ai acheté hier.",
+      "sr": "kupio sam ga juče.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il manque un bouton.",
+      "sr": "fali dugme.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "kupovina",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la monnaie",
+      "sr": "kusur, sitan novac",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "„La monnaie“ je i kusur i sitniš.",
+      "situacija": "kupovina",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
     }
   ],
   "situacije": {
@@ -1186,15 +1690,25 @@
           "red": [
             {
               "vrsta": "fraze",
-              "naslov": "💬 Molbe i pitanja",
-              "odeljak": "k5"
+              "naslov": "👕 Odeća i veličine",
+              "odeljak": "k7"
             },
             {
               "vrsta": "fraze",
-              "naslov": "🗣️ Odgovori, reakcije i problemi",
-              "odeljak": "k6"
+              "naslov": "🥖 Pijaca i hrana",
+              "odeljak": "k8"
             }
           ]
+        },
+        {
+          "vrsta": "fraze",
+          "naslov": "💬 U prodavnici — razno",
+          "odeljak": "k5"
+        },
+        {
+          "vrsta": "fraze",
+          "naslov": "💶 Plaćanje, povraćaj i reklamacije",
+          "odeljak": "k9"
         },
         {
           "vrsta": "greske",

@@ -75,14 +75,18 @@
   "centre-ville",
   "chaise",
   "chambre",
+  "chanson",
   "chaque",
   "chargeur",
   "chat",
   "chauffage",
+  "chaussettes",
+  "chaussures",
   "chaîne",
   "check-in",
   "check-out",
   "chef-d'œuvre",
+  "chemise",
   "chez",
   "chien",
   "chirurgien",
@@ -121,6 +125,7 @@
   "crédit",
   "cuir",
   "cuisine",
+  "cuisiner",
   "cv",
   "cybersécurité",
   "cœur",
@@ -157,6 +162,7 @@
   "déjà",
   "démission",
   "dépenser",
+  "détendre",
   "emballer",
   "embouteillage",
   "emploi",
@@ -180,11 +186,13 @@
   "fermer",
   "festival",
   "fille",
+  "film",
   "fils",
   "finir",
   "fièvre",
   "fleur",
   "flore",
+  "football",
   "formation",
   "forêt",
   "fracture",
@@ -193,6 +201,7 @@
   "fraîche",
   "fromage",
   "fromagerie",
+  "fruit",
   "frère",
   "félicitations",
   "février",
@@ -229,6 +238,7 @@
   "janvier",
   "jardin",
   "jaune",
+  "jeu",
   "jeudi",
   "jeune",
   "jouer",
@@ -237,8 +247,10 @@
   "journaliste",
   "juillet",
   "juin",
+  "jupe",
   "jusqu'à",
   "lac",
+  "lait",
   "leur",
   "leurs",
   "lever",
@@ -246,10 +258,12 @@
   "lit",
   "littérature",
   "livraison",
+  "livre",
   "locataire",
   "logiciel",
   "loyer",
   "lundi",
+  "légume",
   "ma",
   "mai",
   "main",
@@ -258,6 +272,7 @@
   "mais",
   "maison",
   "manifestation",
+  "manteau",
   "marché",
   "mardi",
   "mari",
@@ -280,8 +295,10 @@
   "mois",
   "mon",
   "monde",
+  "monnaie",
   "monsieur",
   "montagne",
+  "musique",
   "musée",
   "mère",
   "médaille",
@@ -289,6 +306,7 @@
   "médicament",
   "météo",
   "même",
+  "natation",
   "nausée",
   "navette",
   "neige",
@@ -316,7 +334,9 @@
   "ordonnance",
   "oreille",
   "ouvrir",
+  "pain",
   "panier",
+  "pantalon",
   "parapluie",
   "parc",
   "pardon",
@@ -355,11 +375,13 @@
   "printemps",
   "prix",
   "programmation",
+  "promenade",
   "promotion",
   "propriétaire",
   "prélèvement",
   "publicité",
   "puis",
+  "pull",
   "pâtisserie",
   "père",
   "péage",
@@ -386,12 +408,14 @@
   "rer",
   "retard",
   "retraite",
+  "retrouver",
   "rez-de-chaussée",
   "reçu",
   "rhume",
   "rib",
   "rien",
   "rivière",
+  "robe",
   "robot",
   "roman",
   "rose",
@@ -428,11 +452,13 @@
   "soleil",
   "son",
   "sondage",
+  "sortie",
   "sortir",
   "sous",
   "souvent",
   "spa",
   "spectacle",
+  "sport",
   "spécialité",
   "stage",
   "stagiaire",
@@ -441,9 +467,12 @@
   "supermarché",
   "surgelés",
   "syndicat",
+  "séance",
   "sécheresse",
   "séjour",
+  "série",
   "sœur",
+  "t-shirt",
   "ta",
   "table",
   "tableau",
@@ -453,6 +482,7 @@
   "tarif",
   "temps",
   "température",
+  "tennis",
   "terminus",
   "terrasse",
   "tes",
@@ -502,9 +532,11 @@
   "voleur",
   "vos",
   "votre",
+  "voyager",
   "vtc",
   "végétarien",
   "végétarienne",
+  "vélo",
   "week-end",
   "wifi",
   "yeux",
@@ -943,6 +975,9 @@
   "chambres": [
    "chambre"
   ],
+  "chansons": [
+   "chanson"
+  ],
   "chargeurs": [
    "chargeur"
   ],
@@ -955,8 +990,14 @@
   "chattes": [
    "chat"
   ],
+  "chaussette": [
+   "chaussettes"
+  ],
   "chaînes": [
    "chaîne"
+  ],
+  "chemises": [
+   "chemise"
   ],
   "chienne": [
    "chien"
@@ -1327,8 +1368,69 @@
   "cuirs": [
    "cuir"
   ],
+  "cuisina": [
+   "cuisiner"
+  ],
+  "cuisinaient": [
+   "cuisiner"
+  ],
+  "cuisinais": [
+   "cuisiner"
+  ],
+  "cuisinait": [
+   "cuisiner"
+  ],
+  "cuisinant": [
+   "cuisiner"
+  ],
+  "cuisine": [
+   "cuisiner"
+  ],
+  "cuisinent": [
+   "cuisiner"
+  ],
+  "cuisinera": [
+   "cuisiner"
+  ],
+  "cuisinerai": [
+   "cuisiner"
+  ],
+  "cuisinerais": [
+   "cuisiner"
+  ],
+  "cuisinerait": [
+   "cuisiner"
+  ],
+  "cuisineras": [
+   "cuisiner"
+  ],
+  "cuisinerons": [
+   "cuisiner"
+  ],
   "cuisines": [
-   "cuisine"
+   "cuisine",
+   "cuisiner"
+  ],
+  "cuisinez": [
+   "cuisiner"
+  ],
+  "cuisiniez": [
+   "cuisiner"
+  ],
+  "cuisinons": [
+   "cuisiner"
+  ],
+  "cuisiné": [
+   "cuisiner"
+  ],
+  "cuisinée": [
+   "cuisiner"
+  ],
+  "cuisinées": [
+   "cuisiner"
+  ],
+  "cuisinés": [
+   "cuisiner"
   ],
   "danses": [
    "danse"
@@ -1641,6 +1743,87 @@
   ],
   "dépensés": [
    "dépenser"
+  ],
+  "détend": [
+   "détendre"
+  ],
+  "détendaient": [
+   "détendre"
+  ],
+  "détendais": [
+   "détendre"
+  ],
+  "détendait": [
+   "détendre"
+  ],
+  "détendant": [
+   "détendre"
+  ],
+  "détende": [
+   "détendre"
+  ],
+  "détendent": [
+   "détendre"
+  ],
+  "détendes": [
+   "détendre"
+  ],
+  "détendez": [
+   "détendre"
+  ],
+  "détendiez": [
+   "détendre"
+  ],
+  "détendions": [
+   "détendre"
+  ],
+  "détendirent": [
+   "détendre"
+  ],
+  "détendis": [
+   "détendre"
+  ],
+  "détendit": [
+   "détendre"
+  ],
+  "détendons": [
+   "détendre"
+  ],
+  "détendra": [
+   "détendre"
+  ],
+  "détendrai": [
+   "détendre"
+  ],
+  "détendraient": [
+   "détendre"
+  ],
+  "détendrait": [
+   "détendre"
+  ],
+  "détendrez": [
+   "détendre"
+  ],
+  "détendrons": [
+   "détendre"
+  ],
+  "détends": [
+   "détendre"
+  ],
+  "détendu": [
+   "détendre"
+  ],
+  "détendue": [
+   "détendre"
+  ],
+  "détendues": [
+   "détendre"
+  ],
+  "détendus": [
+   "détendre"
+  ],
+  "détendît": [
+   "détendre"
   ],
   "emballa": [
    "emballer"
@@ -2005,6 +2188,9 @@
   "filles": [
    "fille"
   ],
+  "films": [
+   "film"
+  ],
   "fini": [
    "finir"
   ],
@@ -2131,6 +2317,9 @@
   ],
   "fromages": [
    "fromage"
+  ],
+  "fruits": [
+   "fruit"
   ],
   "frères": [
    "frère"
@@ -2332,6 +2521,9 @@
   "jeunes": [
    "jeune"
   ],
+  "jeux": [
+   "jeu"
+  ],
   "joua": [
    "jouer"
   ],
@@ -2437,6 +2629,12 @@
   "juillets": [
    "juillet"
   ],
+  "jupes": [
+   "jupe"
+  ],
+  "laits": [
+   "lait"
+  ],
   "leva": [
    "lever"
   ],
@@ -2503,6 +2701,9 @@
   "livraisons": [
    "livraison"
   ],
+  "livres": [
+   "livre"
+  ],
   "locataires": [
    "locataire"
   ],
@@ -2551,6 +2752,9 @@
   "lèves": [
    "lever"
   ],
+  "légumes": [
+   "légume"
+  ],
   "mains": [
    "main"
   ],
@@ -2562,6 +2766,9 @@
   ],
   "manifestations": [
    "manifestation"
+  ],
+  "manteaux": [
+   "manteau"
   ],
   "marchés": [
    "marché"
@@ -2623,8 +2830,14 @@
   "mondes": [
    "monde"
   ],
+  "monnaies": [
+   "monnaie"
+  ],
   "montagnes": [
    "montagne"
+  ],
+  "musiques": [
+   "musique"
   ],
   "musées": [
    "musée"
@@ -2822,8 +3035,14 @@
   "ouvrît": [
    "ouvrir"
   ],
+  "pains": [
+   "pain"
+  ],
   "paniers": [
    "panier"
+  ],
+  "pantalons": [
+   "pantalon"
   ],
   "parapluies": [
    "parapluie"
@@ -3116,6 +3335,9 @@
   "pourboires": [
    "pourboire"
   ],
+  "promenades": [
+   "promenade"
+  ],
   "promotions": [
    "promotion"
   ],
@@ -3127,6 +3349,9 @@
   ],
   "publicités": [
    "publicité"
+  ],
+  "pulls": [
+   "pull"
   ],
   "pâtisseries": [
    "pâtisserie"
@@ -3532,6 +3757,102 @@
   "retraites": [
    "retraite"
   ],
+  "retrouva": [
+   "retrouver"
+  ],
+  "retrouvai": [
+   "retrouver"
+  ],
+  "retrouvaient": [
+   "retrouver"
+  ],
+  "retrouvais": [
+   "retrouver"
+  ],
+  "retrouvait": [
+   "retrouver"
+  ],
+  "retrouvant": [
+   "retrouver"
+  ],
+  "retrouvas": [
+   "retrouver"
+  ],
+  "retrouve": [
+   "retrouver"
+  ],
+  "retrouvent": [
+   "retrouver"
+  ],
+  "retrouvera": [
+   "retrouver"
+  ],
+  "retrouverai": [
+   "retrouver"
+  ],
+  "retrouveraient": [
+   "retrouver"
+  ],
+  "retrouverais": [
+   "retrouver"
+  ],
+  "retrouverait": [
+   "retrouver"
+  ],
+  "retrouveras": [
+   "retrouver"
+  ],
+  "retrouverez": [
+   "retrouver"
+  ],
+  "retrouveriez": [
+   "retrouver"
+  ],
+  "retrouverions": [
+   "retrouver"
+  ],
+  "retrouverons": [
+   "retrouver"
+  ],
+  "retrouveront": [
+   "retrouver"
+  ],
+  "retrouves": [
+   "retrouver"
+  ],
+  "retrouvez": [
+   "retrouver"
+  ],
+  "retrouviez": [
+   "retrouver"
+  ],
+  "retrouvions": [
+   "retrouver"
+  ],
+  "retrouvons": [
+   "retrouver"
+  ],
+  "retrouvâmes": [
+   "retrouver"
+  ],
+  "retrouvât": [
+   "retrouver"
+  ],
+  "retrouvèrent": [
+   "retrouver"
+  ],
+  "retrouvé": [
+   "retrouver"
+  ],
+  "retrouvée": [
+   "retrouver"
+  ],
+  "retrouvées": [
+   "retrouver"
+  ],
+  "retrouvés": [
+   "retrouver"
+  ],
   "reçue": [
    "reçu"
   ],
@@ -3549,6 +3870,9 @@
   ],
   "rivières": [
    "rivière"
+  ],
+  "robes": [
+   "robe"
   ],
   "robots": [
    "robot"
@@ -3782,6 +4106,7 @@
    "sortir"
   ],
   "sorties": [
+   "sortie",
    "sortir"
   ],
   "sortiez": [
@@ -3847,6 +4172,9 @@
   "spectacles": [
    "spectacle"
   ],
+  "sports": [
+   "sport"
+  ],
   "spécialités": [
    "spécialité"
   ],
@@ -3883,11 +4211,20 @@
   "sèches": [
    "sec"
   ],
+  "séances": [
+   "séance"
+  ],
   "sécheresses": [
    "sécheresse"
   ],
   "séjours": [
    "séjour"
+  ],
+  "séries": [
+   "série"
+  ],
+  "t-shirts": [
+   "t-shirt"
   ],
   "tableaux": [
    "tableau"
@@ -4197,6 +4534,75 @@
   "vols": [
    "vol"
   ],
+  "voyage": [
+   "voyager"
+  ],
+  "voyagea": [
+   "voyager"
+  ],
+  "voyageaient": [
+   "voyager"
+  ],
+  "voyageais": [
+   "voyager"
+  ],
+  "voyageait": [
+   "voyager"
+  ],
+  "voyageant": [
+   "voyager"
+  ],
+  "voyagent": [
+   "voyager"
+  ],
+  "voyageons": [
+   "voyager"
+  ],
+  "voyagera": [
+   "voyager"
+  ],
+  "voyagerai": [
+   "voyager"
+  ],
+  "voyagerais": [
+   "voyager"
+  ],
+  "voyagerait": [
+   "voyager"
+  ],
+  "voyageras": [
+   "voyager"
+  ],
+  "voyagerez": [
+   "voyager"
+  ],
+  "voyageriez": [
+   "voyager"
+  ],
+  "voyagerons": [
+   "voyager"
+  ],
+  "voyageront": [
+   "voyager"
+  ],
+  "voyages": [
+   "voyager"
+  ],
+  "voyagez": [
+   "voyager"
+  ],
+  "voyagiez": [
+   "voyager"
+  ],
+  "voyagions": [
+   "voyager"
+  ],
+  "voyagèrent": [
+   "voyager"
+  ],
+  "voyagé": [
+   "voyager"
+  ],
   "vécu": [
    "vivre"
   ],
@@ -4237,6 +4643,9 @@
   "végétariens": [
    "végétarien",
    "végétarienne"
+  ],
+  "vélos": [
+   "vélo"
   ],
   "vînt": [
    "venir"
