@@ -177,6 +177,9 @@
       "napomena": "",
       "situacija": "banka",
       "odeljak": "k3",
+      "primer": {
+        "fr": "Voici mon RIB pour le virement."
+      },
       "izvor": [
         "portal"
       ]
@@ -189,6 +192,9 @@
       "napomena": "",
       "situacija": "banka",
       "odeljak": "k3",
+      "primer": {
+        "fr": "J'ai fait un virement hier."
+      },
       "izvor": [
         "portal"
       ]
@@ -213,6 +219,9 @@
       "napomena": "",
       "situacija": "banka",
       "odeljak": "k3",
+      "primer": {
+        "fr": "Mon solde est positif ce mois-ci."
+      },
       "izvor": [
         "portal"
       ]
@@ -636,19 +645,6 @@
       ]
     },
     {
-      "fr": "le RIB",
-      "sr": "bankovni identifikator",
-      "tip": "reč",
-      "nivo": "A2",
-      "napomena": "",
-      "primer": {
-        "fr": "Voici mon RIB pour le virement."
-      },
-      "izvor": [
-        "portal"
-      ]
-    },
-    {
       "fr": "l'IBAN",
       "sr": "IBAN broj",
       "tip": "reč",
@@ -740,19 +736,6 @@
       ]
     },
     {
-      "fr": "le solde",
-      "sr": "stanje na računu",
-      "tip": "reč",
-      "nivo": "B1",
-      "napomena": "",
-      "primer": {
-        "fr": "Mon solde est positif ce mois-ci."
-      },
-      "izvor": [
-        "portal"
-      ]
-    },
-    {
       "fr": "être à découvert",
       "sr": "biti u minusu",
       "tip": "izraz",
@@ -818,18 +801,17 @@
       ]
     },
     {
-      "fr": "le domiciliation bancaire",
+      "fr": "la domiciliation bancaire",
       "sr": "domiciliranje",
       "tip": "izraz",
       "nivo": "B1",
-      "napomena": "Rod: verovatno „la domiciliation bancaire“.",
+      "napomena": "",
       "primer": {
         "fr": "Mon salaire est domicilié ici."
       },
       "izvor": [
         "portal"
-      ],
-      "proveri": true
+      ]
     },
     {
       "fr": "le conseiller bancaire",
@@ -865,19 +847,6 @@
       "napomena": "",
       "primer": {
         "fr": "Le paiement par chèque est encore courant."
-      },
-      "izvor": [
-        "portal"
-      ]
-    },
-    {
-      "fr": "le virement",
-      "sr": "transfer novca",
-      "tip": "reč",
-      "nivo": "B1",
-      "napomena": "",
-      "primer": {
-        "fr": "J'ai fait un virement hier."
       },
       "izvor": [
         "portal"

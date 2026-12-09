@@ -600,8 +600,8 @@
       ]
     },
     {
-      "fr": "Non, c'est sans ordonnance ?",
-      "sr": "Ne, da li je bez recepta?",
+      "fr": "Non. C'est sans ordonnance ?",
+      "sr": "Ne. Da li je bez recepta?",
       "tip": "dijalog",
       "nivo": "A2",
       "napomena": "",
@@ -1508,6 +1508,414 @@
       "izvor": [
         "portal"
       ]
+    },
+    {
+      "fr": "la tête",
+      "sr": "glava",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la gorge",
+      "sr": "grlo",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le cou",
+      "sr": "vrat",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le dos",
+      "sr": "leđa",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "U francuskom je jednina.",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le ventre",
+      "sr": "stomak, trbuh",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "„Mal au ventre“ je bol u trbuhu; „l'estomac“ je organ.",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la poitrine",
+      "sr": "grudi, grudni koš",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le cœur",
+      "sr": "srce",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le bras",
+      "sr": "ruka",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la main",
+      "sr": "šaka",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la jambe",
+      "sr": "noga",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le genou",
+      "sr": "koleno",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le pied",
+      "sr": "stopalo",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'œil / les yeux",
+      "sr": "oko (oči)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Množina je nepravilna: „les yeux“.",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'oreille",
+      "sr": "uvo",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Ženski rod.",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la dent",
+      "sr": "zub",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la peau",
+      "sr": "koža",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Où avez-vous mal ?",
+      "sr": "Gde vas boli?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Depuis quand avez-vous ces symptômes ?",
+      "sr": "Od kada imate ove simptome?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous avez de la fièvre ?",
+      "sr": "Imate li temperaturu?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous êtes allergique à quelque chose ?",
+      "sr": "Da li ste alergični na nešto?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous prenez des médicaments ?",
+      "sr": "Uzimate li neke lekove?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Toussez, s'il vous plaît.",
+      "sr": "Zakašljite, molim.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vais prendre votre tension.",
+      "sr": "Izmeriću vam pritisak.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ce n'est rien de grave.",
+      "sr": "Nije ništa ozbiljno.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il faut faire une radio.",
+      "sr": "Treba uraditi rendgen.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„Une radio“ je skraćeno od „radiographie“.",
+      "situacija": "doktor",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous devez vous reposer.",
+      "sr": "Morate da se odmarate.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Buvez beaucoup d'eau.",
+      "sr": "Pijte mnogo vode.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Revenez me voir dans une semaine.",
+      "sr": "Dođite ponovo kod mene za nedelju dana.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vous fais une ordonnance.",
+      "sr": "Napisaću vam recept.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Prenez ce médicament matin et soir.",
+      "sr": "Uzimajte ovaj lek ujutru i uveče.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez aller à la pharmacie avec ça.",
+      "sr": "Sa ovim možete u apoteku.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est combien, la consultation ?",
+      "sr": "Koliko košta pregled?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je n'ai pas de carte Vitale, je paie directement.",
+      "sr": "Nemam Vitale karticu, plaćam odmah.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous pouvez me donner une facture pour mon assurance ?",
+      "sr": "Možete li mi dati račun za moje osiguranje?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "doktor",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
     }
   ],
   "situacije": {
@@ -1538,6 +1946,20 @@
         {
           "red": [
             {
+              "vrsta": "pojmovi",
+              "naslov": "🫀 Delovi tela",
+              "odeljak": "k7"
+            },
+            {
+              "vrsta": "fraze",
+              "naslov": "🩺 Šta pita i kaže lekar",
+              "odeljak": "k8"
+            }
+          ]
+        },
+        {
+          "red": [
+            {
               "vrsta": "fraze",
               "naslov": "💬 Molbe i pitanja",
               "odeljak": "k5"
@@ -1548,6 +1970,11 @@
               "odeljak": "k6"
             }
           ]
+        },
+        {
+          "vrsta": "fraze",
+          "naslov": "💶 Recept i plaćanje",
+          "odeljak": "k9"
         },
         {
           "vrsta": "greske",

@@ -1756,9 +1756,9 @@
             "objasnjenje": "Direktno pitanje bez uvoda zvuči grubo. Uvek: Excusez-moi + kontekst pre pitanja."
           },
           {
-            "pogresno": "Allez tout droitement.",
-            "ispravno": "Allez tout droit.",
-            "objasnjenje": "„Droit\" kao prilog ne dobija „-ement\". Samo „tout droit\" je tačan oblik."
+            "pogresno": "Je cherche à la gare.",
+            "ispravno": "Je cherche la gare.",
+            "objasnjenje": "„Chercher“ se koristi bez predloga."
           }
         ]
       }

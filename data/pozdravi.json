@@ -3,5 +3,444 @@
   "naslov": "Pozdravi i upoznavanje",
   "ikona": "👋",
   "opis": "bonjour, présenter, enchanté…",
-  "stavke": []
+  "stavke": [
+    {
+      "fr": "Bonjour",
+      "sr": "dobar dan, dobro jutro",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Koristi se preko dana; uveče, otprilike od 18h, kaže se „bonsoir“.",
+      "primer": {
+        "fr": "Bonjour, madame !",
+        "sr": "Dobar dan, gospođo!"
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Bonsoir",
+      "sr": "dobro veče",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Bonsoir, comment allez-vous ?",
+        "sr": "Dobro veče, kako ste?"
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Salut",
+      "sr": "ćao",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Neformalno; kaže se i pri dolasku i pri odlasku.",
+      "primer": {
+        "fr": "Salut, Paul ! Ça va ?",
+        "sr": "Ćao, Pole! Kako si?"
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Au revoir",
+      "sr": "doviđenja",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Au revoir, à demain !",
+        "sr": "Doviđenja, do sutra!"
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "À bientôt",
+      "sr": "do skorog viđenja",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Merci pour la visite, à bientôt !",
+        "sr": "Hvala na poseti, do skorog viđenja!"
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "À tout à l'heure",
+      "sr": "vidimo se uskoro",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Kaže se kad ćete se videti istog dana.",
+      "primer": {
+        "fr": "Je pars, à tout à l'heure !",
+        "sr": "Odlazim, vidimo se uskoro!"
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Bonne nuit",
+      "sr": "laku noć",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ça va ?",
+      "sr": "kako si? / je l' sve u redu?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Neformalno; odgovor: „Ça va, et toi ?“",
+      "primer": {
+        "fr": "Salut, ça va ?",
+        "sr": "Ćao, kako si?"
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Comment allez-vous ?",
+      "sr": "kako ste?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Formalna verzija pitanja „Ça va ?“.",
+      "primer": {
+        "fr": "Bonjour monsieur, comment allez-vous ?",
+        "sr": "Dobar dan, gospodine, kako ste?"
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Comment tu t'appelles ?",
+      "sr": "kako se zoveš?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Formalno: „Comment vous appelez-vous ?“",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je m'appelle Marko.",
+      "sr": "zovem se Marko.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Doslovno: „zovem sebe Marko“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Enchanté(e)",
+      "sr": "drago mi je",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Žena kaže „enchantée“; izgovor je isti.",
+      "primer": {
+        "fr": "Je m'appelle Anna. – Enchanté !",
+        "sr": "Zovem se Ana. – Drago mi je!"
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je te présente…",
+      "sr": "predstavljam ti…",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Formalno: „Je vous présente…“",
+      "primer": {
+        "fr": "Je te présente mon frère.",
+        "sr": "Predstavljam ti brata."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je suis serbe.",
+      "sr": "ja sam Srbin/Srpkinja.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Nacionalnost kao pridev piše se malim slovom i isto je za oba roda: „serbe“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je viens de Serbie.",
+      "sr": "dolazim iz Srbije.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je viens de Novi Sad.",
+        "sr": "Dolazim iz Novog Sada."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "J'habite à Novi Sad.",
+      "sr": "živim u Novom Sadu.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Za grad se koristi „à“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je suis professeur.",
+      "sr": "ja sam nastavnik.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Zanimanje se kaže bez člana.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Vous parlez anglais ?",
+      "sr": "govorite li engleski?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je parle un peu français.",
+      "sr": "govorim malo francuski.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je ne comprends pas.",
+      "sr": "ne razumem.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pouvez-vous répéter, s'il vous plaît ?",
+      "sr": "možete li da ponovite, molim?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Parlez plus lentement, s'il vous plaît.",
+      "sr": "govorite sporije, molim.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Merci beaucoup",
+      "sr": "hvala mnogo",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "De rien",
+      "sr": "nema na čemu",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Doslovno: „ni za šta“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "S'il vous plaît",
+      "sr": "molim (vas)",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Neformalno: „s'il te plaît“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Excusez-moi",
+      "sr": "izvinite",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Kaže se pre pitanja nepoznatoj osobi.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pardon",
+      "sr": "pardon, izvinite",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Kad nekoga zakačiš ili prolaziš pored njega.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je suis désolé(e).",
+      "sr": "žao mi je.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Bienvenue !",
+      "sr": "dobro došli!",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Bonne journée !",
+      "sr": "prijatan dan!",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Bonne soirée !",
+      "sr": "prijatno veče!",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Bon appétit !",
+      "sr": "prijatno! (uz jelo)",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Bonne chance !",
+      "sr": "srećno!",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Félicitations !",
+      "sr": "čestitam!",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Santé !",
+      "sr": "živeli!",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Pri nazdravljanju.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "À vos souhaits !",
+      "sr": "na zdravlje! (kad neko kihne)",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "Neformalno: „à tes souhaits“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Joyeux anniversaire !",
+      "sr": "srećan rođendan!",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Bonne année !",
+      "sr": "srećna nova godina!",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Et vous ?",
+      "sr": "a vi?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Neformalno: „Et toi ?“",
+      "primer": {
+        "fr": "Ça va bien, merci. Et vous ?",
+        "sr": "Dobro sam, hvala. A vi?"
+      },
+      "izvor": [
+        "autor"
+      ]
+    }
+  ]
 }

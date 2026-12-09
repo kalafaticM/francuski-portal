@@ -3,5 +3,846 @@
   "naslov": "Brojevi, vreme, datum",
   "ikona": "🕐",
   "opis": "un, deux, heure, lundi…",
-  "stavke": []
+  "stavke": [
+    {
+      "fr": "zéro",
+      "sr": "nula (0)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "un",
+      "sr": "jedan (1)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Ženski rod je „une“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "deux",
+      "sr": "dva (2)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "trois",
+      "sr": "tri (3)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "quatre",
+      "sr": "četiri (4)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "cinq",
+      "sr": "pet (5)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "six",
+      "sr": "šest (6)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "sept",
+      "sr": "sedam (7)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "huit",
+      "sr": "osam (8)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "neuf",
+      "sr": "devet (9)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "dix",
+      "sr": "deset (10)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "onze",
+      "sr": "jedanaest (11)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "douze",
+      "sr": "dvanaest (12)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "treize",
+      "sr": "trinaest (13)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "quatorze",
+      "sr": "četrnaest (14)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "quinze",
+      "sr": "petnaest (15)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "seize",
+      "sr": "šesnaest (16)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "dix-sept",
+      "sr": "sedamnaest (17)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "dix-huit",
+      "sr": "osamnaest (18)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "dix-neuf",
+      "sr": "devetnaest (19)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "vingt",
+      "sr": "dvadeset (20)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "21 je „vingt et un“, a 22 je „vingt-deux“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "trente",
+      "sr": "trideset (30)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "quarante",
+      "sr": "četrdeset (40)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "cinquante",
+      "sr": "pedeset (50)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "soixante",
+      "sr": "šezdeset (60)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "soixante-dix",
+      "sr": "sedamdeset (70)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Doslovno „šezdeset-deset“; u Belgiji i Švajcarskoj kaže se „septante“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "quatre-vingts",
+      "sr": "osamdeset (80)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Doslovno „četiri puta dvadeset“; u Švajcarskoj „huitante“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "quatre-vingt-dix",
+      "sr": "devedeset (90)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Doslovno „četiri puta dvadeset i deset“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "cent",
+      "sr": "sto (100)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "mille",
+      "sr": "hiljadu (1000)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "lundi",
+      "sr": "ponedeljak",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Dani se pišu malim slovom. „Le lundi“ znači „svakog ponedeljaka“, a „lundi“ bez člana je ovaj dan.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "mardi",
+      "sr": "utorak",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "mercredi",
+      "sr": "sreda",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "jeudi",
+      "sr": "četvrtak",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "vendredi",
+      "sr": "petak",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "samedi",
+      "sr": "subota",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "dimanche",
+      "sr": "nedelja",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "janvier",
+      "sr": "januar",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Meseci se pišu malim slovom. „En janvier“ ili „au mois de janvier“ = u januaru.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "février",
+      "sr": "februar",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "mars",
+      "sr": "mart",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "avril",
+      "sr": "april",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "mai",
+      "sr": "maj",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "juin",
+      "sr": "jun",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "juillet",
+      "sr": "jul",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "août",
+      "sr": "avgust",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "septembre",
+      "sr": "septembar",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "octobre",
+      "sr": "oktobar",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "novembre",
+      "sr": "novembar",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "décembre",
+      "sr": "decembar",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le printemps",
+      "sr": "proleće",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "„Au printemps“ = u proleće.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'été",
+      "sr": "leto",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "„En été“ = leti.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'automne",
+      "sr": "jesen",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "„En automne“ = u jesen.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'hiver",
+      "sr": "zima",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "„En hiver“ = zimi.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'heure",
+      "sr": "čas, sat (vreme)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "„Heure“ je vreme na satu; sat na ruci je „la montre“, a zidni „l'horloge“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la minute",
+      "sr": "minut",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la seconde",
+      "sr": "sekund",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le jour",
+      "sr": "dan",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la semaine",
+      "sr": "nedelja (sedam dana)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "„Nedelja“ kao dan je „dimanche“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le mois",
+      "sr": "mesec",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'année",
+      "sr": "godina",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Ženski rod. „An“ se koristi uz broj: „deux ans“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le matin",
+      "sr": "jutro, ujutru",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'après-midi",
+      "sr": "popodne",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Može i muški i ženski rod.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le soir",
+      "sr": "veče, uveče",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la nuit",
+      "sr": "noć",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "aujourd'hui",
+      "sr": "danas",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "demain",
+      "sr": "sutra",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "hier",
+      "sr": "juče",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "maintenant",
+      "sr": "sada",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "tôt",
+      "sr": "rano",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "tard",
+      "sr": "kasno",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "midi",
+      "sr": "podne",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "minuit",
+      "sr": "ponoć",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quelle heure est-il ?",
+      "sr": "koliko je sati?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il est trois heures.",
+      "sr": "tri sata je.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Uvek „il est“, nikad „c'est“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il est huit heures et demie.",
+      "sr": "osam i po je.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "„Et demie“ = i po; „et quart“ = i petnaest; „moins le quart“ = petnaest do.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il est dix heures et quart.",
+      "sr": "deset i petnaest je.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il est onze heures moins le quart.",
+      "sr": "petnaest do jedanaest je.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "À quelle heure ?",
+      "sr": "u koliko sati?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quel jour sommes-nous ?",
+      "sr": "koji je danas dan?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Nous sommes le 9 décembre.",
+      "sr": "danas je 9. decembar.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "Datum se kaže običnim brojem; samo prvi je „le premier“: „le premier mai“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Aujourd'hui, c'est lundi.",
+      "sr": "danas je ponedeljak.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "tous les jours",
+      "sr": "svaki dan",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le week-end",
+      "sr": "vikend",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Muškog je roda.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "en ce moment",
+      "sr": "trenutno",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    }
+  ]
 }

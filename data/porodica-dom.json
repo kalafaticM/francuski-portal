@@ -211,6 +211,424 @@
       "izvor": [
         "portal"
       ]
+    },
+    {
+      "fr": "la famille",
+      "sr": "porodica",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Znači i porodicu i širu rodbinu.",
+      "primer": {
+        "fr": "Ma famille est grande.",
+        "sr": "Moja porodica je velika."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "les parents",
+      "sr": "roditelji",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Pažnja: „parents“ su roditelji, a ne rođaci.",
+      "primer": {
+        "fr": "Mes parents habitent à Lyon.",
+        "sr": "Moji roditelji žive u Lionu."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le père",
+      "sr": "otac",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Mon père travaille beaucoup.",
+        "sr": "Moj otac mnogo radi."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la mère",
+      "sr": "majka",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Ma mère cuisine bien.",
+        "sr": "Moja majka dobro kuva."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le frère",
+      "sr": "brat",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "J'ai un frère.",
+        "sr": "Imam brata."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la sœur",
+      "sr": "sestra",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Ma sœur est étudiante.",
+        "sr": "Moja sestra je studentkinja."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le fils",
+      "sr": "sin",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Izgovor „fis“ (s se izgovara).",
+      "primer": {
+        "fr": "Leur fils a dix ans.",
+        "sr": "Njihov sin ima deset godina."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la fille",
+      "sr": "ćerka, devojčica",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "„Une fille“ je i devojka/devojčica uopšte.",
+      "primer": {
+        "fr": "Elle a une fille.",
+        "sr": "Ona ima ćerku."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le mari",
+      "sr": "muž",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Son mari est médecin.",
+        "sr": "Njen muž je lekar."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la femme",
+      "sr": "žena, supruga",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Sa femme est enseignante.",
+        "sr": "Njegova žena je nastavnica."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'enfant",
+      "sr": "dete",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Isti oblik za muško i žensko.",
+      "primer": {
+        "fr": "Ils ont deux enfants.",
+        "sr": "Oni imaju dvoje dece."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le bébé",
+      "sr": "beba",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le grand-père",
+      "sr": "deda",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Mon grand-père a quatre-vingts ans.",
+        "sr": "Moj deda ima osamdeset godina."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la grand-mère",
+      "sr": "baka",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "les grands-parents",
+      "sr": "baba i deda",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'oncle",
+      "sr": "stric, ujak",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Isti oblik za oba.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la tante",
+      "sr": "tetka",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le cousin",
+      "sr": "rođak (muški)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Žensko: „la cousine“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le neveu",
+      "sr": "sinovac, sestrić",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "Žensko: „la nièce“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le garçon",
+      "sr": "dečak",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'ami",
+      "sr": "drug, prijatelj",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Žensko: „l'amie“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'appartement",
+      "sr": "stan",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la maison",
+      "sr": "kuća",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la cuisine",
+      "sr": "kuhinja",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Znači i kuvanje: „faire la cuisine“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le salon",
+      "sr": "dnevna soba",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la salle de bains",
+      "sr": "kupatilo",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la porte",
+      "sr": "vrata",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la fenêtre",
+      "sr": "prozor",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le jardin",
+      "sr": "bašta",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "le lit",
+      "sr": "krevet",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la table",
+      "sr": "sto",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la chaise",
+      "sr": "stolica",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "la voiture",
+      "sr": "automobil",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "J'ai deux frères et une sœur.",
+      "sr": "imam dva brata i sestru.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vis avec mes parents.",
+      "sr": "živim sa roditeljima.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Tu as des frères et sœurs ?",
+      "sr": "imaš li braće i sestara?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Na francuskom se kaže zbirno „frères et sœurs“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ma famille est petite.",
+      "sr": "moja porodica je mala.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ]
     }
   ]
 }

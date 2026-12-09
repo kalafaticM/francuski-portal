@@ -59,6 +59,498 @@
       "izvor": [
         "autor"
       ]
+    },
+    {
+      "fr": "venir",
+      "sr": "dolaziti",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Nepravilan: je viens, tu viens, il vient, nous venons.",
+      "primer": {
+        "fr": "Il vient de Paris.",
+        "sr": "On dolazi iz Pariza."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "aimer",
+      "sr": "voleti, voleti da",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Pravilan glagol na -er.",
+      "primer": {
+        "fr": "J'aime le café.",
+        "sr": "Volim kafu."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "partir",
+      "sr": "otići, krenuti",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Nepravilan: je pars, nous partons.",
+      "primer": {
+        "fr": "Nous partons demain matin.",
+        "sr": "Polazimo sutra ujutru."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "sortir",
+      "sr": "izaći",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Nepravilan: je sors, nous sortons.",
+      "primer": {
+        "fr": "Je sors avec mes amis.",
+        "sr": "Izlazim sa prijateljima."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "penser",
+      "sr": "misliti",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "„Penser à“ = misliti na; „penser que“ = misliti da.",
+      "primer": {
+        "fr": "Je pense à toi.",
+        "sr": "Mislim na tebe."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "habiter",
+      "sr": "stanovati, živeti",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Kaže se i „habiter à Paris“ i „habiter en France“.",
+      "primer": {
+        "fr": "J'habite à Novi Sad.",
+        "sr": "Živim u Novom Sadu."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "jouer",
+      "sr": "igrati, svirati",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "„Jouer au“ + igra/sport, „jouer du“ + instrument.",
+      "primer": {
+        "fr": "Il joue au football.",
+        "sr": "On igra fudbal."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "vivre",
+      "sr": "živeti",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Nepravilan: je vis, nous vivons.",
+      "primer": {
+        "fr": "Ils vivent à la campagne.",
+        "sr": "Oni žive na selu."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "demander",
+      "sr": "pitati, tražiti",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je demande l'addition.",
+        "sr": "Tražim račun."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "répondre",
+      "sr": "odgovoriti",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "„Répondre à“ + osoba/pitanje.",
+      "primer": {
+        "fr": "Il répond à la question.",
+        "sr": "On odgovara na pitanje."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "rentrer",
+      "sr": "vratiti se (kući)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je rentre à six heures.",
+        "sr": "Vraćam se u šest."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "rendre",
+      "sr": "vratiti; učiniti",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "primer": {
+        "fr": "Il rend le livre à la bibliothèque.",
+        "sr": "On vraća knjigu u biblioteku."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "déjeuner",
+      "sr": "ručati",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "U Francuskoj je „le déjeuner“ ručak, a „le dîner“ večera.",
+      "primer": {
+        "fr": "Nous déjeunons à midi.",
+        "sr": "Ručamo u podne."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "se lever",
+      "sr": "ustati",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Je me lève à sept heures.",
+        "sr": "Ustajem u sedam."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "mais",
+      "sr": "ali",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je veux venir, mais je suis fatigué.",
+        "sr": "Želim da dođem, ali sam umoran."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "donc",
+      "sr": "dakle, zato",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Il pleut, donc je reste.",
+        "sr": "Pada kiša, zato ostajem."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "car",
+      "sr": "jer",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Pisano; u govoru se češće kaže „parce que“.",
+      "primer": {
+        "fr": "Je reste, car il pleut.",
+        "sr": "Ostajem jer pada kiša."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "chez",
+      "sr": "kod",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "„Chez moi“ = kod mene kod kuće.",
+      "primer": {
+        "fr": "Je suis chez moi.",
+        "sr": "Kod kuće sam."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "vers",
+      "sr": "prema, oko",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Il arrive vers midi.",
+        "sr": "Stiže oko podne."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "puis",
+      "sr": "zatim",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "Je mange, puis je sors.",
+        "sr": "Jedem, zatim izlazim."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "même",
+      "sr": "isti; čak i",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Ispred imenice: „la même chose“ (isto); posle zamenice: „moi-même“ (ja sâm).",
+      "primer": {
+        "fr": "C'est la même chose.",
+        "sr": "To je isto."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "beau / belle",
+      "sr": "lep/a",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Ispred muškog na samoglasnik: „bel“ (un bel homme).",
+      "primer": {
+        "fr": "Il fait beau aujourd'hui.",
+        "sr": "Danas je lepo vreme."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "grand",
+      "sr": "veliki, visok",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Ženski: „grande“.",
+      "primer": {
+        "fr": "Mon frère est grand.",
+        "sr": "Moj brat je visok."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "petit",
+      "sr": "mali",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Ženski: „petite“.",
+      "primer": {
+        "fr": "C'est un petit village.",
+        "sr": "To je malo selo."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "bon / bonne",
+      "sr": "dobar/a",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "primer": {
+        "fr": "C'est un bon restaurant.",
+        "sr": "To je dobar restoran."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "l'homme",
+      "sr": "muškarac, čovek",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "„H“ se ne izgovara.",
+      "primer": {
+        "fr": "Cet homme est mon voisin.",
+        "sr": "Taj čovek je moj komšija."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "son / sa / ses",
+      "sr": "njegov, njen",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Slaže se sa stvari koja se poseduje, ne sa vlasnikom.",
+      "primer": {
+        "fr": "Sa mère est ici.",
+        "sr": "Njegova majka je ovde."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "leur / leurs",
+      "sr": "njihov",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "primer": {
+        "fr": "Leur maison est grande.",
+        "sr": "Njihova kuća je velika."
+      },
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "rouge",
+      "sr": "crven",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Ista reč za muški i ženski rod.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "bleu",
+      "sr": "plav",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Ženski: „bleue“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "vert",
+      "sr": "zelen",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Ženski: „verte“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "jaune",
+      "sr": "žut",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Ista reč za oba roda.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "noir",
+      "sr": "crn",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Ženski: „noire“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "blanc",
+      "sr": "beo",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Ženski: „blanche“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "gris",
+      "sr": "siv",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Ženski: „grise“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "rose",
+      "sr": "roze",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Ista reč za oba roda.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "orange",
+      "sr": "narandžast",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Nepromenljiv: „des chaussures orange“.",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "marron",
+      "sr": "braon",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Nepromenljiv.",
+      "izvor": [
+        "autor"
+      ]
     }
   ]
 }

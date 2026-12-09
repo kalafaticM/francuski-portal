@@ -16,7 +16,7 @@ Portal za učenje francuskog za odrasle polaznike koji govore srpski. Sadrži di
 | `data/podaci.js` | Sav sadržaj spojen u jedan fajl koji stranice učitavaju; generisan |
 | `js/portal.js` | Prikaz situacija, Vokabulara, Gramatike i Kviza iz podataka |
 | `js/recnik.js` | Pretraga rečnika po obliku reči (čitač, biblioteka) i pretraga kroz sve teme (Vokabular) |
-| `tools/` | Alatke za Node: `build.js`, `provera.js`, `oblici.js`, `knjige.js`, `test-pretraga.js` |
+| `tools/` | Alatke za Node: `build.js`, `provera.js`, `oblici.js`, `knjige.js`, `test-pretraga.js`; za pokrivenost rečnika `lema.js`, `izvor-reci.js`, `pokrivenost.js` |
 
 Sve mora ostati u istoj strukturi foldera, jer se datoteke povezuju relativnim putanjama.
 
@@ -150,7 +150,21 @@ node tools/test-pretraga.js   # proveri pretragu kroz sve teme na stvarnim podac
 
 Tekst na portalu pisan je latinicom, na ekavici.
 
+## Pokrivenost rečnika (koje česte reči nedostaju)
+
+Alatke porede rečnik portala sa rečima iz tekstova za učenike, da bi se videlo koje česte reči još nedostaju. Tekstovi se **ne čuvaju u repozitorijumu** i ne prenose se na portal. Preuzmeš ih na svoj uređaj, u folder sa podfolderima `lingua/`, `gutenberg/` i `infobooks/` (u svakom su `.txt` datoteke; PDF se pretvara u TXT, npr. `pdftotext -layout`).
+
+```
+node tools/izvor-reci.js <folder>   # broji osnovne oblike reči (leme) po izvoru → tools/izvor-reci.json
+node tools/pokrivenost.js           # poredi sa rečnikom portala → tools/pokrivenost-izvestaj.txt
+```
+
+- `tools/lema.js` svodi reč na osnovni oblik pomoću Lexique-a („chambres“ → „chambre“, „allait“ → „aller“, „l'école“ → „le“ + „école“). Imena (reč sa velikim slovom usred rečenice) se ne broje.
+- `izvor-reci.js` iz teksta uklanja zaglavlja i napomene izvora (Project Gutenberg, „Questions de compréhension“, „Solution“, linkove) i redove na engleskom ili španskom.
+- `tools/izvor-reci.json` sadrži **samo leme i brojeve pojavljivanja po izvoru**, bez ijedne rečenice iz tekstova. Izveden je iz Lexique-a, pa se deli pod licencom CC BY-SA 4.0.
+- Izveštaj daje: udeo lema iz svakog izvora koje portal pokriva (sa funkcijskim rečima i bez njih), pokrivenost prvih 100, 500 i 1000 najčešćih lema i spisak najčešćih lema koje nedostaju. Lema se računa kao pokrivena ako je glavna reč stavke ili se javlja u francuskom tekstu izraza ili dijaloga (primeri rečenica se ne računaju).
+
 ## Izvori i licence
 
-- **Lexique 3.83**, [www.lexique.org](http://www.lexique.org/) (B. New, C. Pallier i saradnici), licenca [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Iz nje su izvedeni oblici reči u `data/oblici.json`, koji se zato dele pod istom licencom (CC BY-SA 4.0). Lexique je korišćen i za procenu nivoa (A1–B2) postojećih stavki, prema učestalosti reči.
+- **Lexique 3.83**, [www.lexique.org](http://www.lexique.org/) (B. New, C. Pallier i saradnici), licenca [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Iz nje su izvedeni oblici reči u `data/oblici.json`, koji se zato dele pod istom licencom (CC BY-SA 4.0). Lexique je korišćen i za procenu nivoa (A1–B2) postojećih stavki, prema učestalosti reči, i za spisak lema `tools/izvor-reci.json` (takođe CC BY-SA 4.0).
 - **Knjige u Biblioteci:** tekstovi u javnom vlasništvu sa [Project Gutenberga](https://www.gutenberg.org/) (eBook #15058, #12250, #17098, #17941). Uklonjeni su zaglavlje i licenca PG, kako PG dozvoljava za tekstove u javnom vlasništvu, pa ova kopija nije zvanično izdanje Project Gutenberga. Kod prevoda bajki braće Grimm (#12250) ime prevodioca nije navedeno u izdanju; izdanje je iz 19. veka.

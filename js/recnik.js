@@ -2,7 +2,9 @@
 // i pretraga kroz sve teme (tab Vokabular).
 // Radi u pretraživaču (window.Recnik) i u Node-u (require), zbog alatki i testova.
 (function (root) {
-  const CLANOVI = /^(le|la|les|un|une|des|du|de la|de l'|l'|d'|se|s')\s*/i;
+  // član mora biti cela reč: posle „le, la, les, un, une, des, du, de la, se“ ide razmak;
+  // posle elidiranog „l', d', s', de l'“ razmak ne ide („le serveur“ ≠ „se“ + „rveur“)
+  const CLANOVI = /^(?:(?:le|la|les|un|une|des|du|de la|se)\s+|(?:de l'|l'|d'|s')\s*)/i;
 
   // mala slova, ujednačen apostrof, bez suvišnih razmaka; akcenti ostaju (razlikuju reči)
   function norm(s) {

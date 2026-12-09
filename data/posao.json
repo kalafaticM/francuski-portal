@@ -958,9 +958,9 @@
       "greske": {
         "k4": [
           {
-            "pogresno": "Cher Monsieur Dupont, (u formalnom mejlu)",
-            "ispravno": "Monsieur Dupont, (bez „Cher\" u poslovnom kontekstu)",
-            "objasnjenje": "„Cher/Chère\" je za prijatelje i poznanike. Poslovni mejl počinje samo titulom i prezimenom."
+            "pogresno": "Je veux parler à Madame Leclerc.",
+            "ispravno": "Je voudrais parler à Madame Leclerc.",
+            "objasnjenje": "Kondicional („je voudrais“) je učtiviji od „je veux“, koje zvuči naređujuće."
           },
           {
             "pogresno": "Je suis Martin. (po telefonu)",
@@ -968,9 +968,9 @@
             "objasnjenje": "Po telefonu uvek puno ime — „Je suis\" + ime zvuči neformalno i neidentifikovano."
           },
           {
-            "pogresno": "Bonne chance ! (kolegi pred prezentaciju)",
-            "ispravno": "Bonne chance ! (ispravno!) ili Bon courage !",
-            "objasnjenje": "Obe fraze su u redu — ali „Bon courage\" (doslovno: snage!) je tipično fr. ohrabrenje za teške situacije."
+            "pogresno": "Tu peux m'envoyer le document ? (nepoznatom klijentu)",
+            "ispravno": "Vous pourriez m'envoyer le document ?",
+            "objasnjenje": "Na poslu se persiranje („vous“) podrazumeva."
           }
         ]
       }

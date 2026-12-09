@@ -1204,7 +1204,7 @@
       ],
       "zasto": {
         "k3": [
-          "<strong>„Ça vous va ?\"</strong> znači i „pristaje vam?\" (veličina/boja) i „odgovara vam?\" (cena) — višeznačna fraza.",
+          "U prodavnici odeće <strong>„Ça vous va ?“</strong> znači „Da li vam stoji?“ (veličina, boja, izgled), ne pitanje o ceni.",
           "<strong>Veličine</strong>: FR koristi EU sistem (36, 38, 40…) za odeću — američki/britanski XS/S/M/L/XL se razume, ali nije standardno.",
           "<strong>„Les soldes\"</strong> (rasprodaja) su zakonski regulisane u Francuskoj — januarska i julska su najvažnije.",
           "<strong>„Vous\"</strong> uvek u prodavnici, nikad „tu\" sa prodavcem koga ne poznaješ."
@@ -1221,11 +1221,6 @@
             "pogresno": "Je veux essayer la veste.",
             "ispravno": "Est-ce que je peux essayer la veste ?",
             "objasnjenje": "U prodavnici se pita dozvola, ne izražava direktno „hoću\"."
-          },
-          {
-            "pogresno": "La veste est trop grande pour moi.",
-            "ispravno": "La veste est trop grande. / Elle est trop grande.",
-            "objasnjenje": "„Pour moi\" je suvišno u ovom kontekstu — se podrazumeva."
           }
         ]
       }
