@@ -249,7 +249,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k5",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -261,7 +261,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k5",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -273,7 +273,7 @@
       "nivo": "A2",
       "napomena": "Standardno pitanje na telefonu; odgovor: „De la part de Martin Kovač.“",
       "situacija": "posao",
-      "odeljak": "k5",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -285,7 +285,7 @@
       "nivo": "A2",
       "napomena": "„Nom“ u službenom kontekstu znači prezime; ime je „prénom“.",
       "situacija": "posao",
-      "odeljak": "k5",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -297,7 +297,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k5",
+      "odeljak": "k11",
       "izvor": [
         "autor"
       ]
@@ -309,7 +309,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k5",
+      "odeljak": "k11",
       "izvor": [
         "autor"
       ]
@@ -321,7 +321,7 @@
       "nivo": "A2",
       "napomena": "Kondicional „vous pourriez“ je učtiviji od „vous pouvez“.",
       "situacija": "posao",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -333,7 +333,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -345,7 +345,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -357,7 +357,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k5",
+      "odeljak": "k11",
       "izvor": [
         "autor"
       ]
@@ -369,7 +369,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k5",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -381,7 +381,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k5",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -393,7 +393,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k6",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -405,7 +405,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k6",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -417,7 +417,7 @@
       "nivo": "A2",
       "napomena": "„En ligne“ ovde znači da je zauzeta na telefonu, ne da je na internetu.",
       "situacija": "posao",
-      "odeljak": "k6",
+      "odeljak": "k10",
       "proveri": true,
       "izvor": [
         "autor"
@@ -430,7 +430,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k6",
+      "odeljak": "k11",
       "izvor": [
         "autor"
       ]
@@ -442,7 +442,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k6",
+      "odeljak": "k11",
       "izvor": [
         "autor"
       ]
@@ -454,7 +454,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k6",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -466,7 +466,7 @@
       "nivo": "A2",
       "napomena": "Učtiviji način neslaganja od „Je ne suis pas d'accord“.",
       "situacija": "posao",
-      "odeljak": "k6",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -478,7 +478,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -490,7 +490,7 @@
       "nivo": "A2",
       "napomena": "Doslovno „držim vas u toku“.",
       "situacija": "posao",
-      "odeljak": "k6",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -502,7 +502,7 @@
       "nivo": "A1",
       "napomena": "Uobičajen pozdrav kolegama u petak.",
       "situacija": "posao",
-      "odeljak": "k6",
+      "odeljak": "k11",
       "izvor": [
         "autor"
       ]
@@ -514,7 +514,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "posao",
-      "odeljak": "k6",
+      "odeljak": "k11",
       "izvor": [
         "autor"
       ]
@@ -908,6 +908,498 @@
       "izvor": [
         "portal"
       ]
+    },
+    {
+      "fr": "Je cherche du travail.",
+      "sr": "tražim posao.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "„Du travail“ jer je „travail“ neodbrojiv.",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais postuler à ce poste.",
+      "sr": "želeo bih da se prijavim za ovo radno mesto.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„Postuler à un poste“.",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vous envoie mon CV.",
+      "sr": "šaljem vam svoju biografiju.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je suis professeur.",
+      "sr": "ja sam profesor.",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "Zanimanje bez člana: „Je suis professeur“, a ne „un professeur“.",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "J'ai dix ans d'expérience dans ce domaine.",
+      "sr": "imam deset godina iskustva u ovoj oblasti.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je travaille dans l'informatique depuis cinq ans.",
+      "sr": "radim u informatici već pet godina.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„Depuis“ uz prezent: radnja traje i sada.",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Parlez-moi de votre parcours.",
+      "sr": "recite mi nešto o svom putu (karijeri).",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "Čest uvod u razgovor za posao.",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pourquoi voulez-vous travailler chez nous ?",
+      "sr": "zašto želite da radite kod nas?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„Chez nous“ = kod nas, u našoj firmi.",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quelles sont vos qualités ?",
+      "sr": "koje su vaše vrline?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je parle couramment anglais.",
+      "sr": "tečno govorim engleski.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quels sont les horaires de travail ?",
+      "sr": "koje je radno vreme?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est un CDI ou un CDD ?",
+      "sr": "da li je to ugovor na neodređeno ili određeno?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„CDI“ = ugovor na neodređeno vreme, „CDD“ = na određeno.",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "C'est un salaire brut ou net ?",
+      "sr": "da li je to bruto ili neto plata?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„Brut“ = bruto, „net“ = neto.",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quand puis-je commencer ?",
+      "sr": "kada mogu da počnem?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je suis disponible immédiatement.",
+      "sr": "dostupan sam odmah.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Merci de m'avoir reçu.",
+      "sr": "hvala što ste me primili.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "Posle razgovora za posao.",
+      "situacija": "posao",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "La réunion commence à dix heures.",
+      "sr": "sastanak počinje u deset.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "La réunion est reportée à demain.",
+      "sr": "sastanak je odložen za sutra.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On peut commencer ?",
+      "sr": "možemo li da počnemo?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais prendre la parole.",
+      "sr": "želeo bih da uzmem reč.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je ne suis pas d'accord.",
+      "sr": "ne slažem se.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Qu'en pensez-vous ?",
+      "sr": "šta mislite o tome?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„En“ zamenjuje „de ça“ (o tome).",
+      "situacija": "posao",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Pouvez-vous répéter, s'il vous plaît ?",
+      "sr": "možete li da ponovite, molim?",
+      "tip": "izraz",
+      "nivo": "A1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vous propose une autre solution.",
+      "sr": "predlažem vam drugo rešenje.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On fait le point demain.",
+      "sr": "sutra pravimo pregled stanja.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„Faire le point“ = sumirati dosadašnje.",
+      "situacija": "posao",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vous présente mon collègue, Marc.",
+      "sr": "predstavljam vam svog kolegu Marka.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k11",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "L'imprimante est en panne.",
+      "sr": "štampač ne radi (pokvaren je).",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„En panne“ = pokvaren, ne radi.",
+      "situacija": "posao",
+      "odeljak": "k11",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "On déjeune ensemble ?",
+      "sr": "da li ručamo zajedno?",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k11",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vous écris au sujet de votre offre.",
+      "sr": "pišem vam povodom vaše ponude.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Veuillez trouver ci-joint le document.",
+      "sr": "u prilogu vam šaljem dokument.",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "Formalna fraza u mejlu.",
+      "situacija": "posao",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je reste à votre disposition.",
+      "sr": "na raspolaganju sam vam.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je vous enverrai le dossier avant vendredi.",
+      "sr": "poslaću vam dosije pre petka.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je suis en congé la semaine prochaine.",
+      "sr": "na odmoru sam sledeće nedelje.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„Congé“ = odsustvo, odmor.",
+      "situacija": "posao",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais poser un jour de congé.",
+      "sr": "želeo bih da uzmem jedan slobodan dan.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je serai absent du lundi au mercredi.",
+      "sr": "biću odsutan od ponedeljka do srede.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "Žena kaže „absente“.",
+      "situacija": "posao",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je travaille à distance deux jours par semaine.",
+      "sr": "radim od kuće dva dana nedeljno.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„À distance“ = na daljinu.",
+      "situacija": "posao",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je suis en télétravail aujourd'hui.",
+      "sr": "danas radim od kuće.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je termine à dix-huit heures.",
+      "sr": "završavam u osamnaest sati.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je serai en retard, j'arrive dans dix minutes.",
+      "sr": "kasniću, stižem za deset minuta.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je fais des heures supplémentaires.",
+      "sr": "radim prekovremeno.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "posao",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je n'ai pas reçu ma fiche de paie.",
+      "sr": "nisam dobio platni listić.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„La fiche de paie“ = platni listić.",
+      "situacija": "posao",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
     }
   ],
   "situacije": {
@@ -939,15 +1431,34 @@
           "red": [
             {
               "vrsta": "fraze",
-              "naslov": "💬 Molbe i pitanja",
-              "odeljak": "k5"
+              "naslov": "💼 Razgovor za posao",
+              "odeljak": "k7"
             },
             {
               "vrsta": "fraze",
-              "naslov": "🗣️ Odgovori, reakcije i problemi",
-              "odeljak": "k6"
+              "naslov": "🗓️ Sastanci",
+              "odeljak": "k8"
             }
           ]
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "🤝 Kolege i kancelarija",
+              "odeljak": "k11"
+            },
+            {
+              "vrsta": "fraze",
+              "naslov": "✉️ Mejlovi, rokovi i odsustvo",
+              "odeljak": "k9"
+            }
+          ]
+        },
+        {
+          "vrsta": "fraze",
+          "naslov": "📞 Telefon",
+          "odeljak": "k10"
         },
         {
           "vrsta": "greske",
