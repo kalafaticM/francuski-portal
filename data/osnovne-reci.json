@@ -1097,6 +1097,370 @@
       "izvor": [
         "autor"
       ]
+    },
+    {
+      "fr": "long",
+      "sr": "dug",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Ženski rod: „longue“.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Le voyage est long.",
+        "sr": "putovanje je dugo."
+      }
+    },
+    {
+      "fr": "heureux",
+      "sr": "srećan",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Ženski rod: „heureuse“.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Je suis très heureux de vous voir.",
+        "sr": "veoma sam srećan što vas vidim."
+      }
+    },
+    {
+      "fr": "pauvre",
+      "sr": "siromašan; jadan",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Iza imenice znači „siromašan“ („un homme pauvre“), a ispred nje „jadan“ („un pauvre homme“).",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Cette famille est très pauvre.",
+        "sr": "ova porodica je veoma siromašna."
+      }
+    },
+    {
+      "fr": "commencer",
+      "sr": "početi",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Uz drugi glagol: „commencer à“ + infinitiv. Pišemo „nous commençons“ (ç pred o).",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Le film commence à huit heures.",
+        "sr": "film počinje u osam."
+      }
+    },
+    {
+      "fr": "croire",
+      "sr": "verovati; misliti",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "Prezent: je crois, tu crois, il croit, nous croyons. „Croire à“ = verovati u nešto; „croire en“ = verovati u nekoga.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Je crois que tu as raison.",
+        "sr": "mislim da si u pravu."
+      }
+    },
+    {
+      "fr": "le dîner",
+      "sr": "večera",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "„Dîner“ je i glagol: večerati.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "On dîne à huit heures.",
+        "sr": "večeramo u osam."
+      }
+    },
+    {
+      "fr": "un exemple",
+      "sr": "primer",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Muški rod. Često: „par exemple“ (na primer).",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Par exemple, tu peux venir demain.",
+        "sr": "na primer, možeš da dođeš sutra."
+      }
+    },
+    {
+      "fr": "lorsque",
+      "sr": "kada (veznik)",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "Isto što i „quand“, ali formalnije. Pred samoglasnikom: „lorsqu'il“.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Lorsqu'il pleut, je reste à la maison.",
+        "sr": "kada pada kiša, ostajem kod kuće."
+      }
+    },
+    {
+      "fr": "toi",
+      "sr": "ti (naglašeni oblik)",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "Naglašeni oblik: „et toi ?“, „avec toi“, „c'est toi“.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Et toi, tu viens ?",
+        "sr": "a ti, dolaziš li?"
+      }
+    },
+    {
+      "fr": "cela",
+      "sr": "to",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "Formalnije od „ça“.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Cela dépend du temps.",
+        "sr": "to zavisi od vremena."
+      }
+    },
+    {
+      "fr": "dont",
+      "sr": "o kome/čemu; čiji",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "Zamenjuje „de“ + imenicu: „le livre dont je parle“ (knjiga o kojoj govorim).",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Voilà le livre dont je te parle.",
+        "sr": "evo knjige o kojoj ti govorim."
+      }
+    },
+    {
+      "fr": "ni",
+      "sr": "ni",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "Uz „ne“: „ne… ni… ni…“.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Je ne mange ni viande ni poisson.",
+        "sr": "ne jedem ni meso ni ribu."
+      }
+    },
+    {
+      "fr": "puisque",
+      "sr": "pošto; budući da",
+      "tip": "reč",
+      "nivo": "B2",
+      "napomena": "Uzrok koji je sagovorniku već poznat. Pred samoglasnikom: „puisqu'il“.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Puisque tu es là, aide-moi.",
+        "sr": "pošto si tu, pomozi mi."
+      }
+    },
+    {
+      "fr": "malgré",
+      "sr": "uprkos",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "Iza njega ide imenica: „malgré la pluie“.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Nous sortons malgré la pluie.",
+        "sr": "izlazimo uprkos kiši."
+      }
+    },
+    {
+      "fr": "pourtant",
+      "sr": "ipak",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Il est fatigué, pourtant il travaille encore.",
+        "sr": "umoran je, ipak još radi."
+      }
+    },
+    {
+      "fr": "cependant",
+      "sr": "međutim",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "Formalnije od „mais“.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Le prix est élevé ; cependant, la qualité est bonne.",
+        "sr": "cena je visoka; međutim, kvalitet je dobar."
+      }
+    },
+    {
+      "fr": "d'abord",
+      "sr": "prvo",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Niz: „d'abord“, „ensuite“, „enfin“.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "D'abord, on mange.",
+        "sr": "prvo jedemo."
+      }
+    },
+    {
+      "fr": "ensuite",
+      "sr": "zatim",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Ensuite, on va au cinéma.",
+        "sr": "zatim idemo u bioskop."
+      }
+    },
+    {
+      "fr": "enfin",
+      "sr": "najzad",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Enfin, nous sommes arrivés !",
+        "sr": "najzad smo stigli!"
+      }
+    },
+    {
+      "fr": "plusieurs",
+      "sr": "nekoliko; više njih",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Ne menja se i uvek je u množini.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "J'ai plusieurs amis à Paris.",
+        "sr": "imam nekoliko prijatelja u Parizu."
+      }
+    },
+    {
+      "fr": "quelqu'un",
+      "sr": "neko",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Uz pridev ide „de“: „quelqu'un de gentil“.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Il y a quelqu'un à la porte.",
+        "sr": "neko je na vratima."
+      }
+    },
+    {
+      "fr": "quelque chose",
+      "sr": "nešto",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Uz pridev ide „de“: „quelque chose de bon“.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Je voudrais quelque chose à boire.",
+        "sr": "želeo bih nešto da popijem."
+      }
+    },
+    {
+      "fr": "chacun / chacune",
+      "sr": "svako; svaki",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "Ženski rod: „chacune“.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Chacun a sa chambre.",
+        "sr": "svako ima svoju sobu."
+      }
+    },
+    {
+      "fr": "surtout",
+      "sr": "naročito",
+      "tip": "reč",
+      "nivo": "B1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "J'aime les fruits, surtout les pommes.",
+        "sr": "volim voće, naročito jabuke."
+      }
+    },
+    {
+      "fr": "ensemble",
+      "sr": "zajedno",
+      "tip": "reč",
+      "nivo": "A1",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Nous voyageons ensemble.",
+        "sr": "putujemo zajedno."
+      }
+    },
+    {
+      "fr": "parfois",
+      "sr": "ponekad",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Parfois, je prends le bus.",
+        "sr": "ponekad idem autobusom."
+      }
     }
   ]
 }

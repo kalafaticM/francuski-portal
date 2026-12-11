@@ -5,6 +5,7 @@
  "reci": [
   "112",
   "abonnement",
+  "abord",
   "actualité",
   "addition",
   "aimer",
@@ -71,8 +72,12 @@
   "car",
   "carte",
   "caution",
+  "cela",
   "cent",
   "centre-ville",
+  "cependant",
+  "chacun",
+  "chacune",
   "chaise",
   "chambre",
   "chanson",
@@ -103,6 +108,7 @@
   "collègue",
   "colocation",
   "commander",
+  "commencer",
   "commissariat",
   "commission",
   "compost",
@@ -122,6 +128,7 @@
   "cou",
   "courgette",
   "cousin",
+  "croire",
   "crédit",
   "cuir",
   "cuisine",
@@ -148,6 +155,7 @@
   "dix-neuf",
   "dix-sept",
   "donc",
+  "dont",
   "dos",
   "dosage",
   "douane",
@@ -163,6 +171,7 @@
   "démission",
   "dépenser",
   "détendre",
+  "dîner",
   "emballer",
   "embouteillage",
   "emploi",
@@ -170,13 +179,17 @@
   "enchantée",
   "encore",
   "enfant",
+  "enfin",
   "enregistrement",
+  "ensemble",
   "ensoleillé",
+  "ensuite",
   "entreprise",
   "entrer",
   "entrée",
   "environnement",
   "excusez-moi",
+  "exemple",
   "exposition",
   "facture",
   "famille",
@@ -220,6 +233,7 @@
   "gélule",
   "habiter",
   "heure",
+  "heureux",
   "hier",
   "hiver",
   "homme",
@@ -261,6 +275,8 @@
   "livre",
   "locataire",
   "logiciel",
+  "long",
+  "lorsque",
   "loyer",
   "lundi",
   "légume",
@@ -271,6 +287,7 @@
   "mairie",
   "mais",
   "maison",
+  "malgré",
   "manifestation",
   "manteau",
   "marché",
@@ -312,6 +329,7 @@
   "neige",
   "neuf",
   "neveu",
+  "ni",
   "noir",
   "nos",
   "notre",
@@ -341,10 +359,12 @@
   "parc",
   "pardon",
   "parents",
+  "parfois",
   "parking",
   "partir",
   "passe-temps",
   "passeport",
+  "pauvre",
   "pays",
   "peau",
   "penser",
@@ -358,6 +378,7 @@
   "plafond",
   "plage",
   "pluie",
+  "plusieurs",
   "podcast",
   "pointure",
   "poisson",
@@ -372,6 +393,7 @@
   "poulet",
   "pourboire",
   "pourquoi",
+  "pourtant",
   "printemps",
   "prix",
   "programmation",
@@ -381,6 +403,7 @@
   "prélèvement",
   "publicité",
   "puis",
+  "puisque",
   "pull",
   "pâtisserie",
   "père",
@@ -392,6 +415,7 @@
   "quatre",
   "quatre-vingt-dix",
   "quatre-vingts",
+  "quelqu'un",
   "quelques",
   "quinze",
   "quotidien",
@@ -466,6 +490,7 @@
   "stress",
   "supermarché",
   "surgelés",
+  "surtout",
   "syndicat",
   "séance",
   "sécheresse",
@@ -489,6 +514,7 @@
   "tgv",
   "thé",
   "théâtre",
+  "toi",
   "tomate",
   "ton",
   "toujours",
@@ -557,6 +583,9 @@
  "oblici": {
   "abonnements": [
    "abonnement"
+  ],
+  "abords": [
+   "abord"
   ],
   "actualités": [
    "actualité"
@@ -1110,6 +1139,102 @@
   "commandés": [
    "commander"
   ],
+  "commence": [
+   "commencer"
+  ],
+  "commencent": [
+   "commencer"
+  ],
+  "commencera": [
+   "commencer"
+  ],
+  "commencerai": [
+   "commencer"
+  ],
+  "commenceraient": [
+   "commencer"
+  ],
+  "commencerais": [
+   "commencer"
+  ],
+  "commencerait": [
+   "commencer"
+  ],
+  "commenceras": [
+   "commencer"
+  ],
+  "commencerez": [
+   "commencer"
+  ],
+  "commenceriez": [
+   "commencer"
+  ],
+  "commencerions": [
+   "commencer"
+  ],
+  "commencerons": [
+   "commencer"
+  ],
+  "commenceront": [
+   "commencer"
+  ],
+  "commences": [
+   "commencer"
+  ],
+  "commencez": [
+   "commencer"
+  ],
+  "commenciez": [
+   "commencer"
+  ],
+  "commencions": [
+   "commencer"
+  ],
+  "commencèrent": [
+   "commencer"
+  ],
+  "commencé": [
+   "commencer"
+  ],
+  "commencée": [
+   "commencer"
+  ],
+  "commencées": [
+   "commencer"
+  ],
+  "commencés": [
+   "commencer"
+  ],
+  "commença": [
+   "commencer"
+  ],
+  "commençai": [
+   "commencer"
+  ],
+  "commençaient": [
+   "commencer"
+  ],
+  "commençais": [
+   "commencer"
+  ],
+  "commençait": [
+   "commencer"
+  ],
+  "commençant": [
+   "commencer"
+  ],
+  "commenças": [
+   "commencer"
+  ],
+  "commençons": [
+   "commencer"
+  ],
+  "commençâmes": [
+   "commencer"
+  ],
+  "commençât": [
+   "commencer"
+  ],
   "commissariats": [
    "commissariat"
   ],
@@ -1362,8 +1487,113 @@
   "cousins": [
    "cousin"
   ],
+  "croie": [
+   "croire"
+  ],
+  "croient": [
+   "croire"
+  ],
+  "croies": [
+   "croire"
+  ],
+  "croira": [
+   "croire"
+  ],
+  "croirai": [
+   "croire"
+  ],
+  "croiraient": [
+   "croire"
+  ],
+  "croirais": [
+   "croire"
+  ],
+  "croirait": [
+   "croire"
+  ],
+  "croiras": [
+   "croire"
+  ],
+  "croirez": [
+   "croire"
+  ],
+  "croiriez": [
+   "croire"
+  ],
+  "croirions": [
+   "croire"
+  ],
+  "croirons": [
+   "croire"
+  ],
+  "croiront": [
+   "croire"
+  ],
+  "crois": [
+   "croire"
+  ],
+  "croit": [
+   "croire"
+  ],
+  "croyaient": [
+   "croire"
+  ],
+  "croyais": [
+   "croire"
+  ],
+  "croyait": [
+   "croire"
+  ],
+  "croyant": [
+   "croire"
+  ],
+  "croyez": [
+   "croire"
+  ],
+  "croyiez": [
+   "croire"
+  ],
+  "croyions": [
+   "croire"
+  ],
+  "croyons": [
+   "croire"
+  ],
+  "cru": [
+   "croire"
+  ],
+  "crue": [
+   "croire"
+  ],
+  "crues": [
+   "croire"
+  ],
+  "crurent": [
+   "croire"
+  ],
+  "crus": [
+   "croire"
+  ],
+  "crusse": [
+   "croire"
+  ],
+  "crussent": [
+   "croire"
+  ],
+  "crusses": [
+   "croire"
+  ],
+  "crut": [
+   "croire"
+  ],
   "crédits": [
    "crédit"
+  ],
+  "crûmes": [
+   "croire"
+  ],
+  "crût": [
+   "croire"
   ],
   "cuirs": [
    "cuir"
@@ -1825,6 +2055,93 @@
   "détendît": [
    "détendre"
   ],
+  "dîna": [
+   "dîner"
+  ],
+  "dînai": [
+   "dîner"
+  ],
+  "dînaient": [
+   "dîner"
+  ],
+  "dînais": [
+   "dîner"
+  ],
+  "dînait": [
+   "dîner"
+  ],
+  "dînant": [
+   "dîner"
+  ],
+  "dîne": [
+   "dîner"
+  ],
+  "dînent": [
+   "dîner"
+  ],
+  "dînera": [
+   "dîner"
+  ],
+  "dînerai": [
+   "dîner"
+  ],
+  "dîneraient": [
+   "dîner"
+  ],
+  "dînerais": [
+   "dîner"
+  ],
+  "dînerait": [
+   "dîner"
+  ],
+  "dîneras": [
+   "dîner"
+  ],
+  "dînerez": [
+   "dîner"
+  ],
+  "dîneriez": [
+   "dîner"
+  ],
+  "dînerions": [
+   "dîner"
+  ],
+  "dînerons": [
+   "dîner"
+  ],
+  "dîneront": [
+   "dîner"
+  ],
+  "dîners": [
+   "dîner"
+  ],
+  "dînes": [
+   "dîner"
+  ],
+  "dînez": [
+   "dîner"
+  ],
+  "dîniez": [
+   "dîner"
+  ],
+  "dînions": [
+   "dîner"
+  ],
+  "dînons": [
+   "dîner"
+  ],
+  "dînâmes": [
+   "dîner"
+  ],
+  "dînât": [
+   "dîner"
+  ],
+  "dînèrent": [
+   "dîner"
+  ],
+  "dîné": [
+   "dîner"
+  ],
   "emballa": [
    "emballer"
   ],
@@ -1968,6 +2285,9 @@
   "enregistrements": [
    "enregistrement"
   ],
+  "ensembles": [
+   "ensemble"
+  ],
   "ensoleillée": [
    "ensoleillé"
   ],
@@ -2076,6 +2396,9 @@
   ],
   "environnements": [
    "environnement"
+  ],
+  "exemples": [
+   "exemple"
   ],
   "expositions": [
    "exposition"
@@ -2468,6 +2791,12 @@
   "heures": [
    "heure"
   ],
+  "heureuse": [
+   "heureux"
+  ],
+  "heureuses": [
+   "heureux"
+  ],
   "hivers": [
    "hiver"
   ],
@@ -2709,6 +3038,15 @@
   ],
   "logiciels": [
    "logiciel"
+  ],
+  "longs": [
+   "long"
+  ],
+  "longue": [
+   "long"
+  ],
+  "longues": [
+   "long"
   ],
   "loyers": [
    "loyer"
@@ -3169,6 +3507,9 @@
   ],
   "passeports": [
    "passeport"
+  ],
+  "pauvres": [
+   "pauvre"
   ],
   "peaux": [
    "peau"
@@ -4201,6 +4542,9 @@
   ],
   "surgèle": [
    "surgelés"
+  ],
+  "surtouts": [
+   "surtout"
   ],
   "syndicats": [
    "syndicat"
