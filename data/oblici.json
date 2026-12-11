@@ -528,6 +528,7 @@
   "tôt",
   "un",
   "urgence",
+  "urgences",
   "vacances",
   "vaccin",
   "valise",
@@ -4605,6 +4606,9 @@
   ],
   "têtes": [
    "tête"
+  ],
+  "urgence": [
+   "urgences"
   ],
   "urgences": [
    "urgence"

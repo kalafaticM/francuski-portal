@@ -783,7 +783,7 @@
     },
     {
       "fr": "composter",
-      "sr": "poništiti kartu",
+      "sr": "overiti kartu (u aparatu)",
       "tip": "reč",
       "nivo": "B2",
       "napomena": "",
@@ -1345,12 +1345,13 @@
     },
     {
       "fr": "composter",
-      "sr": "kompostirati kartu",
+      "sr": "overiti kartu (u aparatu)",
       "tip": "reč",
       "nivo": "B2",
       "napomena": "",
       "primer": {
-        "fr": "Composez votre billet avant de monter!"
+        "fr": "Compostez votre billet avant de monter !",
+        "sr": "overite kartu pre nego što uđete."
       },
       "izvor": [
         "portal"

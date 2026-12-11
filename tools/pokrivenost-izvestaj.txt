@@ -9,15 +9,15 @@ IZVORI
   infobooks   18 tekstova,  930152 reči, prepoznato  99.1%, 13235 različitih lema
              InfoBooks, „French for beginners“, knjige čiji PDF može da se preuzme, https://infobooks.org/free-pdf-books/french-books/french-for-beginners/
 
-REČNIK PORTALA: 1477 stavki (izraz 835, reč 573, dijalog 69)
-  pokrivenih lema: 1176 (kao glavna reč stavke: 539, samo u izrazu ili dijalogu: 637)
+REČNIK PORTALA: 1478 stavki (izraz 835, reč 574, dijalog 69)
+  pokrivenih lema: 1177 (kao glavna reč stavke: 539, samo u izrazu ili dijalogu: 638)
 
 1) POKRIVENOST LEMA PO IZVORU
    izvor       |  sve leme: pokriveno       | bez funkcijskih: pokriveno | udeo pokrivenih reči u tekstu
    lingua      |   480 /   841  57.1% |   413 /   762  54.2% |  89.1%
    gutenberg   |   540 /  1554  34.7% |   459 /  1443  31.8% |  78.2%
-   infobooks   |  1007 / 13235   7.6% |   923 / 13041   7.1% |  76.3%
-   ukupno      |  1031 / 13387   7.7% |   947 / 13193   7.2% |  76.4%
+   infobooks   |  1008 / 13235   7.6% |   924 / 13041   7.1% |  76.3%
+   ukupno      |  1032 / 13387   7.7% |   948 / 13193   7.2% |  76.4%
    (udeo pokrivenih reči u tekstu: koliki deo svih reči u tekstu ima lemu koja je u rečniku portala)
 
 2) NAJČEŠĆE LEME (po zbirnoj učestalosti)
@@ -31,7 +31,7 @@ REČNIK PORTALA: 1477 stavki (izraz 835, reč 573, dijalog 69)
    gutenberg        prvih  500 punoznačnih u tom izvoru: pokriveno  285  57.0%
    infobooks        prvih  500 punoznačnih u tom izvoru: pokriveno  281  56.2%
 
-3) PUNOZNAČNE LEME KOJE NEDOSTAJU, po zbirnoj učestalosti (prvih 300 od 12246)
+3) PUNOZNAČNE LEME KOJE NEDOSTAJU, po zbirnoj učestalosti (prvih 300 od 12245)
    rang  lema                   vrsta        lingua  gutenberg  infobooks
       1. verbe                  NOM                        115          3
       2. apercevoir             VER                         91        436

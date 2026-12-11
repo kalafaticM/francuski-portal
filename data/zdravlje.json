@@ -760,7 +760,7 @@
     },
     {
       "fr": "la posologie",
-      "sr": "uputstvo za upotrebu",
+      "sr": "doziranje (koliko leka i kada)",
       "tip": "reč",
       "nivo": "B2",
       "napomena": "",
@@ -1368,16 +1368,31 @@
     },
     {
       "fr": "l'urgence",
-      "sr": "hitna pomoć",
+      "sr": "hitnost; hitan slučaj",
       "tip": "reč",
       "nivo": "A2",
       "napomena": "",
       "primer": {
-        "fr": "Il faut aller aux urgences."
+        "fr": "En cas d'urgence, appelez le 15.",
+        "sr": "u slučaju hitnosti, pozovite 15."
       },
       "izvor": [
         "portal"
       ]
+    },
+    {
+      "fr": "les urgences",
+      "sr": "hitni prijem (u bolnici)",
+      "tip": "reč",
+      "nivo": "A2",
+      "napomena": "Množina. Hitna medicinska pomoć (vozilo i poziv) je „le SAMU“, broj 15.",
+      "izvor": [
+        "autor"
+      ],
+      "primer": {
+        "fr": "Il est aux urgences.",
+        "sr": "on je na hitnom prijemu."
+      }
     },
     {
       "fr": "la blessure",
@@ -1498,7 +1513,7 @@
     },
     {
       "fr": "la posologie",
-      "sr": "uputstvo za upotrebu",
+      "sr": "doziranje (koliko leka i kada)",
       "tip": "reč",
       "nivo": "B2",
       "napomena": "",

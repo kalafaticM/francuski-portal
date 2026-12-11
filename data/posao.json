@@ -147,8 +147,8 @@
       ]
     },
     {
-      "fr": "Veuillez agréer mes salutations",
-      "sr": "Izvolite primiti moje pozdrave (završnica)",
+      "fr": "Veuillez agréer, Madame, Monsieur, mes salutations distinguées",
+      "sr": "Primite izraze mog poštovanja (završnica pisma)",
       "tip": "izraz",
       "nivo": "B2",
       "napomena": "",
@@ -160,7 +160,7 @@
     },
     {
       "fr": "Cordialement,",
-      "sr": "S poštovanjem, (manje formalno)",
+      "sr": "Srdačno, (završetak mejla)",
       "tip": "izraz",
       "nivo": "B2",
       "napomena": "",
