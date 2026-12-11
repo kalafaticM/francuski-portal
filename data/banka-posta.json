@@ -245,7 +245,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k4",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -257,7 +257,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k4",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -269,7 +269,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k4",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -281,7 +281,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k4",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -293,7 +293,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k4",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -305,7 +305,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k4",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -317,7 +317,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k4",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -329,7 +329,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k4",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -341,7 +341,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k4",
+      "odeljak": "k8",
       "izvor": [
         "autor"
       ]
@@ -353,7 +353,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k4",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -365,7 +365,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k4",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -377,7 +377,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k4",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -389,7 +389,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k5",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -401,7 +401,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k5",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -413,7 +413,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k5",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -425,7 +425,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -437,7 +437,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -449,7 +449,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k5",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -461,7 +461,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k5",
+      "odeljak": "k10",
       "izvor": [
         "autor"
       ]
@@ -473,7 +473,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -485,7 +485,7 @@
       "nivo": "A2",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k5",
+      "odeljak": "k9",
       "izvor": [
         "autor"
       ]
@@ -497,7 +497,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -509,7 +509,7 @@
       "nivo": "A1",
       "napomena": "",
       "situacija": "banka",
-      "odeljak": "k5",
+      "odeljak": "k7",
       "izvor": [
         "autor"
       ]
@@ -877,6 +877,402 @@
       "izvor": [
         "portal"
       ]
+    },
+    {
+      "fr": "Je voudrais ouvrir un compte.",
+      "sr": "želeo bih da otvorim račun.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Il faut un justificatif de domicile ?",
+      "sr": "da li treba dokaz o prebivalištu?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„Un justificatif de domicile“ = npr. račun za struju ili stanarinu.",
+      "situacija": "banka",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Voici ma pièce d'identité.",
+      "sr": "izvolite moj lični dokument.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "„Pièce d'identité“ je opšti naziv za ličnu kartu ili pasoš.",
+      "situacija": "banka",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais un compte courant.",
+      "sr": "želeo bih tekući račun.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais un compte d'épargne.",
+      "sr": "želeo bih štedni račun.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quels sont les frais de tenue de compte ?",
+      "sr": "kolika je naknada za vođenje računa?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„Les frais“ su uvek u množini.",
+      "situacija": "banka",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais une carte bancaire.",
+      "sr": "želeo bih platnu karticu.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Ma carte ne marche pas.",
+      "sr": "moja kartica ne radi.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le distributeur a avalé ma carte.",
+      "sr": "bankomat mi je progutao karticu.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k10",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais modifier mon adresse.",
+      "sr": "želeo bih da promenim adresu.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais clôturer mon compte.",
+      "sr": "želeo bih da zatvorim račun.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k7",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais retirer deux cents euros.",
+      "sr": "želeo bih da podignem dvesta evra.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Le plafond de retrait est de combien ?",
+      "sr": "koliki je limit za podizanje novca?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais déposer un chèque.",
+      "sr": "želeo bih da uplatim ček.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais faire un virement à l'étranger.",
+      "sr": "želeo bih da izvršim prenos u inostranstvo.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quels sont les frais pour un virement international ?",
+      "sr": "kolika je naknada za međunarodni prenos?",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Voici mon IBAN.",
+      "sr": "izvolite moj IBAN.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais mettre en place un virement permanent.",
+      "sr": "želeo bih da uvedem stalni nalog.",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "„Un virement permanent“ = stalni nalog (npr. za kiriju).",
+      "situacija": "banka",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais changer des dinars en euros.",
+      "sr": "želeo bih da promenim dinare u evre.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais connaître mon solde.",
+      "sr": "želeo bih da znam stanje na računu.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k8",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "J'ai été débité deux fois.",
+      "sr": "skinuli su mi novac dvaput.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„Débiter“ = skinuti sa računa.",
+      "situacija": "banka",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais contester ce prélèvement.",
+      "sr": "želeo bih da osporim ovo terećenje.",
+      "tip": "izraz",
+      "nivo": "B2",
+      "napomena": "„Un prélèvement“ = automatsko terećenje računa.",
+      "situacija": "banka",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Mon compte est bloqué.",
+      "sr": "moj račun je blokiran.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je suis à découvert.",
+      "sr": "u minusu sam.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„Découvert“ = dozvoljeno ili nedozvoljeno prekoračenje računa.",
+      "situacija": "banka",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "J'ai oublié mon mot de passe.",
+      "sr": "zaboravio sam lozinku.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je n'arrive pas à me connecter à mon compte en ligne.",
+      "sr": "ne uspevam da se prijavim na svoj onlajn račun.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais faire une réclamation.",
+      "sr": "želeo bih da podnesem reklamaciju.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quels sont les frais bancaires ?",
+      "sr": "koje su bankarske naknade?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je ne comprends pas ces frais.",
+      "sr": "ne razumem ove naknade.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais demander un prêt.",
+      "sr": "želeo bih da zatražim kredit.",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "„Un prêt“ = kredit; „un crédit“ se takođe koristi.",
+      "situacija": "banka",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Quel est le taux d'intérêt ?",
+      "sr": "kolika je kamatna stopa?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Combien dois-je rembourser par mois ?",
+      "sr": "koliko moram da vraćam mesečno?",
+      "tip": "izraz",
+      "nivo": "B1",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
+    },
+    {
+      "fr": "Je voudrais parler à mon conseiller.",
+      "sr": "želeo bih da razgovaram sa svojim savetnikom.",
+      "tip": "izraz",
+      "nivo": "A2",
+      "napomena": "",
+      "situacija": "banka",
+      "odeljak": "k9",
+      "izvor": [
+        "autor"
+      ]
     }
   ],
   "situacije": {
@@ -908,13 +1304,27 @@
           "red": [
             {
               "vrsta": "fraze",
-              "naslov": "💬 Molbe i pitanja",
-              "odeljak": "k4"
+              "naslov": "🏦 Račun",
+              "odeljak": "k7"
             },
             {
               "vrsta": "fraze",
-              "naslov": "🗣️ Odgovori, reakcije i problemi",
-              "odeljak": "k5"
+              "naslov": "💳 Kartica i PIN",
+              "odeljak": "k10"
+            }
+          ]
+        },
+        {
+          "red": [
+            {
+              "vrsta": "fraze",
+              "naslov": "💶 Bankomat, uplate i prenosi",
+              "odeljak": "k8"
+            },
+            {
+              "vrsta": "fraze",
+              "naslov": "🛠️ Problemi, naknade i krediti",
+              "odeljak": "k9"
             }
           ]
         }

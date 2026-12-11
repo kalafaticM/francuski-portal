@@ -9,29 +9,29 @@ IZVORI
   infobooks   18 tekstova,  930152 reči, prepoznato  99.1%, 13235 različitih lema
              InfoBooks, „French for beginners“, knjige čiji PDF može da se preuzme, https://infobooks.org/free-pdf-books/french-books/french-for-beginners/
 
-REČNIK PORTALA: 1418 stavki (izraz 802, reč 547, dijalog 69)
-  pokrivenih lema: 1145 (kao glavna reč stavke: 513, samo u izrazu ili dijalogu: 632)
+REČNIK PORTALA: 1451 stavki (izraz 835, reč 547, dijalog 69)
+  pokrivenih lema: 1155 (kao glavna reč stavke: 513, samo u izrazu ili dijalogu: 642)
 
 1) POKRIVENOST LEMA PO IZVORU
    izvor       |  sve leme: pokriveno       | bez funkcijskih: pokriveno | udeo pokrivenih reči u tekstu
-   lingua      |   468 /   841  55.6% |   404 /   762  53.0% |  88.4%
-   gutenberg   |   523 /  1554  33.7% |   449 /  1443  31.1% |  77.6%
-   infobooks   |   977 / 13235   7.4% |   902 / 13041   6.9% |  75.4%
-   ukupno      |  1001 / 13387   7.5% |   926 / 13193   7.0% |  75.5%
+   lingua      |   469 /   841  55.8% |   405 /   762  53.1% |  88.5%
+   gutenberg   |   525 /  1554  33.8% |   451 /  1443  31.3% |  77.6%
+   infobooks   |   986 / 13235   7.4% |   911 / 13041   7.0% |  75.4%
+   ukupno      |  1010 / 13387   7.5% |   935 / 13193   7.1% |  75.5%
    (udeo pokrivenih reči u tekstu: koliki deo svih reči u tekstu ima lemu koja je u rečniku portala)
 
 2) NAJČEŠĆE LEME (po zbirnoj učestalosti)
    sve leme         prvih  100: pokriveno   98  98.0%
    sve leme         prvih  500: pokriveno  365  73.0%
-   sve leme         prvih 1000: pokriveno  526  52.6%
+   sve leme         prvih 1000: pokriveno  528  52.8%
    bez funkcijskih  prvih  100: pokriveno   91  91.0%
    bez funkcijskih  prvih  500: pokriveno  335  67.0%
-   bez funkcijskih  prvih 1000: pokriveno  482  48.2%
-   lingua           prvih  500 punoznačnih u tom izvoru: pokriveno  327  65.4%
-   gutenberg        prvih  500 punoznačnih u tom izvoru: pokriveno  279  55.8%
-   infobooks        prvih  500 punoznačnih u tom izvoru: pokriveno  273  54.6%
+   bez funkcijskih  prvih 1000: pokriveno  484  48.4%
+   lingua           prvih  500 punoznačnih u tom izvoru: pokriveno  328  65.6%
+   gutenberg        prvih  500 punoznačnih u tom izvoru: pokriveno  280  56.0%
+   infobooks        prvih  500 punoznačnih u tom izvoru: pokriveno  274  54.8%
 
-3) PUNOZNAČNE LEME KOJE NEDOSTAJU, po zbirnoj učestalosti (prvih 300 od 12267)
+3) PUNOZNAČNE LEME KOJE NEDOSTAJU, po zbirnoj učestalosti (prvih 300 od 12258)
    rang  lema                   vrsta        lingua  gutenberg  infobooks
       1. verbe                  NOM                        115          3
       2. apercevoir             VER                         91        436
@@ -316,23 +316,23 @@ REČNIK PORTALA: 1418 stavki (izraz 802, reč 547, dijalog 69)
     281. état                   NOM                          2        283
     282. condamner              VER                          6         84
     283. brun                   ADJ               2                    42
-    284. étranger               NOM                          4        182
-    285. région                 NOM               2                    39
-    286. tantôt                 ADV                          4        179
-    287. pleurer                VER                          3        226
-    288. mur                    NOM               1                   204
-    289. rêve                   NOM                          5        125
-    290. intérieur              NOM               1          2        101
-    291. vêtement               NOM               1          2        100
-    292. scène                  NOM                          5        120
-    293. type                   NOM               2                    29
-    294. mécanicien             NOM               2                    27
-    295. vive                   ONO               1          2         96
-    296. linge                  NOM                          7         17
-    297. cacher                 VER                          2        264
-    298. mathématique           NOM               2                    24
-    299. tenue                  NOM               2                    24
-    300. ennuyeux               ADJ               2                    23
+    284. région                 NOM               2                    39
+    285. tantôt                 ADV                          4        179
+    286. pleurer                VER                          3        226
+    287. mur                    NOM               1                   204
+    288. rêve                   NOM                          5        125
+    289. intérieur              NOM               1          2        101
+    290. vêtement               NOM               1          2        100
+    291. scène                  NOM                          5        120
+    292. type                   NOM               2                    29
+    293. mécanicien             NOM               2                    27
+    294. vive                   ONO               1          2         96
+    295. linge                  NOM                          7         17
+    296. cacher                 VER                          2        264
+    297. mathématique           NOM               2                    24
+    298. ennuyeux               ADJ               2                    23
+    299. revue                  NOM                          7         13
+    300. aigle                  NOM               2                    20
 
 4) FUNKCIJSKE LEME KOJE NEDOSTAJU (119), po zbirnoj učestalosti
    lorsque (CON), toi (PRO:per), cela (PRO:dem), autres (PRO:ind), eux (PRO:per), dont (PRO:rel), ni (CON), celle (PRO:dem), l'un (PRO:ind), ceux (PRO:dem), celui (PRO:dem), rez (PRE), d'autres (ADJ:ind), nôtre (PRO:pos), puisque (CON), malgré (PRE), auprès (PRE), parmi (PRE), aucun (ADJ:ind), chacun (PRO:ind), certains (ADJ:ind), l'une (PRO:ind), lui-même (PRO:per), laquelle (PRO:rel), grâce (PRE), quoique (CON), dès (PRE), sauf (PRE), aucune (ADJ:ind), lequel (PRO:rel), certaines (ADJ:ind), tienne (PRO:pos), miennes (PRO:pos), selon (PRE), celui-ci (PRO:dem), tel (ADJ:ind), hors (PRE), telle (ADJ:ind), sienne (PRO:pos), celles (PRO:dem), vôtre (PRO:pos), moi-même (PRO:per), par-dessus (PRE), elle-même (PRO:per), mienne (PRO:pos), auquel (PRO:rel), mien (PRO:pos), uns (PRO:ind), ceci (PRO:dem), sien (PRO:pos), sinon (CON), siens (PRO:pos), celle-ci (PRO:dem), toi-même (PRO:per), nul (ADJ:ind), quelques-uns (PRO:ind), miens (PRO:pos), lesquels (PRO:rel), nôtres (PRO:pos), vôtres (PRO:pos), envers (PRE), durant (PRE), siennes (PRO:pos), tien (PRO:pos), tiennes (PRO:pos), eux-mêmes (PRO:per), excepté (PRE), lesquelles (PRO:rel), nulle (ADJ:ind), duquel (PRO:rel), chacune (PRO:ind), soi (PRO:per), telles (ADJ:ind), auxquelles (PRO:rel), vous-même (PRO:per), ceux-ci (PRO:dem), tels (ADJ:ind), celui-là (PRO:dem), auxquels (PRO:rel), diverses (ADJ:ind), …
