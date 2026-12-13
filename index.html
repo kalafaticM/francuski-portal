@@ -561,6 +561,20 @@
   }
   .say:hover { border-color: var(--gold); }
   body.ima-glas .say { display: inline-flex; }
+  /* u karticama situacija dugme ne sme da poveća visinu reda (negativne margine ga „uvlače“ u red) */
+  .dl-fr .say, .fr-cell .say, .vocab-fr .say { margin-top: -0.3rem; margin-bottom: -0.3rem; }
+  @media (max-width: 720px) {
+    /* površina za dodir 44×44 (nevidljivi ::after oko dugmeta od 26px), bez širenja redova */
+    .say { position: relative; }
+    .say::after { content: ""; position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; transform: translate(-50%, -50%); }
+  }
+  /* poruka kad nema francuskog glasa (jedna, na vrhu sadržaja) */
+  .glas-nema {
+    display: none; margin: 0 0 1.5rem; padding: 0.6rem 0.9rem;
+    font-size: 0.82rem; color: rgba(245,238,220,0.6);
+    border: 1px dashed rgba(201,168,76,0.3); border-radius: 8px;
+  }
+  body.glas-proveren:not(.ima-glas) .glas-nema { display: block; }
   .vmodal-btns { display: flex; gap: 0.5rem; align-items: center; }
   .vz-body { padding: 1.2rem 1.5rem 1.5rem; }
   .vz-ctrl { display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: center; margin-bottom: 1.2rem; }
@@ -818,6 +832,8 @@
 
 <main>
 
+<p class="glas-nema" role="note">🔊 Izgovor nije dostupan: ovaj pretraživač nema francuski glas. Probaj Chrome ili Edge uz internet, ili dodaj francuski glas u podešavanjima sistema.</p>
+
 <!-- Situacije (Kafić … Hotel) crta js/portal.js iz data/*.json -->
 
 <!-- ═══════════════════════════════ VOKABULAR ═══════════════════════════════ -->
@@ -997,6 +1013,7 @@
 <script src="data/podaci.js"></script>
 <script src="data/knjige/katalog.js"></script>
 <script src="js/recnik.js"></script>
+<script src="js/glas.js"></script>
 <script src="js/portal.js"></script>
 </body>
 </html>

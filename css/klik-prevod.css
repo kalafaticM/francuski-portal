@@ -34,6 +34,7 @@
   cursor: pointer; font-size: 0.85rem;
   display: flex; align-items: center; justify-content: center;
 }
+body:not(.ima-glas) #pop-say { display: none; } /* nema francuskog glasa: js/glas.js */
 #pop-tr { margin-top: 0.4rem; font-size: 1rem; color: var(--cream, #f5eedc); }
 #pop-tr.muted { color: rgba(245,238,220,0.5); font-style: italic; font-size: 0.88rem; }
 #pop .btn {

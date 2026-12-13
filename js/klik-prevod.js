@@ -3,7 +3,7 @@
 //   1) rečnik portala (data/podaci.js + js/recnik.js), tačan i osnovni oblik reči; ništa se ne šalje;
 //   2) spoljni prevod (Google Prevodilac), uz oznaku „⚠ automatski prevod, proveri“.
 //      Šalje se samo reč (malim slovima) ili, na zahtev, rečenica; bez kolačića i bez adrese stranice.
-// Koriste ga citac.html i biblioteka.html. Stil je u css/klik-prevod.css.
+// Koriste ga citac.html i biblioteka.html. Stil je u css/klik-prevod.css. Izgovor: js/glas.js (učitati pre ovog fajla).
 //
 // API (window.KlikPrevod):
 //   prikazi(kontejner, tekst)          ceo tekst kao rečenice sa klikabilnim rečima
@@ -252,12 +252,9 @@
     placePop(current.wEl);
   }
 
+  // isti glas i ista provera kao u portalu (js/glas.js); bez francuskog glasa 🔊 je sakriven (css)
   function izgovori() {
-    if (!current || !('speechSynthesis' in window)) return;
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(current.word);
-    u.lang = 'fr-FR';
-    speechSynthesis.speak(u);
+    if (current && window.Glas) Glas.izgovori(current.word);
   }
 
   document.addEventListener('click', zatvori);

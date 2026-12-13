@@ -30,7 +30,7 @@ U navigaciji na vrhu bira se jedan od tabova:
 - **Vokabular:** reči i izrazi po temama, sa prevodom, nivoom (A1–B2), napomenom i primerom rečenice. Klik na temu otvara tabelu sa prevodom i primerom rečenice, a polje za pretragu u njoj filtrira reči. Broj tema i stavki u zaglavlju Vokabulara računa se iz podataka.
   - **Pretraga kroz sve teme** traži i francuski i srpski. Akcenti i kvačice se ne moraju kucati („cafe“ nalazi „café“, „cesto“ nalazi „često“). Ako upit ima više reči, svaka mora da postoji u reči, prevodu, napomeni ili primeru. Tačan pogodak ide prvi. Rezultat prikazuje temu i nivo, a klik na temu je otvara.
   - **Filter po nivou** (Svi, A1, A2, B1, B2) važi za kartice tema, pretragu, tabelu teme i vežbanje. Izabrani nivo se pamti.
-  - **🔊 Izgovor** postoji u rezultatima pretrage, u tabeli teme i na karticama za vežbanje. Dugme se vidi samo ako pretraživač ima francuski glas.
+  - **🔊 Izgovor** postoji u karticama situacija (dijalozi, fraze, pojmovi), u rezultatima pretrage, u tabeli teme i na karticama za vežbanje. Dugme se vidi samo ako pretraživač ima francuski glas; ako ga nema, na vrhu stranice piše da izgovor nije dostupan. Pre izgovora se iz teksta uklanjaju nastavci u zagradama („Enchanté(e)“ → „Enchanté“) i „…“.
   - **🃏 Vežbanje:** do 20 nasumičnih kartica iz izabrane teme (ili svih tema) i nivoa. „Otkrij prevod“ pokazuje srpski, posle čega biraš „Znam“ ili „Ne znam“. Kartica koju ne znaš vraća se posle još tri kartice. Na kraju se vidi koliko reči si znao/la iz prvog pokušaja i koje treba ponoviti.
 - **Gramatika:** 12 tema B1–B2 sa tabelama, pravilima i primerima.
 - **Kviz:** 4 kategorije (Vokabular, Gramatika, Fraze, Mešovito). Svaka runda ima 20 nasumičnih pitanja iz seta od 40.
@@ -59,6 +59,7 @@ Sve mora ostati u istoj strukturi foldera, jer se datoteke povezuju relativnim p
 | `biblioteka.html` | Biblioteka: knjige u javnom vlasništvu, po poglavljima, sa prevodom na klik |
 | `js/portal.js` | Prikaz situacija, Vokabulara, Gramatike i Kviza iz podataka |
 | `js/recnik.js` | Pretraga rečnika po obliku reči (čitač, biblioteka) i pretraga kroz sve teme (Vokabular) |
+| `js/glas.js` | Izgovor: provera francuskog glasa i govor, zajednički za portal, čitač i biblioteku |
 | `js/klik-prevod.js`, `css/klik-prevod.css` | Prevod na klik (rečnik, pa Google), zajednički za čitač i biblioteku |
 | `data/*.json` | Sav sadržaj: jedna datoteka po temi, plus `teme.json` (redosled), `gramatika.json` i `kviz.json` |
 | `data/oblici.json` | Oblici reči (množina, rod, glagolski oblici), izvedeni iz Lexique-a; **generisan** |
@@ -253,7 +254,7 @@ Pre `git push` proveri da su `data/podaci.js` i `data/oblici.json` osveženi (`n
 | „Biblioteka za PDF nije učitana“ | Nema internet veze ili je cdnjs.cloudflare.com blokiran. TXT i nalepljen tekst rade i bez nje. |
 | „Prevod trenutno nije dostupan“ | Proveri internet vezu. Ako veza radi, Google je verovatno privremeno ograničio pristup, pa pokušaj kasnije. |
 | PDF se otvori, ali nema teksta | PDF je skeniran. Potraži verziju sa pravim tekstom ili TXT. |
-| 🔊 ne izgovara ništa | Pretraživač nema instaliran francuski glas. Dodaj ga u podešavanjima govora operativnog sistema. |
+| 🔊 se ne vidi, a na vrhu piše „Izgovor nije dostupan“ | Pretraživač nema francuski glas. Probaj Chrome ili Edge uz internet, ili dodaj francuski glas u podešavanjima govora operativnog sistema. |
 | Promena u JSON-u se ne vidi na portalu | Nisi pokrenuo `node tools/build.js`, ili pretraživač kešira staru verziju: pritisni Ctrl+F5. |
 | Ne prikazuje se nijedna situacija | Raspored neke situacije pominje karticu `greske` ili `zasto`, a situacija nema taj deo. Pokreni `node tools/provera.js`: javlja koja je situacija u pitanju. Ukloni karticu iz rasporeda ili dodaj sadržaj. |
 

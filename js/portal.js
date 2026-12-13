@@ -19,19 +19,19 @@ function renderKartica(k, sit, stavke, cls, sid) {
   let body = '';
   if (k.vrsta === 'dijalog') {
     body = `<div class="dialogue">${st.map(s =>
-      `<div class="dl-line"><span class="dl-who${s.strana === 'b' ? ' b' : ''}">${esc(s.govornik)}</span><div class="dl-content"><div class="dl-fr">${esc(s.fr)}</div><div class="dl-sr">${esc(s.sr)}</div></div></div>`).join('')}</div>`;
+      `<div class="dl-line"><span class="dl-who${s.strana === 'b' ? ' b' : ''}">${esc(s.govornik)}</span><div class="dl-content"><div class="dl-fr" lang="fr">${dugmeGovor(s.fr)}${esc(s.fr)}</div><div class="dl-sr">${esc(s.sr)}</div></div></div>`).join('')}</div>`;
   } else if (k.vrsta === 'fraze') {
     const skriveno = st.length > PRAG ? st.length - VIDLJIVO : 0;
     const id = `fraze-${sid}-${k.odeljak}`;
     body = `<table class="phrase-table"${skriveno ? ` id="${esc(id)}"` : ''}>${st.map((s, i) =>
-      `<tr${skriveno && i >= VIDLJIVO ? ' class="tr-vise"' : ''}><td class="fr-cell">${esc(s.fr)}</td><td class="sr-cell">${esc(s.sr)}</td></tr>`).join('')}</table>`;
+      `<tr${skriveno && i >= VIDLJIVO ? ' class="tr-vise"' : ''}><td class="fr-cell" lang="fr">${dugmeGovor(s.fr)}${esc(s.fr)}</td><td class="sr-cell">${esc(s.sr)}</td></tr>`).join('')}</table>`;
     if (skriveno) {
       body += `<button type="button" class="vbtn vise-btn" aria-expanded="false" aria-controls="${esc(id)}" data-skriveno="${skriveno}">Prikaži još (${skriveno})</button>`;
       cls += ' skraceno';
     }
   } else if (k.vrsta === 'pojmovi') {
     body = `<div class="vocab-grid">${st.map(s =>
-      `<div class="vocab-item"><div class="vocab-fr">${esc(s.fr)}</div><div class="vocab-sr">${esc(s.sr)}</div></div>`).join('')}</div>`;
+      `<div class="vocab-item"><div class="vocab-fr" lang="fr">${dugmeGovor(s.fr)}${esc(s.fr)}</div><div class="vocab-sr">${esc(s.sr)}</div></div>`).join('')}</div>`;
   } else if (k.vrsta === 'zasto') {
     body = `<ul class="why-list">${(sit.zasto[k.odeljak] || []).map(h => `<li>${h}</li>`).join('')}</ul>`;
   } else if (k.vrsta === 'greske') {
@@ -189,29 +189,14 @@ function postaviNivo(n) {
   if (otvorenaTema && document.getElementById('vmodal').classList.contains('open')) openVocab(otvorenaTema);
 }
 
-// ── IZGOVOR (speechSynthesis, fr-FR); dugme 🔊 se vidi samo ako postoji francuski glas ──
-let glasFr = null;
-function proveriGlas() {
-  glasFr = speechSynthesis.getVoices().find(v => /^fr([-_]|$)/i.test(v.lang)) || null;
-  document.body.classList.toggle('ima-glas', !!glasFr);
+// ── IZGOVOR: provera glasa i govor su u js/glas.js; dugme 🔊 se vidi samo uz body.ima-glas ──
+// function (ne const): renderKartica ga poziva pre ove linije, pri prvom crtanju situacija
+function dugmeGovor(fr) {
+  return `<button class="say" type="button" data-say="${esc(fr)}" title="Izgovor" aria-label="Izgovori na francuskom">🔊</button>`;
 }
-if ('speechSynthesis' in window) {
-  proveriGlas();
-  if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', proveriGlas);
-  else speechSynthesis.onvoiceschanged = proveriGlas;
-}
-function izgovori(tekst) {
-  if (!glasFr) return;
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(String(tekst).replace(/\s*\/\s*/g, ', '));
-  u.lang = 'fr-FR';
-  u.voice = glasFr;
-  speechSynthesis.speak(u);
-}
-const dugmeGovor = fr => `<button class="say" type="button" data-say="${esc(fr)}" title="Izgovor" aria-label="Izgovori na francuskom">🔊</button>`;
 document.addEventListener('click', e => {
   const b = e.target.closest && e.target.closest('.say');
-  if (b) izgovori(b.dataset.say);
+  if (b && window.Glas) Glas.izgovori(b.dataset.say);
 });
 
 // ── ZAGLAVLJE: broj tema i stavki računa se iz podataka (teme bez reči se ne prikazuju) ──
