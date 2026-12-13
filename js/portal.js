@@ -81,8 +81,74 @@ function show(id, btn) {
   btn.classList.add('active');
   window.scrollTo({ top: 0, behavior: 'smooth' });
   updateProgress(btn);
+  osveziMeni();
 }
 function showSec(id, btn) { show(id, btn); }
+
+// ── MOBILNI MENI (≤720px) ───────────────────────────────
+// Panel se puni iz istih .nav-btn dugmadi; izbor stavke klikne originalno dugme.
+function osveziMeni() {
+  const akt = document.querySelector('#navInner .nav-btn.active');
+  const t = document.getElementById('navTrenutno');
+  if (t) t.textContent = akt ? akt.textContent.trim() : '';
+  document.querySelectorAll('.meni-stavka').forEach(s => {
+    const a = s._izvor === akt;
+    s.classList.toggle('aktivna', a);
+    if (a) s.setAttribute('aria-current', 'page'); else s.removeAttribute('aria-current');
+  });
+}
+(function () {
+  const dugme = document.getElementById('meniDugme'), panel = document.getElementById('meniPanel');
+  const lista = document.getElementById('meniLista'), zatvoriBtn = document.getElementById('meniZatvori');
+  if (!dugme || !panel || !lista || !zatvoriBtn) return;
+  const izvori = Array.from(document.querySelectorAll('#navInner .nav-btn'));
+  const jeSekcija = b => /^showSec\(/.test(b.getAttribute('onclick') || '');
+  [['Situacije', b => !jeSekcija(b)], ['Učenje i čitanje', jeSekcija]].forEach(([naslov, uslov]) => {
+    const deo = izvori.filter(uslov);
+    if (!deo.length) return;
+    const g = document.createElement('div');
+    g.className = 'meni-grupa'; g.textContent = naslov;
+    lista.appendChild(g);
+    deo.forEach(izvor => {
+      const s = document.createElement('button');
+      s.type = 'button'; s.className = 'meni-stavka'; s._izvor = izvor;
+      izvor.childNodes.forEach(n => s.appendChild(n.cloneNode(true)));
+      s.addEventListener('click', () => { izvor.click(); zatvori(); });
+      lista.appendChild(s);
+    });
+  });
+  function otvori() {
+    panel.hidden = false;
+    dugme.setAttribute('aria-expanded', 'true');
+    document.documentElement.classList.add('meni-otvoren');
+    (lista.querySelector('.meni-stavka.aktivna') || zatvoriBtn).focus();
+  }
+  function zatvori() {
+    if (panel.hidden) return;
+    panel.hidden = true;
+    dugme.setAttribute('aria-expanded', 'false');
+    document.documentElement.classList.remove('meni-otvoren');
+    dugme.focus();
+  }
+  dugme.addEventListener('click', () => (panel.hidden ? otvori() : zatvori()));
+  zatvoriBtn.addEventListener('click', zatvori);
+  document.addEventListener('keydown', e => {
+    if (panel.hidden) return;
+    if (e.key === 'Escape') { e.preventDefault(); zatvori(); return; }
+    if (e.key !== 'Tab') return;               // fokus ostaje u panelu
+    const f = [zatvoriBtn, ...lista.querySelectorAll('.meni-stavka')];
+    const i = f.indexOf(document.activeElement);
+    if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); }
+    else if (!e.shiftKey && (i === -1 || i === f.length - 1)) { e.preventDefault(); f[0].focus(); }
+  });
+  // ako se prozor raširi preko 720px dok je panel otvoren, zatvori ga (i odblokiraj skrol)
+  if (window.matchMedia) {
+    const mq = window.matchMedia('(max-width: 720px)');
+    const f = () => { if (!mq.matches) zatvori(); };
+    if (mq.addEventListener) mq.addEventListener('change', f); else if (mq.addListener) mq.addListener(f);
+  }
+  osveziMeni();
+})();
 
 function updateProgress(btn) {
   const btns = Array.from(document.querySelectorAll('.nav-btn'));
