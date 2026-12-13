@@ -36,7 +36,7 @@ function renderKartica(k, sit, stavke, cls, sid) {
     body = `<ul class="why-list">${(sit.zasto[k.odeljak] || []).map(h => `<li>${h}</li>`).join('')}</ul>`;
   } else if (k.vrsta === 'greske') {
     body = `<div class="error-list">${(sit.greske[k.odeljak] || []).map(g =>
-      `<div class="error-item"><div class="error-wrong"><span class="tag-wrong">✗</span> ${esc(g.pogresno)}</div><div class="error-right"><span class="tag-right">✓</span> ${esc(g.ispravno)}</div><div class="error-note">${g.objasnjenje}</div></div>`).join('')}</div>`;
+      `<div class="error-item"><div class="error-wrong"><span class="tag-wrong">✗</span> ${esc(g.pogresno)}</div><div class="error-right"><span class="tag-right">✓</span> ${dugmeGovor(samoFr(g.ispravno))}<span lang="fr">${esc(g.ispravno)}</span></div><div class="error-note">${g.objasnjenje}</div></div>`).join('')}</div>`;
   }
   return `<div class="${cls}"><h3>${esc(k.naslov)}</h3>${body}</div>`;
 }
@@ -194,6 +194,12 @@ function postaviNivo(n) {
 function dugmeGovor(fr) {
   return `<button class="say" type="button" data-say="${esc(fr)}" title="Izgovor" aria-label="Izgovori na francuskom">🔊</button>`;
 }
+// Tekst za 🔊 kad isti element meša francuski i srpski (menja se samo ono što se izgovara, ne i prikaz):
+// „fr = sr; fr = sr“ → „fr, fr“ (greške), srpske napomene u zagradi „(završeno)“ se izostavljaju (gramatika).
+function samoFr(t) {
+  return String(t).replace(/<[^>]*>/g, '').replace(/\s*\([^)]*\)/g, '')
+    .split(';').map(d => d.split('=')[0].trim()).filter(Boolean).join(', ');
+}
 document.addEventListener('click', e => {
   const b = e.target.closest && e.target.closest('.say');
   if (b && window.Glas) Glas.izgovori(b.dataset.say);
@@ -268,7 +274,7 @@ function openVocab(id) {
   document.querySelector('#vmodal .vsearch').value = '';
   const st = recnik(t).filter(uNivou);
   document.getElementById('vtbody').innerHTML = st.length
-    ? st.map(s => `<tr><td lang="fr">${dugmeGovor(s.fr)}${esc(s.fr)}<span class="ntag">${esc(s.nivo)}</span></td><td>${esc(s.sr)}</td><td>${esc(s.primer && s.primer.fr)}</td></tr>`).join('')
+    ? st.map(s => `<tr><td lang="fr">${dugmeGovor(s.fr)}${esc(s.fr)}<span class="ntag">${esc(s.nivo)}</span></td><td>${esc(s.sr)}</td><td lang="fr">${s.primer && s.primer.fr ? dugmeGovor(s.primer.fr) + esc(s.primer.fr) : ''}</td></tr>`).join('')
     : `<tr><td colspan="3" class="vempty">Nema reči nivoa ${esc(nivo)} u ovoj temi.</td></tr>`;
   document.getElementById('vmodal').classList.add('open');
 }
@@ -350,7 +356,7 @@ function renderVezba() {
   const ponovo = vz.promaseno.has(kljucStavke(s));
   const otkriveno = vz.otkriveno
     ? `<div class="vz-sr">${esc(s.sr)}</div>` +
-      (s.primer && s.primer.fr ? `<div class="vz-primer"><i lang="fr">${esc(s.primer.fr)}</i>${s.primer.sr ? '<br>' + esc(s.primer.sr) : ''}</div>` : '') +
+      (s.primer && s.primer.fr ? `<div class="vz-primer">${dugmeGovor(s.primer.fr)}<i lang="fr">${esc(s.primer.fr)}</i>${s.primer.sr ? '<br>' + esc(s.primer.sr) : ''}</div>` : '') +
       (s.napomena ? `<div class="vz-primer">💡 ${esc(s.napomena)}</div>` : '')
     : '';
   el.innerHTML =
@@ -391,7 +397,7 @@ const GRAM = PODACI.gramatika;
       <div class="gram-card">
         <div class="gram-head"><h3>${c.h}</h3><p>${c.s}</p></div>
         <div class="gram-body">${c.body}
-          <div class="gram-examples">${c.ex.map(([fr,sr]) => `<div class="gram-ex"><div class="gfr">${fr}</div><div class="gsr">${sr}</div></div>`).join('')}</div>
+          <div class="gram-examples">${c.ex.map(([fr,sr]) => `<div class="gram-ex"><div class="gfr" lang="fr">${dugmeGovor(samoFr(fr))}${fr}</div><div class="gsr">${sr}</div></div>`).join('')}</div>
         </div>
       </div>`).join('')}</div>`;
     panels.appendChild(panel);

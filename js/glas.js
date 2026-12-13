@@ -25,6 +25,7 @@
       .replace(/(\p{L})\(\p{Ll}{1,3}\)/gu, '$1') // Enchanté(e) → Enchanté, végétarien(ne) → végétarien
       .replace(/…|\.\.\./g, ' ')                   // Je voudrais… → Je voudrais
       .replace(/\s*\/\s*/g, ', ')                    // saignant / à point → saignant, à point
+      .replace(/\s*→\s*/g, ', ')                     // «Je suis fatigué.» → qu'il était fatigué.
       .replace(/\s+/g, ' ').trim();
   }
   function izgovori(tekst) {

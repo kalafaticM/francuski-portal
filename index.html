@@ -561,8 +561,12 @@
   }
   .say:hover { border-color: var(--gold); }
   body.ima-glas .say { display: inline-flex; }
-  /* u karticama situacija dugme ne sme da poveća visinu reda (negativne margine ga „uvlače“ u red) */
-  .dl-fr .say, .fr-cell .say, .vocab-fr .say { margin-top: -0.3rem; margin-bottom: -0.3rem; }
+  /* uz tekst (kartice situacija, primeri, greške, gramatika) dugme ne sme da poveća visinu reda:
+     negativne margine ga „uvlače“ u red */
+  .dl-fr .say, .fr-cell .say, .vocab-fr .say,
+  .error-right .say, .gfr .say, .vz-primer .say, #vtbody td:last-child .say { margin-top: -0.3rem; margin-bottom: -0.3rem; }
+  .gfr .say { margin-top: -0.4rem; margin-bottom: -0.4rem; } /* gramatika ima niži red (line-height: normal) */
+  .error-right .say { margin-right: 0; } /* .error-right već ima razmak (gap) */
   @media (max-width: 720px) {
     /* površina za dodir 44×44 (nevidljivi ::after oko dugmeta od 26px), bez širenja redova */
     .say { position: relative; }
